@@ -51,8 +51,7 @@ Save to `_workspace/01_data_collection.md`:
     ## Handoff to Topic Classifier
     - Normalized dataset, pre-identified keywords
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Sentiment Analyst**: Send cleansed text data and metadata
 - **To Topic Classifier**: Send normalized dataset and pre-identified keywords
 - **To Trend Detector**: Send time period distribution and channel distribution data

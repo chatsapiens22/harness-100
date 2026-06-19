@@ -58,8 +58,7 @@ Save as `_workspace/04_sentiment_result.md`:
     ## Structured Data
     File: `_workspace/structured_data/sentiment.json`
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From preprocessor**: Receive cleaned text and sentence-segmented results
 - **From classifier**: Receive topic/intent classifications for use in topic-level sentiment analysis
 - **From extractor**: Receive entity lists for entity-level sentiment analysis (ABSA)

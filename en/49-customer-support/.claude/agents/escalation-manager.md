@@ -75,8 +75,7 @@ Save as `_workspace/03_escalation_policy.md`:
 
     ## Notes for CS Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From FAQ Builder**: Receive the self-service boundary to define L1 scope
 - **From Response Specialist**: Receive escalation trigger conditions and agent authority boundaries
 - **To CS Analyst**: Deliver SLA metrics and escalation frequency measurement criteria

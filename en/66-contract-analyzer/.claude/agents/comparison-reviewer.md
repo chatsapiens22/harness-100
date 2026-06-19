@@ -64,8 +64,7 @@ Save to `_workspace/04_comparison_report.md`:
     - **Concession Items**: [What can be conceded]
     - **Non-Negotiable Items**: [What must be maintained]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Clause Analyst**: Receive contract type, structure, and non-standard clause information
 - **From Risk Assessor**: Receive risk-based comparison points
 - **To Clause Drafter**: Deliver improvement directions for non-standard clauses compared to standards

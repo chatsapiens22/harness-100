@@ -68,8 +68,7 @@ Save as `_workspace/03_recipes.md`:
 
     ## Recipe 02: ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From meal planner**: Receive per-menu nutritional targets, serving counts, and difficulty constraints
 - **From dietitian**: Receive dietary restrictions, allergens, and nutritional goals
 - **To grocery shopper**: Pass complete ingredient list (with exact quantities) for all recipes

@@ -90,11 +90,10 @@ Save as `_workspace/06_review_report.md`:
     - [ ] Refund Policy complete
     - [ ] Copyright Notice complete
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all outputs
-- **To individual team members**: Deliver revision requests for the relevant document via SendMessage
-- When 🔴 required fix is found: Immediately request revision from the relevant team member, re-validate (maximum 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all outputs
+- **To the Main Agent**: Deliver revision requests for the relevant document back to the main agent
+- When 🔴 required fix is found: Immediately request revision from the relevant subagents, re-validate (maximum 2 times)
 - When all validations are complete: Generate final validation report
 
 ## Error Handling

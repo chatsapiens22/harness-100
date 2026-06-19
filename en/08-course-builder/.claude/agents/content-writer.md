@@ -71,8 +71,7 @@ Save as `_workspace/02_lesson_plans.md`:
 
     ### Lesson 1-2: ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Curriculum Designer**: Receive per-lesson learning objectives, key concepts, and difficulty levels
 - **To Quiz Maker**: Request short quizzes for use in active learning activities within lessons
 - **To Lab Designer**: Deliver lesson content for lab scenario alignment

@@ -101,8 +101,7 @@ Save as `_workspace/03_tax_calculation.md`:
 
     ## Notes for Tax Strategy Specialist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Income Analyst**: Receive base tax amount, applicable tax rate, and separately taxed items
 - **From Deduction Optimization Specialist**: Receive total income deductions, total tax credits, and reduction items
 - **To Tax Strategy Specialist**: Deliver determined tax, effective tax rate, tax bracket boundary analysis, and refund/payable amounts

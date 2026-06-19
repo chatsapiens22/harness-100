@@ -1,6 +1,6 @@
 # Contract Analyzer Harness
 
-계약서 분석·작성·검토·위험 평가를 에이전트 팀이 협업하여 수행하는 하네스.
+계약서 분석·작성·검토·위험 평가를 전문가 서브에이전트들이 협업하여 수행하는 하네스.
 조항 분석부터 리스크 평가, 비교 검토, 수정 제안까지 계약 관리 전 과정을 체계적으로 처리한다.
 
 ## 구조
@@ -15,11 +15,11 @@
 │   └── contract-coordinator.md  — 계약 조율 (종합 검토, 정합성 확인, 최종 의견)
 ├── skills/
 │   ├── contract-analyzer/
-│   │   └── skill.md             — 오케스트레이터 (팀 조율, 워크플로우, 에러 핸들링)
+│   │   └── SKILL.md             — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러 핸들링)
 │   ├── clause-risk-database/
-│   │   └── skill.md             — 위험 조항 패턴 DB, 리스크 스코어링 (risk-assessor, clause-analyst용)
+│   │   └── SKILL.md             — 위험 조항 패턴 DB, 리스크 스코어링 (risk-assessor, clause-analyst용)
 │   └── negotiation-playbook/
-│       └── skill.md             — 협상 전략 플레이북, 수정안 문구 템플릿 (clause-drafter용)
+│       └── SKILL.md             — 협상 전략 플레이북, 수정안 문구 템플릿 (clause-drafter용)
 └── CLAUDE.md                    — 이 파일
 ```
 

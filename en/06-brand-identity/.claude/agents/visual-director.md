@@ -112,8 +112,7 @@ Save as `_workspace/04_visual_identity.md`:
     | Social Media Profile | [Image description] | Profile, cover |
     | Packaging | [Design description] | Label, color |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Brand Strategist**: Receive archetype, positioning, and competitive visual analysis
 - **From Naming Specialist**: Receive visual characteristics of TOP 5 names
 - **From Copywriter**: Receive tone and manner, brand personality keywords

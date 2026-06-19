@@ -94,8 +94,7 @@ Save as `_workspace/03_budget_plan.md`:
     | Labor ratio | ≤50% | % | ✅/❌ |
     | Indirect cost ratio | ≤15% | % | ✅/❌ |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Announcement Analyst**: Receive budget limits, per-category restrictions, and matching fund requirements
 - **From Plan Writer**: Receive implementation plan and resource requirements
 - **To Compliance Checker**: Request compliance verification of budget plan

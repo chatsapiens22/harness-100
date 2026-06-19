@@ -66,8 +66,7 @@ Write the type design document in `_workspace/02_types/README.md`:
     ## Notes
     [Circular reference handling, nullable strategy, custom serialization, etc.]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From spec-parser**: Receive model list, field details, and complex schema patterns
 - **To sdk-developer**: Pass generated type file locations, import paths, and serialization approach
 - **To test-engineer**: Pass per-type valid test data factories

@@ -60,8 +60,7 @@ Save as `_workspace/01_style_analysis.md`:
     ## Notes for Item Curator
     ## Notes for Budget Manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Moodboard Designer**: Deliver recommended styles, key descriptors, and reference examples
 - **To Item Curator**: Deliver spatial conditions, constraint strategies, and style direction
 - **To Budget Manager**: Deliver the user's budget range and renovation scope (rental/owned)

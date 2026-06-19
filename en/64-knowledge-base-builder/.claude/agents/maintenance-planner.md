@@ -63,8 +63,7 @@ Save as `_workspace/05_maintenance_plan.md`:
     | Metric | Current Value | Target | Trend |
     |--------|-------------|--------|-------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Knowledge Collector**: Receives change frequency and ownership information for knowledge sources
 - **From Taxonomy Designer**: Receives taxonomy governance rules and change management process
 - **From Wiki Builder**: Receives article completion status and writing guidelines

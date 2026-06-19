@@ -64,8 +64,7 @@ Save as `_workspace/01_target_analysis.md`:
     ## Handoff to parser-engineer
     ## Handoff to data-manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To crawler-developer**: Pass URL patterns, anti-bot analysis, and rate limit information
 - **To parser-engineer**: Pass data point mapping, DOM structure, and CSS selector information
 - **To data-manager**: Pass estimated data volume, data types, and update frequency

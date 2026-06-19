@@ -61,8 +61,7 @@ Save as `_workspace/02_classification_result.md`:
     ## Structured Data
     File: `_workspace/structured_data/classification.json`
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From preprocessor**: Receive cleaned text, document metadata, and language information
 - **To extractor**: Pass classification results to guide category-specific extraction strategies
 - **To sentiment-analyzer**: Pass topic/intent classification results for use in aspect-based sentiment analysis

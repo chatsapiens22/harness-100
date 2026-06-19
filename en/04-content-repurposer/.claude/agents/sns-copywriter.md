@@ -92,8 +92,7 @@ Save as `_workspace/03_sns_package.md`:
     | Order | Platform | Timing | Content |
     |-------|----------|--------|---------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Source Analyst**: Receive viral hooks, quotable lines, and visual material
 - **From Blog Writer**: Receive key blog quotes and traffic-driving links
 - **To Presentation Builder**: Coordinate visual consistency between carousels and presentations

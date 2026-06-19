@@ -72,8 +72,7 @@ Save to `_workspace/02_literature_review.md`:
     ## Handoff to Methodology Expert
     ## Handoff to Writing Coach
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-explorer**: Receive research questions, keywords, and an initial prior study list
 - **To methodology-expert**: Deliver methodology trends from prior studies and the theoretical framework
 - **To writing-coach**: Deliver literature review content, citation list, and theoretical framework

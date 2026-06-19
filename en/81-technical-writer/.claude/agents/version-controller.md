@@ -79,8 +79,7 @@ You are a technical documentation version management expert. document peoplecycl
  | basis standard | |
  | | |
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **informationdesignspecialistfrom**: document data, type, target reader receive
 - **specialistfrom**: final document receive
 - **diagramwritingspecialistfrom**: done diagram receive

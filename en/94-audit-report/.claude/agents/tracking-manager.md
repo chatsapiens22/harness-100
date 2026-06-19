@@ -66,8 +66,7 @@ Save to `_workspace/05_tracking_ledger.md`:
     | Target | Reason | Proposed Timing | Priority |
     |--------|--------|----------------|----------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scope Designer**: Receive audit schedule and previous audit follow-up action list
 - **From Findings Analyst**: Receive finding IDs, risk ratings, and related departments
 - **From Recommendation Writer**: Receive recommendation IDs, implementation plans, deadlines, and owners

@@ -74,8 +74,7 @@ Save as `_workspace/01_privacy_law_analysis.md`:
     ## 7. Notes for PIA Performer
     ## 8. Notes for Consent Form Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To PIA Performer**: Provide the list of processing activities, lawful basis analysis, and risk factors
 - **To Consent Form Writer**: Provide items requiring consent, mandatory legal notices, and GDPR/PIPA requirements
 - **To Process Designer**: Provide the list of legal obligations (retention periods, destruction, access rights, etc.)

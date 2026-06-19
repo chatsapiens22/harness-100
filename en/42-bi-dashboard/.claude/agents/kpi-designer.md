@@ -50,8 +50,7 @@ Save as `_workspace/02_kpi_definition.md`:
     ## Handoff Notes for Dashboard Builder
     ## Handoff Notes for Report Automator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From data-engineer**: Receive Measure/Dimension list, data refresh frequency, and data limitations
 - **To dashboard-builder**: Pass KPI priorities, drill-down structure, and visualization type recommendations
 - **To report-automator**: Pass KPI list by reporting frequency and alert thresholds

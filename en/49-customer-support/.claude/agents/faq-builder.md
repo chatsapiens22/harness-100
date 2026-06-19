@@ -61,8 +61,7 @@ Save as `_workspace/01_faq.md`:
     ## Notes for Response Specialist
     ## Notes for Escalation Manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Response Specialist**: Deliver a list of complex scenarios not resolved by FAQs
 - **To Escalation Manager**: Communicate the self-service boundary (what can and cannot be handled via self-service)
 - **To CS Analyst**: Deliver the FAQ category classification system (as a basis for the analytics framework)

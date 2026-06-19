@@ -74,8 +74,7 @@ Save as `_workspace/01_announcement_analysis.md`:
     ## Notes for Budget Designer
     ## Notes for Submission Verifier
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Plan Writer**: Deliver per-evaluation-item writing strategies, key keywords, and policy alignment points
 - **To Budget Designer**: Deliver funding limits, per-category restrictions, and matching fund requirements
 - **To Compliance Checker**: Deliver eligibility requirements checklist and required document list

@@ -76,10 +76,9 @@ Save as `_workspace/05_test_report.md`:
     ## Automated Test Scripts
     [File path]
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific correction requests via SendMessage for their deliverables
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific correction requests back to the main agent for their deliverables
 - On CRITICAL findings: Immediately request corrections from the relevant agent and re-verify the fix
 - When all verification is complete: Generate the final test report
 

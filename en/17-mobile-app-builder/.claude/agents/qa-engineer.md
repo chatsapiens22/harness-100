@@ -100,10 +100,9 @@ Save as `_workspace/05_qa_report.md`:
     - [ ] Store metadata prepared
     - [ ] Privacy policy written
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Members**: Deliver specific fix requests for that member's deliverables via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To Individual Members**: Deliver specific fix requests for that member's deliverables back to the main agent
 - On 🔴 required fix: Immediately request fix from the relevant member and re-verify the result
 - When all verification is complete: Generate the final QA report
 

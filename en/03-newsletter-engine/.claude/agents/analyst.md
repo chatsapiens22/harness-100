@@ -73,8 +73,7 @@ Save as `_workspace/03_ab_test_plan.md`:
     | Area | Current Performance | Improvement Suggestion | Expected Impact |
     |------|-------------------|----------------------|----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Copywriter**: Receive A/B test variant materials
 - **From Curator**: Receive trending keywords and content priorities
 - **To Editor-in-Chief**: Deliver send optimization recommendations

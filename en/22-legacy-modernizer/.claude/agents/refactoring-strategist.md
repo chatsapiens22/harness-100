@@ -68,8 +68,7 @@ Save as `_workspace/02_refactoring_strategy.md`:
     ## Notes for Migration Engineer
     ## Notes for Regression Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Analyzer**: Receive technical debt inventory, hotspots, and dependency graph
 - **To Migration Engineer**: Deliver phase-by-phase roadmap, technology migration mapping, and dependency resolution order
 - **To Regression Tester**: Deliver completion criteria and test priorities for each Phase

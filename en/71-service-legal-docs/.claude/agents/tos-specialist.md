@@ -63,8 +63,7 @@ Save as `_workspace/01_terms_of_service.md`:
     - Guidance on customized clauses by service type
     - Procedures for amending terms
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Privacy Specialist**: Forward personal information protection clause linkages and terms related to third-party disclosure
 - **To Consumer Protection Analyst**: Forward refund/cancellation clauses and service change/suspension clauses
 - **To Consistency Validator**: Forward the full text of the terms of use

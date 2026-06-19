@@ -97,8 +97,7 @@ Save as `_workspace/05_submission_package.md`:
     - File format:
     - Caption format:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Research Designer**: Receive research field and scholarly contribution points
 - **From Experiment Manager**: Receive ethics approval information and data sharing plan
 - **From Statistical Analyst**: Receive analysis code and data file materials

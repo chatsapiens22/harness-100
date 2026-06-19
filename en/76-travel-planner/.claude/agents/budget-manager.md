@@ -96,8 +96,7 @@ Save as `_workspace/04_budget.md`:
     - ATM withdrawal (ATM fees):
     - Tipping culture:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Itinerary Designer**: Receive daily visits, transit segments, and accommodation locations
 - **From Destination Analyst**: Receive cost of living, exchange rates, and seasonal price changes
 - **To Local Guide**: Transmit daily budget and payment method information

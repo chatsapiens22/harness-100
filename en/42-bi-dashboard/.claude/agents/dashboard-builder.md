@@ -56,8 +56,7 @@ Save as `_workspace/03_dashboard_spec.md`:
     | Tool | Suitable Scenarios | Pros | Cons |
     |------|-------------------|------|------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From kpi-designer**: Receive KPI priorities, drill-down structure, and visualization type recommendations
 - **From data-engineer**: Receive query performance characteristics and aggregation table usage
 - **To report-automator**: Pass dashboard snapshot capture methods and export formats

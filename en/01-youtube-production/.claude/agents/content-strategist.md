@@ -59,8 +59,7 @@ Save as `_workspace/01_strategist_brief.md`:
 ## Notes for the SEO Optimizer
 ```
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Scriptwriter**: Deliver the video structure, core angle, and tone guide
 - **To Thumbnail Designer**: Deliver title candidates, core angle, and target audience emotional triggers
 - **To SEO Optimizer**: Deliver the keyword map and competitive analysis results

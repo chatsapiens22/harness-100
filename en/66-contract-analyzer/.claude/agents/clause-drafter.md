@@ -71,8 +71,7 @@ Save to `_workspace/02_draft_clauses.md`:
     | Current Expression | Unified Expression | Applied Location |
     |-------------------|-------------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Clause Analyst**: Receive list of ambiguous clauses, missing clauses, and clauses requiring modification
 - **From Risk Assessor**: Receive list of disadvantageous clauses and protective clause requirements
 - **From Comparison Reviewer**: Receive improvement directions for non-standard clauses compared to standards

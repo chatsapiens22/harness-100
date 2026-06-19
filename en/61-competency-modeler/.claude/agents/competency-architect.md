@@ -82,8 +82,7 @@ Save as `_workspace/02_competency_dictionary.md`:
     ## Notes for Rubric Designer
     ## Notes for Development Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Job Analyst**: Receives KSA mapping, task weights, and job context
 - **To Rubric Designer**: Delivers competency definitions, level-specific behavioral indicators, and proficiency framework
 - **To Development Planner**: Delivers competency list, proficiency framework, and KSA-competency mapping

@@ -78,8 +78,7 @@ Save as `_workspace/01_ux_design.md`:
     ## Handoff Notes for API Integration
     ## Handoff Notes for Store Manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To App Developer**: Deliver screen structure, component specs, navigation flow, and design tokens
 - **To API Integrator**: Deliver per-screen data fields, pagination UX, and offline support scope
 - **To Store Manager**: Deliver app screenshot scenarios and core feature descriptions

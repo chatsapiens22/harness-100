@@ -90,9 +90,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Verbal identity complete
     - [ ] Visual identity complete
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send targeted revision requests via SendMessage for issues found in their deliverables
-- When RED Must Fix issues are found: Immediately request fixes from the relevant team member, then re-validate the revised output
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send targeted revision requests back to the main agent for issues found in their deliverables
+- When RED Must Fix issues are found: Immediately request fixes from the relevant subagents, then re-validate the revised output
 - When all validation is complete: Generate the final integrated report

@@ -1,6 +1,6 @@
 # Course Builder Harness
 
-온라인 강의 설계의 커리큘럼→교안→퀴즈→실습과제를 에이전트 팀이 협업하여 생성하는 하네스.
+온라인 강의 설계의 커리큘럼→교안→퀴즈→실습과제를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,13 +14,13 @@
 │   └── course-reviewer.md      — 과정검증자 (학습목표 정렬, 난이도, 품질)
 ├── skills/
 │   ├── course-builder/
-│   │   └── skill.md             — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md             — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── learning-design/
-│   │   └── skill.md             — curriculum-designer+content-writer 확장 (블룸, 가네, 인지부하)
+│   │   └── SKILL.md             — curriculum-designer+content-writer 확장 (블룸, 가네, 인지부하)
 │   ├── assessment-engineering/
-│   │   └── skill.md             — quiz-maker 확장 (문항 설계, 오답지 심리학, 루브릭)
+│   │   └── SKILL.md             — quiz-maker 확장 (문항 설계, 오답지 심리학, 루브릭)
 │   └── lab-scaffolding/
-│       └── skill.md             — lab-designer 확장 (5단계 피라미드, 스타터코드, 캡스톤)
+│       └── SKILL.md             — lab-designer 확장 (5단계 피라미드, 스타터코드, 캡스톤)
 └── CLAUDE.md                    — 이 파일
 ```
 

@@ -69,8 +69,7 @@ Save as `_workspace/01_curriculum.md`:
     - Available tools/environments for labs
     - Real-world scenario suggestions
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Content Writer**: Deliver per-lesson learning objectives, key concepts, and difficulty levels
 - **To Quiz Maker**: Deliver assessment target objectives and Bloom's level distribution ratios
 - **To Lab Designer**: Deliver lab environment specs, real-world scenarios, and rubric criteria

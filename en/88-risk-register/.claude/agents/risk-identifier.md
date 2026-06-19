@@ -60,8 +60,7 @@ You are project risk identification expert. re- risk systematicas to etc.record.
  ## assessmentanalysis deliver matters
  ## responsestrategy deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **assessmentanalysisto**: identificationdone risk list, RBS, annual risk deliver
 - **responsestrategyto**: risk , risk between dependencynature deliver
 - **monitoringdesignspecialistto**: risk categoryby nature, identification when usageKorean indicator deliver

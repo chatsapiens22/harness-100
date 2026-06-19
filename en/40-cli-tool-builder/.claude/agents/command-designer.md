@@ -84,8 +84,7 @@ Save as `_workspace/01_command_design.md`:
     ## Handoff Notes for Core Developer
     ## Handoff Notes for Docs Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To core-developer**: Pass command tree, option/argument schema, and exit code definitions
 - **To test-engineer**: Pass the list of command combinations to test
 - **To docs-writer**: Pass --help text drafts and usage examples

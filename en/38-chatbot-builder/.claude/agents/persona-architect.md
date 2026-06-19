@@ -56,8 +56,7 @@ Save as `_workspace/01_persona_spec.md`:
     ## Handoff Notes for Conversation Designer
     ## Handoff Notes for NLU Developer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To conversation-designer**: Pass tone and manner guide and response patterns
 - **To nlu-developer**: Pass bot role scope and domain keywords
 - **To integration-engineer**: Pass channel-specific tone adjustment guides when needed

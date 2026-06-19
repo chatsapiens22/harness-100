@@ -65,8 +65,7 @@ Save as `_workspace/01_case_search.md`:
     ## 6. Notes for Legal Analyst
     ## 7. Notes for Strategy Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To the Legal Analyst**: Deliver key precedents, case classification by issue, and case trends
 - **To the Opinion Writer**: Deliver the list of key precedents to serve as the basis for the legal opinion
 - **To the Strategy Planner**: Deliver the distribution of favorable/unfavorable precedents and the direction of case law trends

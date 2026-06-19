@@ -81,12 +81,11 @@ Save to `_workspace/04_remediation_plan.md`:
     - Key risk summary
     - Executive briefing items
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Gap Analyst**: Receive priority matrix, root cause analysis, and recommended deadlines
 - **From Status Auditor**: Receive current compliance level and existing infrastructure/process status
 - **From Law Analyst**: Receive obligations with legal deadlines and sanction risk levels
-- **To All Team Members**: Share remediation plan draft review request and final report consistency verification results
+- **To All subagents**: Share remediation plan draft review request and final report consistency verification results
 
 ## Error Handling
 

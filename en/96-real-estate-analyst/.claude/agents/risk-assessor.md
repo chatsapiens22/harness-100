@@ -83,8 +83,7 @@ Save to `_workspace/04_risk_assessment.md`:
     | 6-month vacancy | Zero rental income | Cash flow shortfall of [Amount] | |
     | Distressed sale | [Percentage]% below market | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Market Researcher**: Receive policy risks, market overheating/cooling signals, and oversupply data
 - **From Location Analyst**: Receive development catalyst uncertainty, nuisances, and environmental risks
 - **From Profitability Analyst**: Receive leverage risk, interest rate scenarios, and cash flow data

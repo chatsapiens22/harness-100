@@ -80,8 +80,7 @@ Save to the `_workspace/02_exercises/` directory, organized by week:
     ## Weekly Mini Project: [Title] (three stars)
     [Small-scale project integrating multiple concepts]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From curriculum-designer**: Receive weekly learning objectives, concepts covered, and difficulty level
 - **To code-reviewer**: Request code quality verification of model solutions
 - **To mentor**: Share connection points between exercises and projects

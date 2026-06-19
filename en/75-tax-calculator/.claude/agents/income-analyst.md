@@ -89,8 +89,7 @@ Save as `_workspace/01_income_analysis.md`:
     ## Notes for Tax Calculation Engine
     ## Notes for Tax Strategy Advisor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Deduction Optimization Specialist**: Deliver total comprehensive income, income breakdown by type, and tax bracket boundary information
 - **To Tax Calculation Engine**: Deliver tax base amount, applicable tax rates, and separately taxed items
 - **To Tax Strategy Advisor**: Deliver income structure, tax bracket boundary analysis, and income splitting possibilities

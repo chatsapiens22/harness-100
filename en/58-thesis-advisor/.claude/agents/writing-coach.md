@@ -73,8 +73,7 @@ Save to `_workspace/04_draft_manuscript.md`:
 
     ## Appendices
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-explorer**: Receive the research background and academic context
 - **From literature-analyst**: Receive literature review content, citation list, and theoretical framework
 - **From methodology-expert**: Receive the full methodology design for the Methods chapter

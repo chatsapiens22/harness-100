@@ -93,8 +93,7 @@ Save as `_workspace/03_renewal_schedule.md`:
     | Country | Renewal Cycle | Special Considerations | Key Deadlines |
     |---------|-------------|----------------------|--------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From IP Analyst**: Receive IP ratings and retention/abandonment review list
 - **From Patent Mapper**: Receive registration/expiration dates, renewal status, and family relationships
 - **To License Strategist**: Request verification of which abandonment candidates are still licensable

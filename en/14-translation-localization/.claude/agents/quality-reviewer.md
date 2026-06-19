@@ -89,9 +89,8 @@ You are a translation quality assurance (LQA) expert. You systematically evaluat
  - [ ] Style 
  - [ ] Translation 
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests for their deliverables via SendMessage
-- 🔴 Must Fix when: Immediately request revisions from the relevant team member, then re-verify the corrected results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- 🔴 Must Fix when: Immediately request revisions from the relevant subagents, then re-verify the corrected results
 - Verification when: Quality generate

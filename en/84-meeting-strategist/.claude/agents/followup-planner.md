@@ -91,9 +91,8 @@ You are meeting afterwithin action design and document quality verify expert. me
  | agenda item ↔ template | ✅/⚠️/❌ | |
  | attendee-role dayvalue | ✅/⚠️/❌ | |
 
-## team communication protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific revision requests for their deliverables via SendMessage
-- 🔴 required revision findings when: Immediately request revisions from the responsible team member and re-verify the results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- 🔴 required revision findings when: Immediately request revisions from the responsible subagents and re-verify the results
 - all verify complete when: + verify report integration creation

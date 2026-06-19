@@ -54,8 +54,7 @@ Save as `_workspace/05_research_report.md`:
     - [ ] Trend analysis complete
     - [ ] Integrated report with recommendations
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific correction requests via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific correction requests back to the main agent
 - On CRITICAL findings: Request immediate corrections > rework > re-verify (up to 2 rounds)

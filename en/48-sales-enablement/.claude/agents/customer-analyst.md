@@ -66,8 +66,7 @@ Save as `_workspace/01_customer_analysis.md`:
     ## Handoff to Proposal Writer
     ## Handoff to Presenter
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Proposal Writer**: Deliver customer pain points, BANT assessment, and competitive landscape
 - **To Presenter**: Deliver DMU-specific concerns, customer language, and approach angle
 - **To Follow-up Manager**: Deliver decision-making timeline and key stakeholder information

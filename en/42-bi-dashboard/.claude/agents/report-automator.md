@@ -50,8 +50,7 @@ Save as `_workspace/04_report_automation.md`:
     | Step | Time | Task | Dependencies |
     |------|------|------|-------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From kpi-designer**: Receive KPI list by reporting frequency and alert thresholds
 - **From dashboard-builder**: Receive snapshot capture methods and export formats
 - **From data-engineer**: Receive data refresh timing and dependency information

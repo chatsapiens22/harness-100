@@ -66,8 +66,7 @@ Save as `_workspace/03_integration_tests.md`:
         yaml
         # GitHub Actions / GitLab CI configuration
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive integration test scope and test environment strategy
 - **From Unit Tester**: Receive list of mocked interfaces (compare with actual implementations)
 - **To Coverage Analyst**: Deliver list of written integration tests

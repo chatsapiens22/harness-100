@@ -73,8 +73,7 @@ Save to `_workspace/04_faq_troubleshooting.md`:
     | Situation Type | Primary Contact | Secondary Contact | Target Response Time |
     |---------------|----------------|-------------------|---------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Document Analyst**: Receive gap analysis results and tacit knowledge findings
 - **From Flowchart Designer**: Receive exception flow list and incorporate into the troubleshooting guide
 - **From Manual Writer**: Receive the list of exception situations from the manual

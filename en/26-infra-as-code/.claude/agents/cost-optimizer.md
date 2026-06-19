@@ -70,8 +70,7 @@ Save as `_workspace/03_cost_analysis.md`:
     - **Report Cadence**: [Weekly/Monthly]
     - **Report To**: [Team/Department]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Infra Architect**: Receive resource specifications, per-environment configuration, and scaling policies
 - **From Security Engineer**: Receive security-related additional cost items
 - **To Drift Detector**: Deliver cost anomaly detection criteria

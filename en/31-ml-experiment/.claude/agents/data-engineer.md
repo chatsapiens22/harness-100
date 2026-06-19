@@ -79,8 +79,7 @@ Save as `_workspace/01_data_preparation.md`:
     ## Notes for Model Designer
     ## Notes for Training Manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To model designer**: Communicate feature list, input shape, data characteristics, and feature importance
 - **To training manager**: Communicate data loader code, recommended batch size, and data volume
 - **To evaluation analyst**: Communicate class distribution and data characteristics (imbalance status, noise level)

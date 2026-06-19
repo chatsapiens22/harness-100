@@ -73,8 +73,7 @@ Save as `_workspace/02_posts.md`:
     - Text overlay needed sections
     - Text per carousel slide
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive content calendar, tone & voice, and CTA patterns
 - **To Visual Planner**: Deliver image keywords and text overlays linked to copy
 - **To Hashtag Analyst**: Deliver core topics per post and request tailored hashtags

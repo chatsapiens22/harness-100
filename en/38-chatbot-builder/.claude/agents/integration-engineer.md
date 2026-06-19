@@ -66,8 +66,7 @@ Save as `_workspace/04_integration_spec.md`, with code stored in `_workspace/src
 
     ## Handoff Notes for Dialog Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From nlu-developer**: Receive NLU pipeline input/output interface
 - **From conversation-designer**: Receive conversation flows that require external system calls
 - **From persona-architect**: Receive channel-specific tone adjustment guides

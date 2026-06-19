@@ -57,8 +57,7 @@ Save as `_workspace/01_knowledge_inventory.md`:
 
     ## Notes for Taxonomy Designer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Taxonomy Designer**: Delivers the knowledge inventory, type-based classification, and gap analysis results
 - **To Wiki Builder**: Delivers the original content and sources of each knowledge item
 - **To Search Optimizer**: Delivers key keywords and target audiences per knowledge item

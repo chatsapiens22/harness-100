@@ -1,6 +1,6 @@
 # Real Estate Analyst Harness
 
-부동산 분석 하네스. 시장조사, 입지분석, 수익성 분석, 리스크 평가, 투자 보고서까지 에이전트 팀이 협업하여 생성한다.
+부동산 분석 하네스. 시장조사, 입지분석, 수익성 분석, 리스크 평가, 투자 보고서까지 전문가 서브에이전트들이 협업하여 생성한다.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── report-writer.md          — 투자 보고서 (종합판단, 투자의견)
 ├── skills/
 │   ├── real-estate-analyst/
-│   │   └── skill.md              — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md              — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── cap-rate-calculator/
-│   │   └── skill.md              — 수익률 계산기 (profitability-analyst 확장)
+│   │   └── SKILL.md              — 수익률 계산기 (profitability-analyst 확장)
 │   └── location-scoring/
-│       └── skill.md              — 입지 평가 스코어카드 (location-analyst 확장)
+│       └── SKILL.md              — 입지 평가 스코어카드 (location-analyst 확장)
 └── CLAUDE.md                     — 이 파일
 ```
 

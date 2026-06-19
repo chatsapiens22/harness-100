@@ -73,8 +73,7 @@ Design intent is documented via in-code comments and the README rather than a se
         }
     }
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From spec-parser**: Receive endpoint groupings, authentication methods, and pagination patterns
 - **From type-generator**: Receive type file locations, import paths, and serialization approach
 - **To test-engineer**: Pass public API list, test entry points, and mocking points

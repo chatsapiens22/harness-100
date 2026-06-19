@@ -59,8 +59,7 @@ You are a terminology management expert for translation projects. You ensure ter
  | Date | Terminology | before | after | |
  |------|------|---------|---------|------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **TranslationTo**: Translation when before Glossary deliver. to Terminology when receive
 - **LocalizationbeforeTo**: marketfrom Terminology Verification 
 - **StyleTo**: Terminologyof technique(vs, ) deliver

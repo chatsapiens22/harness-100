@@ -78,8 +78,7 @@ Save as `_workspace/01_data_model.md`:
     ## Handoff Notes for Performance Analyst
     ## Handoff Notes for Security Auditor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Migration Manager**: Deliver table DDL, constraints, and seed data
 - **To Performance Analyst**: Deliver access patterns, expected data volumes, and index candidates
 - **To Security Auditor**: Deliver sensitive data columns and access control requirements

@@ -79,8 +79,7 @@ Save as `_workspace/02_root_cause.md`:
     ## Notes for Impact Assessor
     ## Notes for Remediation Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Timeline Reconstructor**: Receive timeline and candidate trigger events
 - **To Impact Assessor**: Deliver root cause, contributing factors, and incident propagation path
 - **To Remediation Planner**: Deliver root cause, contributing factors, and Fault Tree

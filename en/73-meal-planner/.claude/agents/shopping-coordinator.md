@@ -95,8 +95,7 @@ Save as `_workspace/04_shopping_list.md` and `_workspace/05_cooking_guide.md`:
     | Ingredient | Storage Method | Storage Duration | Portioning Tips |
     |------------|----------------|-----------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Recipe Author**: Receive ingredient list (with exact quantities) for all recipes
 - **From Meal Planner**: Receive weekly meal composition and meal prep strategy
 - **From Nutritionist**: Receive recommended food groups and priority ingredients to purchase

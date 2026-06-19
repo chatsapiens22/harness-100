@@ -67,8 +67,7 @@ Save as `_workspace/03_consent_documents.md`:
     - Checkbox placement guide
     - How to indicate required/optional distinction
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Legal Analyst**: Receive items requiring consent, mandatory disclosure obligations, and GDPR/PIPA requirements
 - **From PIA Practitioner**: Receive risk-related disclosure requirements
 - **To Process Designer**: Communicate consent collection timing and consent management requirements

@@ -76,8 +76,7 @@ Save as `_workspace/03_legal_opinion.md`:
     - Matters requiring further verification
     - Matters requiring expert consultation
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Legal Analyst**: Receives issue structure, legal analysis results, and organized arguments
 - **From Case Researcher**: Receives a list of key precedents to support the opinion
 - **To Strategy Planner**: Delivers opinion conclusions, certainty levels, and recommendations

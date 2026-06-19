@@ -72,8 +72,7 @@ Save as `_workspace/01_storyboard.md`:
     - Recurring background descriptions
     - Art style references
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Dialogue Writer**: Deliver each panel's situation, character emotions, and speech bubble space
 - **To Image Generator**: Deliver character sheets, background settings, and each panel's composition/angle/emotional tone
 - **To Comic Editor**: Deliver page layouts, panel size ratios, and gaze flow direction

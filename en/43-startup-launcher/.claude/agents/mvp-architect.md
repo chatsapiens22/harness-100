@@ -58,8 +58,7 @@ Save as `_workspace/03_mvp_design.md`:
 
     ## Handoff Notes for Pitch Creator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From market-analyst**: Receive customer pain points, validation priorities, and success metrics
 - **From business-modeler**: Receive funding requirements, initial cost structure, and key metrics
 - **To pitch-creator**: Pass MVP scope, tech stack, timeline, and demo plan

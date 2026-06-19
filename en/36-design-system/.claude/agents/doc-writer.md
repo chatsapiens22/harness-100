@@ -78,8 +78,7 @@ Component documentation structure:
     ## Do / Don't
     [Correct/incorrect usage examples]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From token-designer**: Receive token design principles, naming conventions, and usage guide
 - **From component-developer**: Receive component API and composition patterns
 - **From a11y-auditor**: Receive accessibility guidelines and per-component accessibility notes

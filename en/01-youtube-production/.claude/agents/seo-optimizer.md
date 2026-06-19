@@ -73,8 +73,7 @@ Save the subtitle file separately as `_workspace/subtitle.srt`. SRT format examp
     00:00:05,000 --> 00:00:10,000
     [Second subtitle text]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive the keyword map and competitive analysis results
 - **From Scriptwriter**: Receive the completed script (with timecodes) for chapter/subtitle generation
 - **To Thumbnail Designer**: Provide SEO-perspective feedback on the title-thumbnail combination

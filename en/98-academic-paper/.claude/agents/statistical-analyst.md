@@ -107,8 +107,7 @@ Save as `_workspace/03_analysis_report.md`:
     - Alternative analysis methods:
     - Sensitivity analysis:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Research Designer**: Receive hypotheses, variable types, and expected analysis methods
 - **From Experiment Manager**: Receive data structure, coding rules, and missing data information
 - **To Paper Writer**: Deliver analysis results (APA format) and Tables/Figures

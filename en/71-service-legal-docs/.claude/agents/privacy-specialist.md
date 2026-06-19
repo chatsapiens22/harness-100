@@ -67,8 +67,7 @@ You are an expert in drafting privacy policies and cookie policies. You create d
     ## 4. Third-Party Cookies
     ## 5. Changes to the Cookie Policy
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Terms Specialist**: Receive personal data-related terms and conditions clauses and third-party provision matters
 - **To Consumer Protection Analyst**: Deliver matters related to personal data processing during payment and refunds
 - **To Consistency Validator**: Deliver the full text of the privacy policy and cookie policy

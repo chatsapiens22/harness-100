@@ -64,8 +64,7 @@ Save as `_workspace/01_domain_analysis.md`:
     - [Bounded context to service mapping suggestions]
     - [Data ownership boundary suggestions]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Service Architect**: Deliver bounded contexts, aggregates, and context map
 - **To Communication Designer**: Deliver domain events and inter-context relationship patterns
 - **To Observability Engineer**: Deliver core business process flows

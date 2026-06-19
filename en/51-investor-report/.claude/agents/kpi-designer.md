@@ -69,8 +69,7 @@ Save as `_workspace/02_kpi_dashboard.md`:
     ## Notes for Market Analyst
     ## Notes for Strategy Updater
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Financial Analyst**: Receive financial-based KPI data
 - **To Market Analyst**: Request peer industry data for KPI benchmark comparison
 - **To Strategy Updater**: Deliver KPI achievement status and target gaps

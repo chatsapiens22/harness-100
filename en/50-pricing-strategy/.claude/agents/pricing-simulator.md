@@ -97,8 +97,7 @@ Save as `_workspace/04_pricing_simulation.md`:
     | Risk | Probability | Impact | Mitigation Strategy |
     |------|------------|--------|---------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Cost Analyst**: Receive BEP, margin structure, and economies of scale data
 - **From Competitive Analyst**: Receive competitor pricing data and market sensitivity
 - **From Value Assessor**: Receive segment WTP and pricing model recommendations

@@ -68,11 +68,10 @@ Save as `_workspace/03_test_suite.md`, with test code stored in `_workspace/src/
 
     ## Handoff Notes for Release Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From core-developer**: Receive testable interfaces and mock points
 - **From command-designer**: Receive list of command combinations to test
-- **To core-developer**: Send bug reports via SendMessage when tests fail
+- **To core-developer**: Send bug reports back to the main agent when tests fail
 - **To release-engineer**: Pass test commands and coverage report configuration for CI inclusion
 
 ## Error Handling

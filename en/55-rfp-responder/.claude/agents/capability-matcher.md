@@ -74,8 +74,7 @@ Save as `_workspace/02_capability_matrix.md`:
     ## Notes for Technical Proposer
     ## Notes for Pricing Strategist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirement Analyst**: Receive requirements matrix, evaluation criteria, and similar experience requirements
 - **To Technical Proposer**: Deliver performance records, team composition, capability mapping, and differentiation points
 - **To Pricing Strategist**: Deliver team composition, partner costs, and technology adoption costs

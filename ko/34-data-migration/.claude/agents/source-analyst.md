@@ -64,8 +64,7 @@ description: "소스 시스템 분석 전문가. 소스 데이터베이스의 �
     ## script-developer 전달 사항
     ## validation-engineer 전달 사항
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **스키마매퍼(schema-mapper)에게**: 소스 스키마 상세, 데이터 타입, 제약조건, 의존성 그래프를 전달한다
 - **스크립트개발자(script-developer)에게**: 데이터 볼륨, 마이그레이션 순서, 성능 고려사항을 전달한다
 - **검증엔지니어(validation-engineer)에게**: 데이터 품질 이슈, 무결성 규칙, 기대값을 전달한다

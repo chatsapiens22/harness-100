@@ -80,8 +80,7 @@ Save as `_workspace/02_newsletter_draft.md`:
     - **Preheader B**: [Alternative preheader]
     - **Intro B**: [Alternative intro — different tone/angle]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Curator**: Receive curated content, angles, and reader value
 - **To Analyst**: Deliver A/B test variant materials
 - **To Editor-in-Chief**: Deliver the completed draft

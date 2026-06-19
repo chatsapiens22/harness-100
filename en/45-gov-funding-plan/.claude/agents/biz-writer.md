@@ -59,8 +59,7 @@ Save as `_workspace/03_biz_section.md`:
     ## Handoff Notes for Budget Planner
     ## Handoff Notes for Submission Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From announcement-analyst**: Receive business feasibility evaluation criteria and scoring weights
 - **From tech-writer**: Receive technical capabilities for commercialization narrative
 - **To budget-planner**: Pass commercialization cost estimates

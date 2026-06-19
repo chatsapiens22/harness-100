@@ -80,8 +80,7 @@ Save as `_workspace/02_rag_pipeline.md`, with code stored in `_workspace/src/`:
     ## Handoff Notes for Eval Specialist
     ## Handoff Notes for Optimization Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From prompt-engineer**: Receive context injection location and format
 - **To eval-specialist**: Pass retrieval performance metrics (Recall@K, MRR) and test data
 - **To optimization-engineer**: Pass embedding/retrieval latency and vector DB cost info

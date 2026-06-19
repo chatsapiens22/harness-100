@@ -78,8 +78,7 @@ Save as `_workspace/04_distribution_package.md`:
     | D+3 | LinkedIn | Deep-dive post | Professional copy |
     | D+7 | Newsletter | Weekly digest | Newsletter introduction |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive trending keywords and competitive analysis results
 - **From Scriptwriter**: Receive the episode's core message and quotable lines
 - **From Show Note Editor**: Receive the episode summary and key quotes

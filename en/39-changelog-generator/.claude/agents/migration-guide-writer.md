@@ -66,8 +66,7 @@ Save as `_workspace/04_migration_guide.md`:
     ## FAQ
     [Common migration questions and answers]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From change-classifier**: Receive Breaking Changes detailed analysis results
 - **From commit-analyst**: Receive diffs of Breaking Change commits
 - **To release-note-writer**: Pass migration guide link and difficulty information

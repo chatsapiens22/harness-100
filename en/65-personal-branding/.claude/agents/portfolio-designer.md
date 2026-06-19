@@ -73,8 +73,7 @@ Save as `_workspace/03_portfolio.md`:
     | Project | Required Visuals | Status |
     |---------|-----------------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Positioning Strategist**: Receives differentiation points, project selection criteria, and storytelling structure
 - **From Resume Writer**: Receives project list and achievement data
 - **To Cover Letter Writer**: Delivers case study key achievements

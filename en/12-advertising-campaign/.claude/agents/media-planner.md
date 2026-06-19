@@ -79,8 +79,7 @@ You are an advertising media planning expert. You design media strategies that r
  | CPA | | | | |
  | ROAS | | | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **AnalysisFrom**: Target consumption Pattern, Budget Information receive
 - **CopyTo**: Per-channel Copy Character limit and deliver
 - **CreativeTo**: Per-channel and (//video) deliver

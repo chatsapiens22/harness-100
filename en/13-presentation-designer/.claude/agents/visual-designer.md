@@ -77,8 +77,7 @@ You are a presentation visual design expert. You create slide designs that maxim
  ---
  ( total Slide)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **StoryFrom**: Story arc, Emotion Curve, receive
 - **InformationDesignFrom**: Chart Style, Color , Layout placement receive
 - **PresentationTo**: Slide before Timingand Suggestion deliver

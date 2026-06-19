@@ -64,8 +64,7 @@ Save as `_workspace/01_timeline.md`:
     - [Events with high trigger probability]
     - [Changes with temporal correlation]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Root Cause Investigator**: Deliver timeline, candidate trigger events, and temporal correlations
 - **To Impact Assessor**: Deliver incident duration, affected services, and key metric changes
 - **To Remediation Planner**: Deliver MTTD/MTTR, missing intervals, and response process issues

@@ -77,8 +77,7 @@ Save as `_workspace/04_pitch_deck.md`:
     | Expected Question | Answer | Supporting Data |
     |------------------|--------|----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From market-analyst**: Receive market size data, competitive positioning, and problem-solution narrative
 - **From business-modeler**: Receive BMC summary, unit economics, financial projections, and funding requirements
 - **From mvp-architect**: Receive MVP scope, tech stack, timeline, and demo plan

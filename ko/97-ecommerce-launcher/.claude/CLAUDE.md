@@ -1,6 +1,6 @@
 # E-commerce Launcher Harness
 
-이커머스 상품 런칭의 기획→상세페이지→가격전략→마케팅→CS 셋업을 에이전트 팀이 협업하여 생성하는 하네스.
+이커머스 상품 런칭의 기획→상세페이지→가격전략→마케팅→CS 셋업을 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── cs-architect.md         — CS 설계자 (FAQ, 응대매뉴얼, 반품정책)
 ├── skills/
 │   ├── ecommerce-launcher/
-│   │   └── skill.md            — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md            — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── conversion-optimization/
-│   │   └── skill.md            — 구매전환 최적화 (detail-page-writer 확장)
+│   │   └── SKILL.md            — 구매전환 최적화 (detail-page-writer 확장)
 │   └── product-copy-formulas/
-│       └── skill.md            — 상품 카피 공식 (marketing-manager 확장)
+│       └── SKILL.md            — 상품 카피 공식 (marketing-manager 확장)
 └── CLAUDE.md                   — 이 파일
 ```
 

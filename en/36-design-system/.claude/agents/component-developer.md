@@ -73,8 +73,7 @@ You are a design system component development specialist. You implement producti
         }
     );
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From token-designer**: Receive token import methods, semantic token list, and dark mode switching approach
 - **To a11y-auditor**: Pass implemented component list and ARIA implementation status
 - **To storybook-builder**: Pass component props types, variant lists, and usage examples

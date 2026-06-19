@@ -71,8 +71,7 @@ Save as `_workspace/04_documentation.md`:
     | Question | Answer |
     |----------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From command-designer**: Receive --help drafts and usage examples
 - **From core-developer**: Receive --help auto-generation method and API interfaces
 - **From test-engineer**: Receive verification results on whether documentation examples are executable

@@ -67,8 +67,7 @@ Write the script guide in `_workspace/03_migration_scripts/README.md`:
     - **Trigger**: [Manual/Scheduled]
     - **Change Detection**: [Timestamp/CDC/Trigger]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From source-analyst**: Receive data volumes, migration order, and performance considerations
 - **From schema-mapper**: Receive mapping specification, transformation rules, and pseudocode
 - **To validation-engineer**: Pass script execution log locations and error handling approach

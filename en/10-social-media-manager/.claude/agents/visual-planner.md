@@ -71,8 +71,7 @@ Save as `_workspace/03_visuals.md`:
 
     ### Post 2: ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive brand guide, platform-specific specs, and content types
 - **From Copywriter**: Receive text overlay content and carousel text
 - **To Hashtag Analyst**: Request visual trend-related hashtags

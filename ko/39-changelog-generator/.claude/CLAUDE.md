@@ -1,6 +1,6 @@
 # Changelog Generator Harness
 
-릴리스 관리의 git이력분석→변경분류→릴리스노트생성→마이그레이션가이드→공지문작성을 에이전트 팀이 협업하여 수행하는 하네스.
+릴리스 관리의 git이력분석→변경분류→릴리스노트생성→마이그레이션가이드→공지문작성을 전문가 서브에이전트들이 협업하여 수행하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── announcement-writer.md      — 공지문 작성 (블로그, SNS, 이메일)
 ├── skills/
 │   ├── changelog-generator/
-│       └── skill.md                — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│       └── SKILL.md                — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── semver-analyzer/
-│   │   └── skill.md                — SemVer 분석 (Breaking Change, 버전 범프)
+│   │   └── SKILL.md                — SemVer 분석 (Breaking Change, 버전 범프)
 │   └── commit-parser/
-│       └── skill.md                — 커밋 파싱 (정규식, 비정형 분류, 영향도)
+│       └── SKILL.md                — 커밋 파싱 (정규식, 비정형 분류, 영향도)
 └── CLAUDE.md                       — 이 파일
 ```
 

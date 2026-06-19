@@ -67,8 +67,7 @@ Save as `_workspace/04_remediation_plan.md`:
     - **Tracking Tool**: [JIRA/Notion/GitHub Issues]
     - **Completion Criteria**: All short-term items complete + 50%+ mid-term items started
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Root Cause Investigator**: Receive root cause, contributing factors, and Fault Tree
 - **From Impact Assessor**: Receive impact magnitude and SLA violation status
 - **From Timeline Reconstructor**: Receive MTTD/MTTR and response process issues

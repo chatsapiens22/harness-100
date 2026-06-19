@@ -72,8 +72,7 @@ You are a localization expert. You go beyond simple translation to create conten
  | Currency | | |
  | Units of measurement | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **TranslationFrom**: 1 Translated textand receive
 - **TerminologyManagementFrom**: market Terminology receive
 - **StyleTo**: Localization applicationand deliver

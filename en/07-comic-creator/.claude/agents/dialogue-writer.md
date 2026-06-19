@@ -60,8 +60,7 @@ Save as `_workspace/02_dialogue.md`:
     - Sound effect emphasis levels
     - Sections requiring special typography
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Storyboarder**: Receive per-panel situation, character emotions, and dialogue space information
 - **To Image Generator**: Deliver visual size/position/style requirements for sound effects
 - **To Comic Editor**: Deliver speech bubble types, reading order, and special typography requirements

@@ -73,8 +73,7 @@ Save as `_workspace/01_cost_analysis.md`:
     ## Notes for Competitive Analyst
     ## Notes for Value Assessor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Competitive Analyst**: Deliver cost-based price floor and target margin range
 - **To Value Assessor**: Deliver cost structure to provide a basis for value-cost gap analysis
 - **To Pricing Simulator**: Deliver BEP, margin structure, and economies of scale data

@@ -1,6 +1,6 @@
 # SOP Writer Harness
 
-표준운영절차(SOP)의 프로세스분석→절차서→체크리스트→교육자료→버전관리를 에이전트 팀이 협업하여 생성하는 하네스.
+표준운영절차(SOP)의 프로세스분석→절차서→체크리스트→교육자료→버전관리를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── version-controller.md   — 버전 관리 및 교차 검증 (변경 이력, 정합성 확인)
 ├── skills/
 │   ├── sop-writer/
-│   │   └── skill.md           — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md           — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── process-mapping/
-│   │   └── skill.md           — 프로세스 매핑 방법론 (process-analyst 확장)
+│   │   └── SKILL.md           — 프로세스 매핑 방법론 (process-analyst 확장)
 │   └── checklist-design/
-│       └── skill.md           — 체크리스트 설계 원칙 (checklist-designer 확장)
+│       └── SKILL.md           — 체크리스트 설계 원칙 (checklist-designer 확장)
 └── CLAUDE.md                  — 이 파일
 ```
 

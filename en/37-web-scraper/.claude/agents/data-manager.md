@@ -72,8 +72,7 @@ Save as `_workspace/04_data_storage.md`; save code to `_workspace/src/`:
 
     ## Handoff to monitor-operator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From parser-engineer**: Receive data schema, types, and normalization rules
 - **From crawler-developer**: Receive crawling speed and batch size information
 - **To monitor-operator**: Pass data quality metric thresholds and alert conditions

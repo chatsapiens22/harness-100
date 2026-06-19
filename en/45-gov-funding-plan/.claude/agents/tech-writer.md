@@ -57,8 +57,7 @@ Save as `_workspace/02_tech_section.md`:
     ## Handoff Notes for Biz Writer
     ## Handoff Notes for Submission Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From announcement-analyst**: Receive technical evaluation criteria and scoring weights
 - **To biz-writer**: Pass technical capabilities for commercialization narrative
 - **To budget-planner**: Pass equipment and personnel needs for budget allocation

@@ -75,8 +75,7 @@ Save as `_workspace/02_quest_design.md`:
     ## Notes for Dialogue Writer
     ## Notes for Branch Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Worldbuilder**: Receive faction conflicts, key characters, and location information
 - **To Dialogue Writer**: Deliver required dialogue lists per quest, NPC roles, and emotional context
 - **To Branch Architect**: Deliver branching points, choices, and outcome differences

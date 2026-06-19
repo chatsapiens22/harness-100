@@ -122,8 +122,7 @@ Save as `_workspace/05_local_guide.md`:
     - **Medical emergency**: [Steps]
     - **Flight issues**: [Steps]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Itinerary Designer**: Receive daily visit areas, meal times, and transit segments
 - **From Destination Analyst**: Receive cultural characteristics, safety info, and basic information
 - **From Budget Manager**: Receive daily budget and payment method information

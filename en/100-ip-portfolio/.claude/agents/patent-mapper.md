@@ -95,8 +95,7 @@ Save as `_workspace/02_ip_map.md`:
     | Area | Protection Level | Competitor Threat | Action Required |
     |------|-----------------|------------------|----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From IP Analyst**: Receive IP inventory, classification criteria, and priorities
 - **To Renewal Scheduler**: Deliver registration/expiration dates, renewal status, and family relationships
 - **To License Strategist**: Deliver rights scope and technology-product matrix

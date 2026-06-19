@@ -122,8 +122,7 @@ Save as `_workspace/04_esg_report.md`:
     | GRI Number | Item | Report Location | Omission Reason |
     |-----------|------|----------------|----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Environmental Analyst**: Receive environmental data, ratings, and climate risks
 - **From Social Assessor**: Receive social data, ratings, and human rights risks
 - **From Governance Reviewer**: Receive governance assessment, ratings, and compliance status

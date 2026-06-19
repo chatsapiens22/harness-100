@@ -64,8 +64,7 @@ Save as `_workspace/03_wiki_articles.md`:
     | No. | Title | Category | Status | Word Count |
     |-----|-------|----------|--------|------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Knowledge Collector**: Receives original content and sources for each knowledge item
 - **From Taxonomy Designer**: Receives category hierarchy, naming conventions, and metadata schema
 - **To Search Optimizer**: Delivers completed articles for search index optimization

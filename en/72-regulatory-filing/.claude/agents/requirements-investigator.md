@@ -80,8 +80,7 @@ Save as `_workspace/01_requirements_research.md`:
     ## Notes for Materials Coordinator
     ## Notes for Submission Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To the Document Preparer**: Convey the types of application forms, notes for each field, and legal references
 - **To the Materials Coordinator**: Convey the required documents list along with issuing authority, validity period, and format specifications for each document
 - **To the Submission Reviewer**: Convey the full requirements text, submission conditions at the jurisdictional agency, and correction criteria

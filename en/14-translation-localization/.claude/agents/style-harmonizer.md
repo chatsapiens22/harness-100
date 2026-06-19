@@ -57,8 +57,7 @@ Style and `_workspace/04_localization.md`in reflected, major Translation in . St
  - number: [ number , ]
  - Date: [YYYY.MM.DD]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **TranslationFrom**: Translated textof of and Writing style Information receive
 - **LocalizationbeforeFrom**: Localization applicationand receive
 - **TerminologyManagementFrom**: Terminology technique(vs, ) receive

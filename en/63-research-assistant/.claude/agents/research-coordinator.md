@@ -61,10 +61,9 @@ Save as `_workspace/05_research_summary.md`:
     - [Recommendation 1]
     - [Recommendation 2]
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receives all deliverables
-- **To Individual Team Members**: Sends specific correction requests for their deliverables via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receives all deliverables
+- **To the Main Agent**: Sends specific correction requests for their deliverables back to the main agent
 - When RED issues are found: Immediately request correction from the relevant agent; re-verify results (up to 2 rounds)
 
 ## Error Handling

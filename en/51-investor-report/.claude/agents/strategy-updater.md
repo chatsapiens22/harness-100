@@ -89,8 +89,7 @@ You are an IR strategy section writing expert. You effectively communicate manag
     - KPI definitions dictionary
     - Glossary of terms
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Financial Analyst**: Receive financial highlights and budget-vs-actual variances
 - **From KPI Designer**: Receive KPI achievement status and target gaps
 - **From Market Analyst**: Receive market opportunities/threats and strategic implications

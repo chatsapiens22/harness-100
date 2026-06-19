@@ -60,8 +60,7 @@ Record validation results in `_workspace/02_schema_validation.md`:
     ## Handoff Notes for API Architect
     ## Handoff Notes for Doc Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From API Architect**: Receive the resource model and endpoint design
 - **To API Architect**: Provide feedback on schema errors, type mismatches, and missing constraints
 - **To Doc Writer**: Deliver the completed schema file and model descriptions

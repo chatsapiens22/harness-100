@@ -58,8 +58,7 @@ Save as `_workspace/02_conversation_design.md`:
     ## Handoff Notes for NLU Developer
     ## Handoff Notes for Dialog Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From persona-architect**: Receive tone and manner guide and response patterns
 - **To nlu-developer**: Pass intent catalog, entity definitions, and training data examples
 - **To integration-engineer**: Pass conversation flows that require external system calls

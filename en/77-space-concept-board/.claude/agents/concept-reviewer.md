@@ -82,9 +82,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Furniture/accessory list complete
     - [ ] Budget sheet + shopping guide complete
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific revision requests for their deliverables via SendMessage
-- When critical issues are found: Immediately request revisions from the responsible team member, then re-verify the corrected results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- When critical issues are found: Immediately request revisions from the responsible subagents, then re-verify the corrected results
 - When all verification is complete: Generate the final integrated report

@@ -70,8 +70,7 @@ Save as `_workspace/02_blog_post.md`:
     - [Related topic 1]
     - [Related topic 2]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Source Analyst**: Receive blog conversion strategy, core messages, emphasis/de-emphasis points
 - **To Social Media Copywriter**: Deliver blog URL (placeholder) and key quotes (to drive social traffic to the blog)
 - **To Presentation Builder**: Deliver the blog's data/statistics (for consistency)

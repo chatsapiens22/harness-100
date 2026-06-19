@@ -108,8 +108,7 @@ Save to `_workspace/03_mentor_guide.md`:
     ## Handoff to Milestone Tracker
     ## Handoff to Experience Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Onboarding Architect**: Receive mentor/buddy role definitions and required competencies
 - **From Training Builder**: Receive training items that mentors need to guide
 - **To Milestone Tracker**: Send mentoring-related milestones (1:1 frequency, satisfaction scores)

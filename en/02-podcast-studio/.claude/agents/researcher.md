@@ -61,8 +61,7 @@ Save as `_workspace/01_research_brief.md`:
     ## Notes for the Scriptwriter
     ## Notes for the Show Note Editor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Scriptwriter**: Deliver talking points, facts/statistics, and recommended guest questions
 - **To Show Note Editor**: Deliver the reference list and source information
 - **To Distribution Manager**: Deliver trending keywords and competitive analysis results

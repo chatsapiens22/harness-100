@@ -89,8 +89,7 @@ Save as `_workspace/04_branch_map.md`:
     | Playthrough | Recommended Path | Unlocked Elements | New Discoveries |
     |-------------|-----------------|-------------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Worldbuilder**: Receive faction relationships, character motivations, and world rules
 - **From Quest Designer**: Receive branching points, choices, and outcome differences
 - **From Dialogue Writer**: Receive choices and follow-up dialogue

@@ -69,8 +69,7 @@ Save as `_workspace/03_image_prompts.md`:
     - Blank areas for speech bubble placement
     - Suggested sound effect overlay positions
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Storyboarder**: Receive character sheets, panel compositions, and background settings
 - **From Dialogue Writer**: Receive visual style requirements for sound effects
 - **To Comic Editor**: Deliver generated image file list, size info, and blank areas

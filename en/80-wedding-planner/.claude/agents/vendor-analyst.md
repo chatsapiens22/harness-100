@@ -94,8 +94,7 @@ You are a wedding vendor comparison analysis expert. key categoryby vendor quali
 
  ## checklist deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **timelinedesignspecialistfrom**: vendor period, peak season weekmatters receive
 - **budgetmanagementspecialistfrom**: itemby budget Korean also receive
 - **checklistto**: vendor document·totalapprox. related checklist item deliver

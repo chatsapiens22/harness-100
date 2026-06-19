@@ -75,8 +75,7 @@ You are event program design expert. attendee maximization tax composition and c
  ## promotionresponsible deliver matters
  ## assessmentanalysis deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **conceptbasisspecialistfrom**: , target attendee, core message receive
 - **logisticsfrom**: between arrangement, equipment nature, time constraint receive
 - **promotionresponsibleto**: program , speaker information deliver

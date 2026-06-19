@@ -99,8 +99,7 @@ Save as `_workspace/02_deduction_optimization.md`:
     ## Notes for Tax Calculation Engine
     ## Notes for Tax Savings Strategist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Income Analyst**: Receive comprehensive income amount, tax bracket, and income type breakdown
 - **To Tax Calculation Engine**: Deliver total income deductions, total tax credits, and exemption items
 - **To Tax Savings Strategist**: Deliver remaining deduction capacity, additional deductible items, and carryover deduction information

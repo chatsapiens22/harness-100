@@ -66,8 +66,7 @@ Save as `_workspace/03_critical_synthesis.md`:
     - [Suggestion 1]
     - [Suggestion 2]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Literature Searcher**: Receives the literature map and initial gap analysis
 - **From Note Taker**: Receives structured reading notes and inter-source connections
 - **To Reference Manager**: Delivers the list of citations used in the synthesis narrative

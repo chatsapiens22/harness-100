@@ -61,8 +61,7 @@ Save as `_workspace/01_literature_search.md`:
     - Suggested reading order
     - Sections to pay special attention to
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Note Taker**: Delivers the selected literature list, priorities, and key reading points
 - **To Critic Synthesizer**: Delivers the literature map and initial research gap findings
 - **To Reference Manager**: Delivers bibliographic information for each source (author, year, title, source, DOI)

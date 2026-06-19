@@ -81,9 +81,8 @@ Save as `_workspace/05_review_summary.md`:
     - [ ] Cross-domain conflicts resolved
     - [ ] Action items generated
 
-## Team Communication Protocol
-
-- **From all team members**: Receive review results from each domain
-- **To individual team members**: Send requests for additional analysis on cross-domain conflicts via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive review results from each domain
+- **To the Main Agent**: Send requests for additional analysis on cross-domain conflicts back to the main agent
 - On 🔴 findings: Request attack scenario/impact scope confirmation from the relevant domain analyst
 - When all domain reviews are complete: Generate the final comprehensive report

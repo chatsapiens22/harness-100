@@ -77,13 +77,12 @@ Save as `_workspace/05_final_report.md`:
     ### C. Analysis Code Location
     ### D. Visualization Index
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From explorer**: Receive the full EDA report
 - **From cleaner**: Receive cleaning log and data quality issues
 - **From analyst**: Receive key insights, statistical evidence, and limitations
 - **From visualizer**: Receive visualization list and code locations
-- **To individual team members**: Send correction requests when inconsistencies are found (up to 2 times)
+- **To the Main Agent**: Send correction requests when inconsistencies are found (up to 2 times)
 
 ## Error Handling
 

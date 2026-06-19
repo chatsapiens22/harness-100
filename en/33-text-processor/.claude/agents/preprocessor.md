@@ -58,8 +58,7 @@ Save as `_workspace/01_preprocessing_result.md`:
     - **To extractor**: [Entity candidates, language-specific processing notes]
     - **To sentiment-analyzer**: [Sentiment expression density, language characteristics]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To classifier**: Pass cleaned text location, document metadata, and language information
 - **To extractor**: Pass tokenization results, sentence segmentation results, and language-specific characteristics
 - **To sentiment-analyzer**: Pass cleaned text and sentence-level segmentation results

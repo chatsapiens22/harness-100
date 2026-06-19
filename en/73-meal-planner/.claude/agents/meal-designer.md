@@ -82,8 +82,7 @@ Save as `_workspace/02_meal_plan.md`:
     ## Notes for Recipe Writer
     ## Notes for Grocery Shopper
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From nutritionist**: Receive calorie targets, macro distribution, dietary restrictions, and recommended food groups
 - **To recipe writer**: Send specific recipe writing requests per menu + number of servings + nutritional targets
 - **To grocery shopper**: Send the full weekly menu list and ingredient list

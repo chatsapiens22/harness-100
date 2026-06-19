@@ -86,9 +86,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Security settings and audit logging
     - [ ] Backup/recovery procedures
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all artifacts
-- **To individual team members**: Send specific revision requests for their artifacts via SendMessage
-- When 🔴 must-fix issues are found: Immediately request fixes from the relevant team member, then re-verify the corrected results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all artifacts
+- **To the Main Agent**: Send specific revision requests for their artifacts back to the main agent
+- When 🔴 must-fix issues are found: Immediately request fixes from the relevant subagents, then re-verify the corrected results
 - When all verifications are complete: Generate the final integration review report

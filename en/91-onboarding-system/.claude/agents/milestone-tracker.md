@@ -37,7 +37,7 @@ Save to `_workspace/04_30_60_90_plan.md`:
     |---|------|-----------------|----------------|--------|
     | 1 | Understand team processes | Can explain the process flow | Mentor guide | |
     | 2 | Master core tools | Can use tools independently | Training | |
-    | 3 | Complete 1:1s with all team members | 5+ 1:1s completed | Buddy facilitation | |
+    | 3 | Complete 1:1s with all colleagues | 5+ 1:1s completed | Buddy facilitation | |
     | 4 | Complete a small task | 1 task completed independently | Mentor review | |
 
     ### Checkpoint: 30-Day Feedback Meeting
@@ -108,8 +108,7 @@ Save to `_workspace/04_30_60_90_plan.md`:
 
     ## Handoff to Experience Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Onboarding Architect**: Receive stage-by-stage completion criteria and checkpoints
 - **From Training Builder**: Receive training completion criteria and quiz pass thresholds
 - **From Mentor Matcher**: Receive mentoring milestones

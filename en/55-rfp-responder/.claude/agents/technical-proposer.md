@@ -62,8 +62,7 @@ Save as `_workspace/03_technical_proposal.md`:
 
     ## Requirements Traceability Matrix (RTM)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirement Analyst**: Receive technical requirements, evaluation points, hidden needs
 - **From Capability Matcher**: Receive performance records, team composition, differentiation points
 - **To Pricing Strategist**: Deliver schedule, effort estimates, and resource requirements

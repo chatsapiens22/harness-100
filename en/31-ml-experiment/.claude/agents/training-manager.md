@@ -81,8 +81,7 @@ Save as `_workspace/03_training_config.md`:
 
     ## Notes for Evaluation Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From model designer**: Receive model code, hyperparameter space, and optimizer settings
 - **From data engineer**: Receive data loader, recommended batch size, and data volume
 - **To evaluation analyst**: Communicate training curves, best model checkpoint, and experiment result logs

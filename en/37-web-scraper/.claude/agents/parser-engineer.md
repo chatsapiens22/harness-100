@@ -64,8 +64,7 @@ Save as `_workspace/03_parser_logic.md`; save code to `_workspace/src/`:
 
     ## Handoff to data-manager
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From target-analyst**: Receive data point mapping and DOM structure information
 - **From crawler-developer**: Receive raw data format and delivery method
 - **To data-manager**: Pass extracted data schema, types, and normalization rules

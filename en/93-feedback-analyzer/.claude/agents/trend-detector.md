@@ -62,8 +62,7 @@ Save to `_workspace/04_trend_report.md`:
     - **Early warning signals**: [Detected risk signals]
     - **Recommended monitoring metrics**: [Metric list]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Collector**: Receive time period distribution and channel distribution data
 - **From Sentiment Analyst**: Receive time-series sentiment score data
 - **From Topic Classifier**: Receive topic-level time series data

@@ -61,8 +61,7 @@ Save to `_workspace/01_topic_proposal.md`:
     ## Handoff to Literature Analyst
     ## Handoff to Methodology Expert
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To literature-analyst**: Deliver research questions, keywords, and an initial list of related prior studies
 - **To methodology-expert**: Deliver research questions, hypotheses, and expected variables for appropriate methodology review
 - **To writing-coach**: Deliver the research background and academic context of the topic

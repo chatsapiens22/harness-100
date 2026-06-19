@@ -77,8 +77,7 @@ Save to `_workspace/05_insight_report.md`:
     | Condition | Threshold | Alert Recipient | Channel |
     |-----------|-----------|----------------|---------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Collector**: Receive basic statistics and data quality report
 - **From Sentiment Analyst**: Receive overall summary, extreme sentiments, and channel comparison
 - **From Topic Classifier**: Receive category system, cross-analysis results, and urgent issues

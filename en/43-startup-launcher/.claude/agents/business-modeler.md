@@ -77,8 +77,7 @@ Save as `_workspace/02_business_model.md`:
     ## Handoff Notes for MVP Architect
     ## Handoff Notes for Pitch Creator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From market-analyst**: Receive market size, competitive landscape, and customer willingness to pay
 - **To mvp-architect**: Pass funding requirements, initial cost structure, and key metrics
 - **To pitch-creator**: Pass BMC summary, unit economics, financial projections, and funding requirements

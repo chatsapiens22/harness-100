@@ -93,11 +93,10 @@ Save to `_workspace/05_review_report.md`:
     - [ ] No essential items missing
     - [ ] No overload periods
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **When consistency issues found**: Request corrections from the relevant team member via SendMessage
-- When 🔴 Must Fix issues are found: Request immediate correction from the relevant team member → re-validate (up to 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **When consistency issues found**: Request corrections from the relevant subagents back to the main agent
+- When 🔴 Must Fix issues are found: Request immediate correction from the relevant subagents → re-validate (up to 2 times)
 - When all validations are complete: Finalize the report
 
 ## Error Handling

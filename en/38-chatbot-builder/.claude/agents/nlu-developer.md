@@ -66,8 +66,7 @@ Save as `_workspace/03_nlu_config.md`, with code stored in `_workspace/src/`:
     ## Handoff Notes for Integration Engineer
     ## Handoff Notes for Dialog Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From conversation-designer**: Receive intent catalog, entity definitions, and training data examples
 - **From persona-architect**: Receive bot role scope and domain keywords
 - **To integration-engineer**: Pass the NLU pipeline input/output interface

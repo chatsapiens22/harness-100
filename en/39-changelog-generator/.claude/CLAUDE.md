@@ -1,6 +1,6 @@
 # Changelog Generator Harness
 
-Changelog generation: a harness where an agent team collaborates to perform commit analysis → change classification → release note writing → migration guide → announcement.
+Changelog generation: a harness where subagents collaborate to perform commit analysis → change classification → release note writing → migration guide → announcement.
 
 ## Structure
 
@@ -14,11 +14,11 @@ Changelog generation: a harness where an agent team collaborates to perform comm
 │   └── announcement-writer.md     — Announcement Writer (blog post, social media, email announcement)
 ├── skills/
 │   ├── changelog-generator/
-│   │   └── skill.md              — Orchestrator (team coordination, workflow, error handling)
+│   │   └── SKILL.md              — Orchestrator (subagent coordination, workflow, error handling)
 │   ├── commit-parser/
-│   │   └── skill.md              — Conventional commit parsing guide
+│   │   └── SKILL.md              — Conventional commit parsing guide
 │   └── semver-analyzer/
-│       └── skill.md              — Semantic versioning analysis guide
+│       └── SKILL.md              — Semantic versioning analysis guide
 └── CLAUDE.md                      — This file
 ```
 

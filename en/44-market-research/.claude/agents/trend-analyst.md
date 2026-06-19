@@ -58,8 +58,7 @@ Save as `_workspace/04_trend_analysis.md`:
 
     ## Handoff Notes for Research Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From industry-analyst**: Receive regulatory trends and structural changes
 - **From competitor-analyst**: Receive competitor strategy trends
 - **From consumer-analyst**: Receive consumer behavior trends and emerging needs

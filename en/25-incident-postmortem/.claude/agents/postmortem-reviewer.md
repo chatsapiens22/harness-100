@@ -73,9 +73,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Remediation plan completed
     - [ ] Integrated postmortem report generated
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific remediation requests via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific remediation requests back to the main agent
 - When RED Must Fix items are found: Immediately request fixes -> re-verify (up to 2 times)
 - When all verification is complete: Trigger generation of the integrated postmortem report (`_workspace/postmortem_report.md`)

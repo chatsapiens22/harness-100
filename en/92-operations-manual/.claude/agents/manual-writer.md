@@ -68,8 +68,7 @@ Save to `_workspace/03_step_by_step_manual.md`:
     | Situation | Symptoms | Response | Escalation |
     |-----------|----------|----------|------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Document Analyst**: Receive raw step-by-step procedure data, glossary, and owner information
 - **From Flowchart Designer**: Receive completed flowcharts and RACI matrix for reference in the manual
 - **To FAQ Builder**: Send the list of exception situations from the manual

@@ -72,8 +72,7 @@ Save as `_workspace/02_bsc_mapping.md`:
     ## Handoff to SWOT Specialist
     ## Handoff to Strategy Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From OKR Designer**: Receive the OKR system and classify it across the four perspectives
 - **To SWOT Specialist**: Deliver strategic blind spots and weakness candidates discovered through BSC
 - **To Strategy Writer**: Deliver the strategy map and KPI system (as the foundation for roadmap development)

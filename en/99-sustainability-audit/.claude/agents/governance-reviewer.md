@@ -95,8 +95,7 @@ Save as `_workspace/03_governance_assessment.md`:
     ### To ESG Reporter
     ### To Improvement Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To ESG Reporter**: Deliver governance assessment data, ratings, and compliance status
 - **To Improvement Planner**: Deliver governance weaknesses, legal risks, and structural improvement needs
 - **To Environmental Analyst**: Respond with environmental internal control/policy existence verification

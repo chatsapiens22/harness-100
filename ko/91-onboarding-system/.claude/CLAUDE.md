@@ -1,6 +1,6 @@
 # Onboarding System Harness
 
-신규입사자 온보딩: 체크리스트→교육→멘토배정→30-60-90일 계획까지 에이전트 팀이 협업하여 생성하는 하네스.
+신규입사자 온보딩: 체크리스트→교육→멘토배정→30-60-90일 계획까지 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── experience-reviewer.md    — 경험 검증 (정합성, 개선, 보고서)
 ├── skills/
 │   ├── onboarding-system/
-│   │   └── skill.md              — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md              — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── learning-path-design/
-│   │   └── skill.md              — 학습 경로 설계 (training-builder 확장)
+│   │   └── SKILL.md              — 학습 경로 설계 (training-builder 확장)
 │   └── buddy-program-guide/
-│       └── skill.md              — 버디 프로그램 가이드 (mentor-matcher 확장)
+│       └── SKILL.md              — 버디 프로그램 가이드 (mentor-matcher 확장)
 └── CLAUDE.md                     — 이 파일
 ```
 

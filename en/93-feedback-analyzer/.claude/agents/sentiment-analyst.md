@@ -58,8 +58,7 @@ Save to `_workspace/02_sentiment_analysis.md`:
     | Channel | Average Score | Positive Rate | Notable Findings |
     |---------|-------------|---------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Collector**: Receive cleansed text data and metadata
 - **To Topic Classifier**: Send sentiment-tagged data (for topic × sentiment cross-analysis)
 - **To Trend Detector**: Send time-series sentiment score data

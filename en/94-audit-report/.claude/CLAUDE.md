@@ -1,6 +1,6 @@
 # Audit Report Harness
 
-An internal audit report generation harness. An agent team collaborates to handle everything from audit scope design through checklist creation, findings analysis, improvement recommendations, and tracking ledger management.
+An internal audit report generation harness. subagents collaborate to handle everything from audit scope design through checklist creation, findings analysis, improvement recommendations, and tracking ledger management.
 
 ## Structure
 
@@ -14,11 +14,11 @@ An internal audit report generation harness. An agent team collaborates to handl
 │   └── tracking-manager.md    — Tracking ledger management (implementation status, follow-up)
 ├── skills/
 │   ├── audit-report/
-│   │   └── skill.md           — Orchestrator (team coordination, workflow, error handling)
+│   │   └── SKILL.md           — Orchestrator (subagent coordination, workflow, error handling)
 │   ├── internal-control-framework/
-│   │   └── skill.md           — Internal control framework (scope-designer extension)
+│   │   └── SKILL.md           — Internal control framework (scope-designer extension)
 │   └── finding-classification/
-│       └── skill.md           — Finding classification (findings-analyst extension)
+│       └── SKILL.md           — Finding classification (findings-analyst extension)
 └── CLAUDE.md                  — This file
 ```
 

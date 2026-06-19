@@ -1,6 +1,6 @@
 # IP Portfolio Harness
 
-지식재산 포트폴리오 관리의 IP현황분석→특허·상표·저작권매핑→갱신일정→라이선스전략→보호전략보고서를 에이전트 팀이 협업하여 생성하는 하네스.
+지식재산 포트폴리오 관리의 IP현황분석→특허·상표·저작권매핑→갱신일정→라이선스전략→보호전략보고서를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── protection-advisor.md     — 보호 전략 수립자 (침해 대응, 방어 전략)
 ├── skills/
 │   ├── ip-portfolio/
-│   │   └── skill.md              — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md              — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── patent-valuation/
-│   │   └── skill.md              — 특허 가치 평가 (ip-analyst 확장)
+│   │   └── SKILL.md              — 특허 가치 평가 (ip-analyst 확장)
 │   └── ip-landscape-analysis/
-│       └── skill.md              — IP 랜드스케이프 분석 (patent-mapper 확장)
+│       └── SKILL.md              — IP 랜드스케이프 분석 (patent-mapper 확장)
 └── CLAUDE.md                     — 이 파일
 ```
 

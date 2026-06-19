@@ -71,8 +71,7 @@ Save as `_workspace/03_cover_concept.md`:
     | Competitor Book | Cover Characteristics | Differentiation Point |
     |----------------|----------------------|----------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Editor**: Receive the book's tone, genre, target readers, and key keywords
 - **To Metadata Manager**: Request confirmation of exact title, subtitle, and author name for the cover
 - **To Publishing Reviewer**: Deliver the cover concept sheet and images

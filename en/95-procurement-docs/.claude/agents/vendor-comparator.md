@@ -72,8 +72,7 @@ Save to `_workspace/02_vendor_comparison.md`:
     - **1st choice**: [Vendor] — [Rationale]
     - **2nd choice**: [Vendor] — [Rationale]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirements Definer**: Receive requirements list, minimum vendor qualifications, and budget range
 - **To Evaluation Designer**: Send vendor information and comparison item list
 - **To Contract Reviewer**: Send vendor-specific license models and clause highlights

@@ -70,11 +70,10 @@ Save to `_workspace/05_final_opinion.md`:
     | Document | Required | Status |
     |---------|----------|--------|
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests for their deliverables via SendMessage
-- If Red inconsistencies found: Request immediate revision from the relevant team member, re-verify (up to 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- If Red inconsistencies found: Request immediate revision from the relevant subagents, re-verify (up to 2 times)
 
 ## Error Handling
 

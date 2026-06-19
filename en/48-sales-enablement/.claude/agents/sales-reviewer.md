@@ -73,8 +73,7 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Presentation outline complete
     - [ ] Follow-up plan complete
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests for their deliverables via SendMessage
-- When RED Must Fix items are found: Immediately request revisions from the relevant team member, then re-verify the corrected output (up to 2 iterations)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- When RED Must Fix items are found: Immediately request revisions from the relevant subagents, then re-verify the corrected output (up to 2 iterations)

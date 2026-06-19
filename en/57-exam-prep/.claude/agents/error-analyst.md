@@ -75,8 +75,7 @@ Save to `_workspace/05_error_analysis.md`:
 
     ## Recommendations for Next Mock Exam
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From trend-analyst**: Receive characteristics of high-error-rate questions and compare with error patterns
 - **From diagnostician**: Receive initial weakness patterns to track improvement
 - **To learning-designer**: Deliver remediation items and request study plan updates

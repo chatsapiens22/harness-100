@@ -78,8 +78,7 @@ Save as `_workspace/04_nutrition_plan.md`:
 
     ## Notes for Template Builder
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Program Designer**: Receive exercise intensity, volume, periodization schedule, and goals
 - **From Exercise Guide**: Receive list of high-intensity exercises and session durations
 - **To Template Builder**: Deliver nutrition tracking items (calories, hydration, body weight, etc.)

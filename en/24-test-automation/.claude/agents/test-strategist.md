@@ -77,8 +77,7 @@ Save as `_workspace/01_test_strategy.md`:
     ## Notes for Unit Tester
     ## Notes for Integration Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Unit Tester**: Deliver test scope, mocking strategy, and tool configuration
 - **To Integration Tester**: Deliver integration test scope, test environment, and external dependency strategy
 - **To Coverage Analyst**: Deliver quality gate criteria and risk-based priorities

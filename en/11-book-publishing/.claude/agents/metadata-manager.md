@@ -80,8 +80,7 @@ Save as `_workspace/04_metadata.md`:
     - **License**: [All rights / Specific rights transfer / CC License]
     - **Disclaimer**: [If needed]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Editor**: Receive title, subtitle, genre, key keywords, and length information
 - **From Proofreader**: Receive the finalized exact notation of the title and subtitle
 - **To Cover Designer**: Deliver exact title, subtitle, and author name

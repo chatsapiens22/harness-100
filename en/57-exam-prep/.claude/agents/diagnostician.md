@@ -69,8 +69,7 @@ Save to `_workspace/02_diagnosis_report.md`:
     ## Handoff to Learning Designer
     ## Handoff to Examiner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From trend-analyst**: Receive frequently tested areas and trap type information to incorporate into diagnostic item design
 - **To learning-designer**: Deliver weakness area priorities, weakness types, and goal gap analysis results
 - **To examiner**: Deliver weak areas and weakness types so the mock exam can concentrate items in those areas

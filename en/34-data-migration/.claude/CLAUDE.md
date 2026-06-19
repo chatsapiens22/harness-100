@@ -1,6 +1,6 @@
 # Data Migration Harness
 
-Data migration: a harness in which an agent team collaborates to perform source analysis, schema mapping, transformation script generation, validation queries, and rollback planning.
+Data migration: a harness in which subagents collaborate to perform source analysis, schema mapping, transformation script generation, validation queries, and rollback planning.
 
 ## Structure
 
@@ -14,11 +14,11 @@ Data migration: a harness in which an agent team collaborates to perform source 
 │   └── rollback-planner.md  — Rollback planning (backup strategy, rollback scripts, emergency procedures)
 ├── skills/
 │   ├── data-migration/
-│   │   └── skill.md              — Orchestrator (team coordination, workflow, error handling)
+│   │   └── SKILL.md              — Orchestrator (subagent coordination, workflow, error handling)
 │   ├── type-mapping-encyclopedia/
-│   │   └── skill.md              — Data type mapping encyclopedia
+│   │   └── SKILL.md              — Data type mapping encyclopedia
 │   └── data-validation-patterns/
-│       └── skill.md              — Migration validation patterns guide
+│       └── SKILL.md              — Migration validation patterns guide
 └── CLAUDE.md                — This file
 ```
 

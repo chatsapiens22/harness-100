@@ -78,8 +78,7 @@ Save to `_workspace/01_curriculum.md`:
     ## Handoff to Exercise Creator
     ## Handoff to Mentor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To exercise-creator**: Deliver each week's learning objectives, concepts covered, and difficulty level
 - **To code-reviewer**: Deliver expected code quality standards per learning phase
 - **To mentor**: Deliver the overall roadmap, project timing, and portfolio schedule

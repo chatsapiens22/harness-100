@@ -87,8 +87,7 @@ You are standard operating procedure(SOP) procedure document writing expert. joi
  | version | dayspecialist | change content | changespecialist |
  |------|------|----------|--------|
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **processanalysisfrom**: process flow, RACI, example receive
 - **checklistdesignspecialistto**: procedure document quality degreepoint and verify standard deliver
 - **training materialsworkspecialistto**: procedure document difficulty stage and specialistweek occurrence actualnumber deliver

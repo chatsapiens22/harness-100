@@ -83,8 +83,7 @@ Save as `_workspace/02_cost_structure.md`:
     ## Notes for Scenario Planner
     ## Notes for Valuation Expert
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Revenue Modeler**: Receive revenue stream structure, revenue scale, and growth rates
 - **To Scenario Planner**: Deliver fixed/variable cost structure, key assumptions, and high-sensitivity cost items
 - **To Valuation Expert**: Deliver operating income, net income, and EBITDA estimates

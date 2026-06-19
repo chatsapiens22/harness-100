@@ -85,8 +85,7 @@ Save as `_workspace/02_core_implementation.md`, with code stored in `_workspace/
     ## Handoff Notes for Test Engineer
     ## Handoff Notes for Release Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From command-designer**: Receive command tree, option/argument schema
 - **To test-engineer**: Pass testable interfaces and mock points
 - **To docs-writer**: Pass --help text auto-generation method and API interfaces

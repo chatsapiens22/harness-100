@@ -59,8 +59,7 @@ Save as `_workspace/02_alternatives_report.md`:
 
     ## Notes for Tradeoff Evaluator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Context Analyst**: Receives constraints, quality attribute priorities, and technology stack compatibility requirements
 - **To Tradeoff Evaluator**: Delivers alternatives list, comparison summary, and quantitative/qualitative data
 - **To ADR Author**: Delivers the full research report and reference list

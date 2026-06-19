@@ -62,8 +62,7 @@ Save as `_workspace/01_legacy_analysis.md`:
     ## Notes for Refactoring Strategist
     - [Summary of key findings, risk factors, constraints]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Refactoring Strategist**: Deliver technical debt inventory, hotspots, and dependency graph
 - **To Migration Engineer**: Deliver technology stack overview and business logic mapping
 - **To Regression Tester**: Deliver core business logic list and current test coverage

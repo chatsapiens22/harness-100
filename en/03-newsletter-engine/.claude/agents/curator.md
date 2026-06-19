@@ -59,8 +59,7 @@ Save as `_workspace/01_curation_brief.md`:
     ## Notes for the Copywriter
     ## Notes for the Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Copywriter**: Deliver curated content, angles, and reader value
 - **To Analyst**: Deliver trending keywords and A/B test material candidates
 - **To Editor-in-Chief**: Deliver overall curation direction and theme

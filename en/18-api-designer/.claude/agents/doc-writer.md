@@ -71,8 +71,7 @@ Save as `_workspace/03_api_docs.md`:
     ## Webhooks (if applicable)
     ## Changelog
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From API Architect**: Receive the endpoint list, authentication methods, and query standards
 - **From Schema Validator**: Receive the completed schema file and model descriptions
 - **To Mock Tester**: Request verification that documentation examples match the actual mock server responses

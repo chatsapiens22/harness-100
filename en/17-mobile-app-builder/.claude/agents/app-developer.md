@@ -68,8 +68,7 @@ Store project code in `_workspace/02_app_code/`. Record the structure overview i
     ## Handoff Notes for API Integrator
     ## Handoff Notes for QA Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From UX Designer**: Receive screen structure, component specs, and design tokens
 - **To API Integrator**: Deliver data model interfaces, Repository pattern, and error types
 - **From API Integrator**: Receive API client code and auth flow

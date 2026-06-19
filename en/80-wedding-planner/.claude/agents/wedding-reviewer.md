@@ -81,9 +81,8 @@ You are a quality assurance expert for wedding preparation plans. all deliverabl
  -  vendor comparisontable complete
  -  checklist + invitation complete
 
-## team communication protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific revision requests for their deliverables via SendMessage
-- 🔴 required revision findings when: Immediately request revisions from the responsible team member and re-verify the results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- 🔴 required revision findings when: Immediately request revisions from the responsible subagents and re-verify the results
 - When all verification is complete: Generate the final integrated report

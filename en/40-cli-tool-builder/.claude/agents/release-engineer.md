@@ -71,8 +71,7 @@ Save as `_workspace/05_release_config.md`, with config files stored in `_workspa
     - **Version Source**: [pyproject.toml/package.json]
     - **Version Bump Command**: [Command]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From core-developer**: Receive build command, entry point, and dependency list
 - **From test-engineer**: Receive test commands and coverage configuration for CI inclusion
 - **From docs-writer**: Receive README inclusion path and man page installation location

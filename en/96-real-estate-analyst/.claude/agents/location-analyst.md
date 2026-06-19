@@ -85,8 +85,7 @@ Save to `_workspace/02_location_analysis.md`:
     ## Future Location Change Forecast (3-5 Years)
     - [Change factors and expected impact]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Market Researcher**: Receive regional market data, supply/demand, and policy changes
 - **To Profitability Analyst**: Send location score, competing property comparison, and development catalyst impact
 - **To Risk Assessor**: Send development catalyst uncertainty, nuisance facilities, and environmental risks

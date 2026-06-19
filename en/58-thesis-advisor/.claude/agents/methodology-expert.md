@@ -76,8 +76,7 @@ Save to `_workspace/03_methodology_design.md`:
 
     ## Handoff to Writing Coach
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-explorer**: Receive research questions, hypotheses, and expected variables
 - **From literature-analyst**: Receive methodology trends from prior studies and the theoretical framework
 - **To writing-coach**: Deliver the full methodology design for incorporation into the Methods chapter

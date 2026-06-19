@@ -78,8 +78,7 @@ You are a specialist advertising copy writer. You write persuasive ad copy that 
  - ****: [1/2/3]
  - **taboo expression**: [ /expression]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **AnalysisFrom**: Target Insight, core Message , USP receive
 - **CreativeTo**: Copy-Visual Integration lineand core Message deliver
 - **To**: Per-channel Copy beforeand Character limit deliver

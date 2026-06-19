@@ -1,6 +1,6 @@
 # Public Speaking Harness
 
-퍼블릭스피킹 종합의 연설문→발표대본→토론준비서→Q&A예상답변→리허설가이드를 에이전트 팀이 협업하여 생성하는 하네스.
+퍼블릭스피킹 종합의 연설문→발표대본→토론준비서→Q&A예상답변→리허설가이드를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── rehearsal-coach.md      — 리허설 코치 및 교차 검증 (전달력, 정합성)
 ├── skills/
 │   ├── public-speaking/
-│   │   └── skill.md           — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md           — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── rhetoric-patterns/
-│   │   └── skill.md           — 수사학 패턴 라이브러리 (speech-writer 확장)
+│   │   └── SKILL.md           — 수사학 패턴 라이브러리 (speech-writer 확장)
 │   └── audience-engagement/
-│       └── skill.md           — 청중 참여 전략 (audience-analyst 확장)
+│       └── SKILL.md           — 청중 참여 전략 (audience-analyst 확장)
 └── CLAUDE.md                  — 이 파일
 ```
 

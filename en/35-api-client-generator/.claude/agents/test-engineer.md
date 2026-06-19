@@ -64,8 +64,7 @@ Record coverage targets in `_workspace/04_tests/README.md`:
     ## Mock Server Setup
     [How to configure the mock server, how to add custom responses]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From spec-parser**: Receive per-endpoint request/response examples and error cases
 - **From type-generator**: Receive per-type valid test data factories
 - **From sdk-developer**: Receive public API list, test entry points, and mocking points

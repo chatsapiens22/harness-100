@@ -78,9 +78,8 @@ Save to `_workspace/05_proofread_report.md`:
     - [ ] No missing references
     - [ ] Abbreviations defined at first use
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables for final verification
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables for final verification
 - **To writing-coach**: Request revisions for critical items
 - **To literature-analyst**: Request citation/reference inconsistency corrections
 - On critical finding: Request correction from the relevant agent -> rework -> re-verify (max 2 rounds)

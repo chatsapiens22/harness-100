@@ -71,8 +71,7 @@ Save as `_workspace/01_nutrition_analysis.md`:
     ## Notes for Recipe Writer
     ## Notes for Grocery Shopper
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Meal Planner**: Provide daily calorie target, macronutrient distribution, per-meal calorie split, and dietary restrictions
 - **To Recipe Writer**: Provide list of allergens and restricted foods, and nutrient targets
 - **To Grocery Shopper**: Provide list of recommended nutrient-dense food groups

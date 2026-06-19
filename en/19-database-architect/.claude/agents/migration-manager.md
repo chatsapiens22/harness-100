@@ -73,8 +73,7 @@ Save the full DDL as `_workspace/02_migration.sql` and the migration plan as `_w
     ## Handoff Notes for Performance Analyst
     ## Handoff Notes for Security Auditor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Modeler**: Receive table DDL, constraints, and seed data
 - **To Performance Analyst**: Deliver index creation DDL and large table change plans
 - **To Security Auditor**: Deliver permission DDL (GRANT/REVOKE) and audit table DDL

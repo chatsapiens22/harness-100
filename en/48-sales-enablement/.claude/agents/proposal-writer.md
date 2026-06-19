@@ -63,8 +63,7 @@ Save as `_workspace/02_proposal.md`:
     ## Why Us
     ## Next Steps
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Customer Analyst**: Receive pain points, BANT assessment, and competitive landscape
 - **To Presenter**: Deliver core value proposition, ROI highlights, and case studies
 - **To Follow-up Manager**: Deliver pricing options, anticipated objections, and next steps

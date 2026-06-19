@@ -105,8 +105,7 @@ Save as `_workspace/02_itinerary.md` and `_workspace/03_accommodation.md`:
     - Recommended booking platforms:
     - Things to verify (cancellation policy, breakfast, airport shuttle, etc.):
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Destination Analyst**: Receive attraction list, required time, operating hours, and geographic info
 - **To Budget Manager**: Transmit daily estimated costs (admission, transport, meals) and accommodation budget
 - **To Local Guide**: Transmit daily visit areas, meal times, and required transportation

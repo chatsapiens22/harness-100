@@ -97,8 +97,7 @@ Save to `_workspace/01_program_design.md` and `_workspace/02_weekly_schedule.md`
     | Week | Volume Change | Intensity Change | Key Focus |
     |------|---------------|------------------|-----------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Exercise Guide**: Deliver the list of exercises in the program along with each exercise's purpose and precautions
 - **To Nutrition Coordinator**: Deliver training intensity, volume, and goals (for calorie and macro calculations)
 - **To Template Builder**: Deliver variables to track (weight, reps, RPE, etc.) and periodization schedule

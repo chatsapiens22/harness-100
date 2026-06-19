@@ -91,8 +91,7 @@ Save as `_workspace/04_process_design.md`:
     - Internal audit plan
     - CPO/DPO reporting structure
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Legal Analyst**: Receives list of legal obligations
 - **From PIA Practitioner**: Receives safeguard recommendations and technical requirements
 - **From Consent Document Author**: Receives consent collection timing and consent management requirements

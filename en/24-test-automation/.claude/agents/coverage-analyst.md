@@ -72,8 +72,7 @@ Save as `_workspace/04_coverage_report.md`:
     | Phase | Duration | Target Coverage | Target Modules | Additional Tests |
     |-------|----------|----------------|---------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive quality gate criteria and risk-based priorities
 - **From Unit Tester**: Receive list of written tests and target code
 - **From Integration Tester**: Receive integration test list

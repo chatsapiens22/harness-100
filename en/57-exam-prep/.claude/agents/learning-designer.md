@@ -75,8 +75,7 @@ Save to `_workspace/03_learning_plan.md`:
 
     ## Handoff to Examiner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From trend-analyst**: Receive predicted exam areas and frequently tested concepts to inform study priorities
 - **From diagnostician**: Receive weak areas, weakness types, and goal gap data to design customized methods
 - **To examiner**: Deliver study progress-appropriate mock exam scope and difficulty level

@@ -67,8 +67,7 @@ Save to `_workspace/02_claims.md`:
     ## 5. Notes for Specification Writer
     ## 6. Notes for Drawing Designer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Prior Art Researcher**: Receive differentiation points versus prior art and claim scope design direction
 - **To Specification Writer**: Deliver all terms and elements used in claims (to satisfy specification support requirements)
 - **To Drawing Designer**: Deliver the structure of each claim element for drawing reflection

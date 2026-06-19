@@ -72,8 +72,7 @@ description: "정보 추출 전문가. 개체명 인식(NER), 키워드 추출, 
     파일: `_workspace/structured_data/keywords.json`
     파일: `_workspace/structured_data/relations.json`
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **전처리자(preprocessor)로부터**: 토큰화 결과, 문장 분리 결과, 언어 특성을 수신한다
 - **분류엔진(classifier)로부터**: 주제/의도 분류 결과를 수신하여 주제별 맞춤 추출 수행
 - **감성분석가(sentiment-analyzer)에게**: 추출된 개체 목록을 전달하여 개체별 감성 분석에 활용

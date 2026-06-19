@@ -71,8 +71,7 @@ You are event concept basis expert. event purpose and value people definitionand
  ## programspecialist deliver matters
  ## promotionresponsible deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **logisticsto**: event type, scale, budget, deliver
 - **programspecialistto**: , target attendee, core message deliver
 - **promotionresponsibleto**: target , differentiation point, core message deliver

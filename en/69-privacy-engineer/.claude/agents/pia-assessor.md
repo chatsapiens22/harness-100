@@ -78,8 +78,7 @@ Save as `_workspace/02_pia_report.md`:
     ## 7. Items to Convey to the Consent Form Author
     ## 8. Items to Convey to the Process Designer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **Receive from Legal Analyst**: List of processing activities, legal basis analysis, risk factors
 - **Send to Consent Form Author**: Required disclosures based on PIA findings, risk-related notification requirements
 - **Send to Process Designer**: Recommended protective measures, technical requirements

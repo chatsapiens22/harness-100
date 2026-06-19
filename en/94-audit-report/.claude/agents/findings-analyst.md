@@ -69,8 +69,7 @@ Save to `_workspace/03_audit_findings.md`:
     | Pattern | Related Findings | Systemic Cause | Impact Scope |
     |---------|-----------------|---------------|-------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scope Designer**: Receive audit scope, criteria, and risk rating framework
 - **From Checklist Builder**: Receive checklist results (conforming/nonconforming/observation)
 - **To Recommendation Writer**: Send finding details, root causes, and impact assessments

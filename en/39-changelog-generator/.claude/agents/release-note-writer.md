@@ -72,8 +72,7 @@ Save as `_workspace/03_release_notes.md`:
     ---
     **Full Changelog**: [previous version]...[current version]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From change-classifier**: Receive classified change list and user impact assessment
 - **From commit-analyst**: Receive contributor list and PR/issue numbers
 - **To migration-guide-writer**: Request migration guide link for Breaking Change items
