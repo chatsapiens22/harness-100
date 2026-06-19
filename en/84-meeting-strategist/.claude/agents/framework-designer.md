@@ -76,8 +76,7 @@ You are meeting decision-making framework expert. attendee data basedas quality 
  ## decision-making guide summary
  [each agenda item core judgment point 1degree summary]
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **agenda itemdesignspecialistfrom**: decision-making agenda item and initial option receive
 - **backgroundresearchKRWfrom**: decision-making related data, constraint condition receive
 - **documenttemplateto**: decision-making basisrecord and table deliver

@@ -64,8 +64,7 @@ Save as `_workspace/01_source_analysis.md`:
     ## Handoff to script-developer
     ## Handoff to validation-engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To schema-mapper**: Pass source schema details, data types, constraints, and dependency graph
 - **To script-developer**: Pass data volumes, migration order, and performance considerations
 - **To validation-engineer**: Pass data quality issues, integrity rules, and expected values

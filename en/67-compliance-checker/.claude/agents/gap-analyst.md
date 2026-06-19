@@ -76,8 +76,7 @@ Save to `_workspace/03_gap_analysis.md`:
 
     ## 7. Notes for Remediation Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Law Analyst**: Receive full obligation mapping, penalty levels, and priority information
 - **From Status Auditor**: Receive detailed compliance status, high-risk non-compliance items, and evidence list
 - **To Remediation Planner**: Deliver priority matrix, root cause analysis, and recommended deadlines

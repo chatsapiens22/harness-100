@@ -68,8 +68,7 @@ Save as `_workspace/05_impact_assessment.md`:
     - [ ] [Verification item 2]
     - [ ] Review this ADR's status (Maintain / Supersede / Deprecate)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Context Analyst**: Receives the stakeholder map and architecture dependencies
 - **From Alternative Researcher**: Receives migration complexity for each alternative
 - **From Tradeoff Evaluator**: Receives the selected alternative's risks and mitigation strategies

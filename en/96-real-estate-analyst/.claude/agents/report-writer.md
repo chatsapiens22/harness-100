@@ -97,8 +97,7 @@ Save to `_workspace/05_investment_report.md`:
     - **Estimation scope**: [Scope]
     - **Items not included in analysis**: [Items]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Market Researcher**: Receive market assessment and macro environment summary
 - **From Location Analyst**: Receive overall location score and key strengths/weaknesses
 - **From Profitability Analyst**: Receive yield metrics summary and scenario-based return comparison

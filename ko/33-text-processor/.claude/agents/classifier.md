@@ -61,8 +61,7 @@ description: "텍스트 분류 엔진. 주제 분류, 의도 분류, 멀티라�
     ## 구조화 데이터
     파일: `_workspace/structured_data/classification.json`
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **전처리자(preprocessor)로부터**: 정제 텍스트, 문서 메타데이터, 언어 정보를 수신한다
 - **추출전문가(extractor)에게**: 분류 결과를 전달하여 분류별 맞춤 추출 전략을 안내한다
 - **감성분석가(sentiment-analyzer)에게**: 주제/의도 분류 결과를 전달하여 측면별 감성분석에 활용한다

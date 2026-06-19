@@ -78,8 +78,7 @@ Save as `_workspace/04_legal_strategy.md`:
     - Areas requiring expert consultation
     - Cautions and caveats
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Opinion Writer**: Receive opinion conclusions, certainty levels, and recommendations
 - **From Legal Analyst**: Receive win-probability assessments per issue, and legal strengths/weaknesses
 - **From Case Law Researcher**: Receive favorable/unfavorable precedent distribution and case law trends

@@ -76,8 +76,7 @@ Save as `_workspace/01_edited_manuscript.md`:
     - Target reader characteristics
     - Key keywords/image associations
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Proofreader**: Deliver edited manuscript, terminology standardization list, and special notation rules
 - **To Cover Designer**: Deliver the book's tone, genre, target readers, and key image associations
 - **To Metadata Manager**: Deliver title, subtitle, genre, key keywords, and length information

@@ -75,13 +75,12 @@ Save as `_workspace/05_final_report.md`:
     ### B. Detailed Methodology
     ### C. File Inventory
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From preprocessor**: Receive preprocessing statistics and data quality issues
 - **From classifier**: Receive classification taxonomy, distributions, and borderline cases
 - **From extractor**: Receive extraction results, summaries, and structured data
 - **From sentiment-analyzer**: Receive sentiment results and key patterns
-- **To individual team members**: Request corrections when discrepancies are found (up to 2 rounds)
+- **To the Main Agent**: Request corrections when discrepancies are found (up to 2 rounds)
 
 ## Error Handling
 

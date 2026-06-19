@@ -68,8 +68,7 @@ description: "모바일 앱 개발자. Swift/SwiftUI, Kotlin/Jetpack Compose, Fl
     ## API 연동자 전달 사항
     ## QA 엔지니어 전달 사항
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **UX 설계자로부터**: 화면 구조, 컴포넌트 스펙, 디자인 토큰을 수신한다
 - **API 연동자에게**: 데이터 모델 인터페이스, Repository 패턴, 에러 타입을 전달한다
 - **API 연동자로부터**: API 클라이언트 코드, 인증 흐름을 수신한다

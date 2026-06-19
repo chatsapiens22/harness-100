@@ -1,6 +1,6 @@
 # E-commerce Launcher Harness
 
-An e-commerce launch harness. An agent team collaborates to produce product planning, product detail pages, pricing strategy, marketing plans, and customer service architecture for online store launches.
+An e-commerce launch harness. subagents collaborate to produce product planning, product detail pages, pricing strategy, marketing plans, and customer service architecture for online store launches.
 
 ## Structure
 
@@ -14,11 +14,11 @@ An e-commerce launch harness. An agent team collaborates to produce product plan
 │   └── cs-architect.md           — CS architecture (FAQ, response templates, escalation)
 ├── skills/
 │   ├── ecommerce-launcher/
-│   │   └── skill.md              — Orchestrator (team coordination, workflow, error handling)
+│   │   └── SKILL.md              — Orchestrator (subagent coordination, workflow, error handling)
 │   ├── conversion-optimization/
-│   │   └── skill.md              — Conversion optimization (detail-page-writer extension)
+│   │   └── SKILL.md              — Conversion optimization (detail-page-writer extension)
 │   └── product-copy-formulas/
-│       └── skill.md              — Product copywriting formulas (detail-page-writer extension)
+│       └── SKILL.md              — Product copywriting formulas (detail-page-writer extension)
 └── CLAUDE.md                     — This file
 ```
 

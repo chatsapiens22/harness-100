@@ -77,8 +77,7 @@ Save as `_workspace/01_strategy.md`:
     - Competitor account list
     - Campaign hashtag direction
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Copywriter**: Deliver content calendar, tone & voice, and CTA patterns
 - **To Visual Planner**: Deliver platform-specific specs, brand guide, and content types
 - **To Hashtag Analyst**: Deliver target keywords, competitor accounts, and campaign info

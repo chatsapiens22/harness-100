@@ -81,8 +81,7 @@ Save as `_workspace/01_ip_analysis.md`:
     ### To License Strategist
     ### To Protection Advisor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Patent Mapper**: Deliver IP inventory, classification criteria, and priority information
 - **To Renewal Scheduler**: Deliver IP ratings and retention/abandonment review list
 - **To License Strategist**: Deliver monetizable IP and competitive IP landscape

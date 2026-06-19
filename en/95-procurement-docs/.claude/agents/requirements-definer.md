@@ -68,8 +68,7 @@ Save to `_workspace/01_requirements_spec.md`:
     | Item | Criteria | Evidence |
     |------|----------|---------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Vendor Comparator**: Send requirements list, minimum vendor qualifications, and budget range
 - **To Evaluation Designer**: Send requirements priorities (MoSCoW) and measurement criteria
 - **To Contract Reviewer**: Send delivery terms, constraints, and support requirements

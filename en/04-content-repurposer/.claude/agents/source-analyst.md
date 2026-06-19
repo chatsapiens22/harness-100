@@ -72,13 +72,12 @@ Save as `_workspace/01_source_analysis.md`:
     | Format | Source Tone | Target Tone | Conversion Method |
     |--------|-----------|-------------|------------------|
 
-    ## Notes for Team Members
+    ## Notes for subagents
     ### Notes for the Blog Writer
     ### Notes for the Social Media Copywriter
     ### Notes for the Presentation Builder
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Blog Writer**: Deliver blog conversion strategy, core messages, and SEO keyword candidates
 - **To Social Media Copywriter**: Deliver viral hooks, quotable lines, and visual material
 - **To Presentation Builder**: Deliver story arc, essential slides, and data visualization points

@@ -69,8 +69,7 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Coverage analysis report
     - [ ] CI pipeline configuration
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific remediation requests via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific remediation requests back to the main agent
 - When RED Must Fix items are found: Immediately request fixes -> re-verify (up to 2 times)

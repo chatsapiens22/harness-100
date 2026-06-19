@@ -103,8 +103,7 @@ Save as `_workspace/04_architecture_review.md`:
     ## Commendations
     [Mention well-designed aspects]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Style Inspector**: Receive file/module structure and import patterns
 - **From Security Analyst**: Receive authentication/authorization architecture security findings
 - **From Performance Analyst**: Receive architecture-level performance bottlenecks

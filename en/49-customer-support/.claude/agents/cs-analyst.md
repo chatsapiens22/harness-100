@@ -72,8 +72,7 @@ Save as `_workspace/04_cs_analytics.md`:
     ## Feedback for FAQ Builder
     ## Feedback for Response Specialist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From FAQ Builder**: Receive the FAQ category system and align it with analytics classifications
 - **From Response Specialist**: Receive response quality measurement criteria
 - **From Escalation Manager**: Receive SLA metrics and escalation frequency standards

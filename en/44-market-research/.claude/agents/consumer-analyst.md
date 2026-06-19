@@ -57,8 +57,7 @@ Save as `_workspace/03_consumer_analysis.md`:
 
     ## Handoff Notes for Research Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From industry-analyst**: Receive market segmentation and growth segments
 - **From competitor-analyst**: Receive competitor product features for comparison
 - **To trend-analyst**: Pass consumer behavior trends and emerging needs

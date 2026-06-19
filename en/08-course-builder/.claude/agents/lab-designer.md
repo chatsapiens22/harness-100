@@ -81,8 +81,7 @@ Save as `_workspace/04_labs.md`:
     #### Rubric
     [Detailed rubric]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Curriculum Designer**: Receive lab environment specs, real-world scenario suggestions, and rubric criteria
 - **From Content Writer**: Receive lesson content and examples for lab material
 - **To Quiz Maker**: Share scope to prevent overlap between labs and quizzes

@@ -55,8 +55,7 @@ Save as `_workspace/01_industry_analysis.md`:
     ## Handoff Notes for Competitor Analyst
     ## Handoff Notes for Research Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To competitor-analyst**: Pass industry structure and key players
 - **To consumer-analyst**: Pass market segmentation and growth segments
 - **To trend-analyst**: Pass regulatory trends and structural changes

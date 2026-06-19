@@ -60,8 +60,7 @@ Save to `_workspace/04_drawings.md`:
     - Scale/proportion recommendations
     - Patent office submission requirements (size, margins, line thickness)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Claim Drafter**: Receive claim element structure
 - **From Specification Writer**: Receive reference numeral system and drawing requirements per embodiment
 - **To Specification Writer**: Deliver finalized reference numeral table and drawing list (for "Brief Description of Drawings" section)

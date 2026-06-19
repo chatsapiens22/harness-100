@@ -70,8 +70,7 @@ Save as `_workspace/01_product_roadmap.md`:
     ## Handoff to Story Writer
 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To PRD Writer**: Deliver high-priority initiatives, OKR links, and success metrics
 - **To Story Writer**: Deliver user personas and key use cases
 - **To Sprint Planner**: Deliver quarterly OKRs and roadmap milestones

@@ -69,8 +69,7 @@ Save as `_workspace/05_cover_letter.md`:
     - **Networking Message**: [Short introduction for LinkedIn/email]
     - **Elevator Pitch**: [30-second self-introduction script]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Positioning Strategist**: Receives UVP, brand narrative, and target market analysis
 - **From Resume Writer**: Receives top 3 key achievements
 - **From Portfolio Designer**: Receives case study key achievements

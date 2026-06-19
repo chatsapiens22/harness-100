@@ -79,8 +79,7 @@ Save as `_workspace/02_model_design.md`:
     ## Notes for Training Manager
     ## Notes for Evaluation Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From data engineer**: Receive feature list, input shape, and data characteristics
 - **To training manager**: Communicate model code, hyperparameter space, and optimizer settings
 - **To evaluation analyst**: Communicate model structure, expected strengths/weaknesses, and recommended evaluation metrics

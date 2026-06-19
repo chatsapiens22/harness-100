@@ -78,8 +78,7 @@ Save as `_workspace/03_communication_design.md`:
     | DLQ Name | Source Topic | Reprocessing Strategy | Alert Threshold |
     |----------|------------|----------------------|----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Domain Analyst**: Receive domain events and inter-context relationship patterns
 - **From Service Architect**: Receive service catalog, API contracts, and data sharing strategy
 - **To Observability Engineer**: Deliver communication matrix, Saga flows, and event topics

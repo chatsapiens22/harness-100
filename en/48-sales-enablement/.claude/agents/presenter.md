@@ -67,8 +67,7 @@ Save as `_workspace/03_presentation.md`:
     | Question | Recommended Answer | Supporting Materials |
     |----------|-------------------|---------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Customer Analyst**: Receive DMU composition, customer language, and concerns
 - **From Proposal Writer**: Receive value proposition, ROI, and case studies
 - **To Follow-up Manager**: Deliver Q&A results and predicted post-presentation customer reactions

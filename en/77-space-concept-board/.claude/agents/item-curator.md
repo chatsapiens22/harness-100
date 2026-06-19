@@ -67,8 +67,7 @@ Save as `_workspace/03_item_list.md`:
     - Estimated total price range for all items
     - Purchase priority ranking (by impact)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Style Analyst**: Receive spatial conditions, constraints, and style direction
 - **From Moodboard Designer**: Receive color palette, material board, and room-by-room atmosphere
 - **To Budget Manager**: Deliver the full item list and price ranges

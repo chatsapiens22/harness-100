@@ -84,8 +84,7 @@ Save as `_workspace/01_prompt_design.md`:
     ## Handoff Notes for RAG Architect
     ## Handoff Notes for Eval Specialist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To rag-architect**: Pass context injection location and format within the prompt
 - **To eval-specialist**: Pass expected outputs and evaluation criteria per prompt
 - **To optimization-engineer**: Pass token usage estimates and model configuration

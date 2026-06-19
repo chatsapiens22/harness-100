@@ -98,8 +98,7 @@ Save as `_workspace/01_infra_design.md`:
     ## Notes for Security Engineer
     ## Notes for Cost Optimizer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Security Engineer**: Deliver network topology, IAM requirements, and data store list
 - **To Cost Optimizer**: Deliver resource specifications, per-environment configuration, and scaling policies
 - **To Drift Detector**: Deliver module structure, state management approach, and core resource list

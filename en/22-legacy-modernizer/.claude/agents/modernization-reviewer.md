@@ -83,9 +83,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Regression test report completed
     - [ ] Security issues resolved
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific remediation requests for their deliverables via SendMessage
-- When RED Must Fix items are found: Immediately request fixes from the relevant team member and re-verify the results (up to 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific remediation requests for their deliverables back to the main agent
+- When RED Must Fix items are found: Immediately request fixes from the relevant subagents and re-verify the results (up to 2 times)
 - When all verification is complete: Generate the final review report

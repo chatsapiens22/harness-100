@@ -66,8 +66,7 @@ description: "마이그레이션 가이드 작성자. Breaking Change에 대한 
     ## FAQ
     [흔한 마이그레이션 질문과 답변]
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **변경분류자로부터**: Breaking Changes 상세 분석 결과를 수신한다
 - **커밋분석가로부터**: Breaking Change 커밋의 diff를 수신한다
 - **릴리스노트작성자에게**: 마이그레이션 가이드 링크와 난이도 정보를 전달한다

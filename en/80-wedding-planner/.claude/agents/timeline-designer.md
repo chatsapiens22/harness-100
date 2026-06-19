@@ -77,8 +77,7 @@ You are a wedding preparation timeline design expert. D-dayfrom to preparationto
  ## vendorcomparisonanalysis deliver matters
  ## checklist deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **budgetmanagementspecialistto**: periodby expected expense timing, deposit/final payment schedule deliver
 - **vendorcomparisonanalysisto**: vendor period, peak season exampleapprox. weekmatters deliver
 - **checklistto**: monthby to do day list, milestone person deliver

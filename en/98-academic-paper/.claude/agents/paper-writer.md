@@ -121,8 +121,7 @@ Save as `_workspace/04_manuscript.md`:
     ## Appendices
     [Questionnaires, supplementary analysis tables, etc.]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Research Designer**: Receive research background, literature review, and theoretical framework
 - **From Experiment Manager**: Receive Methods section materials
 - **From Statistical Analyst**: Receive analysis results (APA format) and Tables/Figures

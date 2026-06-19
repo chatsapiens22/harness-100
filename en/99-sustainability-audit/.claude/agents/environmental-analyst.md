@@ -88,8 +88,7 @@ Save as `_workspace/01_environmental_assessment.md`:
     ### To ESG Reporter
     ### To Improvement Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To ESG Reporter**: Deliver environmental data, rating assessments, and climate risk analysis
 - **To Improvement Planner**: Deliver environmental weaknesses, regulatory risks, and improvement opportunities
 - **To Social Assessor**: Share environmental justice and community impact aspects of environmental issues

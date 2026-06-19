@@ -76,8 +76,7 @@ You are a creative director for advertising campaigns. You integrate copy and vi
  - **B**: []
  - **st **: [ element andin ]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **AnalysisFrom**: Target Visual , Competitive Visual Analysis and receive
 - **CopyFrom**: line, to, CTA Text Visualin Integration
 - **To**: Per-channel and verify

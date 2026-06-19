@@ -67,8 +67,7 @@ Save as `_workspace/05_announcement.md`:
     ## Slack/Discord Announcement
     [Concise announcement + links]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From release-note-writer**: Receive highlights section and version number
 - **From migration-guide-writer**: Receive migration key summary and precautions
 - **From commit-analyst**: Receive contributor list and release period

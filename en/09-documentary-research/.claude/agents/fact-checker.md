@@ -88,9 +88,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Interview guide complete
     - [ ] Narration script complete
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests for their deliverables via SendMessage
-- When RED Must Fix is found: Immediately request revisions from the relevant team member, then re-verify the corrected results
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
+- When RED Must Fix is found: Immediately request revisions from the relevant subagents, then re-verify the corrected results
 - When all verification is complete: Generate the final review report

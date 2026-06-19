@@ -70,8 +70,7 @@ Save as `_workspace/01_research_brief.md`:
     - Key interview subjects and question directions
     - Sensitive topics/precautions
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Story Architect**: Deliver timelines, key facts, and emotional points
 - **To Interviewer**: Deliver interview candidate list, each candidate's area of expertise, and question directions
 - **To Narrator**: Deliver statistics, facts, and contextual information

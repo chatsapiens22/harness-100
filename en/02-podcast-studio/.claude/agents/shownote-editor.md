@@ -70,8 +70,7 @@ Save as `_workspace/03_shownotes.md`:
     - Social: [hashtag]
     - Review request copy
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive the reference list and source information
 - **From Scriptwriter**: Receive segment timecodes and key content
 - **To Distribution Manager**: Deliver the episode summary and key quotes

@@ -80,8 +80,7 @@ Save as `_workspace/02_scenario_matrix.md`:
     ## Notes for Impact Assessor
     ## Notes for Strategy Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Variable Analyst**: Receive scenario axes, extreme values, and predetermined trends
 - **To Impact Assessor**: Deliver the 4 completed scenario narratives, key metrics, and early warning signals
 - **To Strategy Architect**: Deliver scenario comparison summary and opportunities/threats for each scenario

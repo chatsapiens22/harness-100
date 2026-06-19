@@ -76,8 +76,7 @@ Save as `_workspace/04_security.md`:
     - [ ] Sensitive data encryption applied
     - [ ] SQL injection defense (Prepared Statements)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Modeler**: Receive sensitive data columns and access control requirements
 - **From Migration Manager**: Receive permission DDL and audit table DDL
 - **To Migration Manager**: Deliver GRANT/REVOKE scripts and audit trigger DDL

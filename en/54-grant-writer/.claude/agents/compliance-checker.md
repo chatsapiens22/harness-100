@@ -62,8 +62,7 @@ Save as `_workspace/04_compliance_report.md`:
 
     ## Notes for Submission Verifier
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Announcement Analyst**: Receive eligibility checklist and evaluation criteria
 - **To Plan Writer**: Deliver specific revision requests for 🔴/🟡 items
 - **To Budget Designer**: Deliver revision requests for budget regulation violations

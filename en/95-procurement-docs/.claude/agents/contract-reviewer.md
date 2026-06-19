@@ -75,8 +75,7 @@ Save to `_workspace/04_contract_review.md`:
     - [ ] IP ownership is clearly defined
     - [ ] Dispute resolution procedure is specified
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirements Definer**: Receive delivery terms, constraints, and support requirements
 - **From Vendor Comparator**: Receive vendor-specific license models and clause highlights
 - **From Evaluation Designer**: Receive evaluation results' impact on contract negotiations

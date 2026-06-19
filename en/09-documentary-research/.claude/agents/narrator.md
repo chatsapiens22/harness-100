@@ -68,8 +68,7 @@ Save as `_workspace/04_narration_script.md`:
     - Narration ratio: N% of total length
     - Interview insert count:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive statistics, facts, and contextual information
 - **From Story Architect**: Receive scene-by-scene tone, emotion transition points, and flow
 - **From Interviewer**: Receive interview topics to prevent overlap

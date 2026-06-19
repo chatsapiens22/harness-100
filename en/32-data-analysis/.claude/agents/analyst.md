@@ -65,8 +65,7 @@ Save as `_workspace/03_analysis_results.md`:
 
 Analysis code is saved separately in `_workspace/scripts/03_analysis.py`.
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From explorer**: Receive variable relationships, answerable questions, multicollinearity warnings
 - **From cleaner**: Receive cleaned data location, transformation history, deleted variable information
 - **To visualizer**: Communicate analysis results needing visualization and chart type suggestions

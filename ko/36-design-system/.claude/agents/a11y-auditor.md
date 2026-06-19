@@ -89,8 +89,7 @@ description: "접근성(A11y) 검증 전문가. WCAG 2.1 AA/AAA 준수 여부를
     ## 수정 가이드
     [자주 발견되는 이슈별 수정 패턴 코드]
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **토큰설계자(token-designer)로부터**: 색상 대비비 사전 검증 결과, 모션 토큰을 수신한다
 - **컴포넌트개발자(component-developer)로부터**: 컴포넌트 목록, ARIA 적용 현황을 수신한다
 - **컴포넌트개발자(component-developer)에게**: P0/P1 이슈에 대한 수정 요청과 코드 제안을 전달한다

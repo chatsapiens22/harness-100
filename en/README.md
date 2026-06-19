@@ -1,8 +1,8 @@
-# Harness 100 — Production-Grade Agent Team Harness Collection
+# Harness 100 — Production-Grade subagent-based harness Collection
 
-**100 ready-to-use agent team harnesses** for everyday life and work, built for Claude Code.
+**100 ready-to-use subagents harnesses** for everyday life and work, built for Claude Code.
 
-Each harness orchestrates 4-5 domain-expert agents collaborating via SendMessage in production-grade workflows.
+Each harness orchestrates 4-5 domain-expert agents collaborating back to the main agent in production-grade workflows.
 
 ## Project Scale
 
@@ -40,18 +40,18 @@ Every harness follows a consistent structure:
     │   └── {agent-5}.md (optional)
     └── skills/
         ├── {orchestrator}/
-        │   └── skill.md                   # Orchestrator skill
+        │   └── SKILL.md                   # Orchestrator skill
         ├── {agent-skill-1}/
-        │   └── skill.md                   # Agent-extending skill
+        │   └── SKILL.md                   # Agent-extending skill
         └── {agent-skill-2}/
-            └── skill.md                   # Agent-extending skill
+            └── SKILL.md                   # Agent-extending skill
 ```
 
 ## Quality Standards
 
 Every harness meets these criteria:
 
-- **Agent Team Mode** — Direct communication via SendMessage, cross-validation
+- **subagents Mode** — Direct communication back to the main agent, cross-validation
 - **Domain Expertise** — Real-world frameworks and methodologies embedded
 - **Output Templates** — Structured output formats per agent
 - **Dependency Management** — Task ordering with parallel execution

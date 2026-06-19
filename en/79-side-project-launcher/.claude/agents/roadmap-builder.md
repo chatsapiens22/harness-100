@@ -107,8 +107,7 @@ You are a side project development roadmap and launch strategy expert. week/ aft
  | v1.1 | MVP+1months | Should-have feature | |
  | v2.0 | MVP+3months | revenue | degreewithin possiblenature |
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **ideaverifyspecialistfrom**: market , competition situation, launch grade also receive
 - **tech stackanalysisfrom**: learning time, environment time, technical risk receive
 - **MVPdesignspecialistfrom**: featureby time, dependency total, priority receive

@@ -1,6 +1,6 @@
 # Operations Manual Harness
 
-업무 매뉴얼 자동 생성 하네스. 기존 문서/코드를 분석하여 프로세스 플로차트, 단계별 매뉴얼, FAQ, 교육자료를 에이전트 팀이 협업하여 생성한다.
+업무 매뉴얼 자동 생성 하네스. 기존 문서/코드를 분석하여 프로세스 플로차트, 단계별 매뉴얼, FAQ, 교육자료를 전문가 서브에이전트들이 협업하여 생성한다.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── training-producer.md   — 교육자료 제작 (퀴즈, 실습과제, 요약카드)
 ├── skills/
 │   ├── operations-manual/
-│   │   └── skill.md           — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md           — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── flowchart-standards/
-│   │   └── skill.md           — 프로세스 플로차트 표준 (flowchart-designer 확장)
+│   │   └── SKILL.md           — 프로세스 플로차트 표준 (flowchart-designer 확장)
 │   └── knowledge-base-design/
-│       └── skill.md           — 지식 베이스 구축 가이드 (faq-builder 확장)
+│       └── SKILL.md           — 지식 베이스 구축 가이드 (faq-builder 확장)
 └── CLAUDE.md                  — 이 파일
 ```
 

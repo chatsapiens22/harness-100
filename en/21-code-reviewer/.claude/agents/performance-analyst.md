@@ -70,8 +70,7 @@ Save as `_workspace/03_performance_review.md`:
     | Target | Tool | Reason |
     |--------|------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Style Inspector**: Receive list of high-complexity functions
 - **From Security Analyst**: Receive performance impact of security measures
 - **To Architecture Reviewer**: Deliver architecture-level performance bottlenecks

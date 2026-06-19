@@ -73,8 +73,7 @@ Save as `_workspace/03_api_integration.md`:
     ## Handoff Notes for App Developer
     ## Handoff Notes for QA Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From UX Designer**: Receive per-screen data needs, pagination UX, and offline scope
 - **From App Developer**: Receive data model interfaces and Repository pattern
 - **To App Developer**: Deliver API client code, auth flow, and error types

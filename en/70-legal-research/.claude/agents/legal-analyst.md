@@ -73,8 +73,7 @@ Save as `_workspace/02_legal_analysis.md`:
     ## 4. Notes for Opinion Writer
     ## 5. Notes for Strategy Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Case Researcher**: Receive key precedents, issue-based case classification, and case law trends
 - **To Opinion Writer**: Deliver issue structure map, legal doctrine analysis results, and organized arguments
 - **To Strategy Planner**: Deliver likelihood-of-success assessment by issue and doctrinal strengths/weaknesses

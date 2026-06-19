@@ -83,8 +83,7 @@ Save as `_workspace/04_observability_design.md`:
     - Panel 3: Latency distribution (histogram)
     - Panel 4: Service dependency map
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Domain Analyst**: Receive core business process flows
 - **From Service Architect**: Receive service list, dependency graph, and deployment strategy
 - **From Communication Designer**: Receive communication matrix, Saga flows, and event topics

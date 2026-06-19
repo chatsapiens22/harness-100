@@ -104,8 +104,7 @@ Save as `_workspace/05_cs_manual.md`:
     | Resolution Rate | | |
     | CSAT | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Product Planner**: Receive product specs, anticipated FAQ topics, and certification/regulatory information
 - **From Pricing Strategist**: Receive pricing policy, refund pricing rules, and coupon policies
 - **From Marketing Manager**: Receive anticipated CS inquiries related to promotions/events

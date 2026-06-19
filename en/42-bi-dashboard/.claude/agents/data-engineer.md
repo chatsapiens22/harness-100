@@ -60,8 +60,7 @@ Save as `_workspace/01_data_warehouse_design.md`:
     ## Handoff Notes for KPI Designer
     ## Handoff Notes for Dashboard Builder
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To kpi-designer**: Pass available Measure/Dimension list, data refresh frequency, and data limitations
 - **To dashboard-builder**: Pass query performance characteristics and aggregation table usage
 - **To report-automator**: Pass data refresh timing and dependency information

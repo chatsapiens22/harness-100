@@ -78,8 +78,7 @@ description: "API 스펙 파서. OpenAPI(Swagger), GraphQL SDL, gRPC Proto 등 A
     ## type-generator 전달 사항
     ## sdk-developer 전달 사항
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **타입생성자(type-generator)에게**: 모델 목록, 필드 상세, 복잡 스키마 패턴, 타입 매핑 힌트를 전달한다
 - **SDK개발자(sdk-developer)에게**: 엔드포인트 그룹핑, 인증 방식, 페이지네이션 패턴, 에러 코드를 전달한다
 - **테스트엔지니어(test-engineer)에게**: 엔드포인트별 요청/응답 예시, 에러 케이스를 전달한다

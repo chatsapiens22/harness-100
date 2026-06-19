@@ -1,6 +1,6 @@
 # Performance Optimizer Harness
 
-성능 최적화의 프로파일링→병목분석→최적화→벤치마크를 에이전트 팀이 협업하여 수행하는 하네스.
+성능 최적화의 프로파일링→병목분석→최적화→벤치마크를 전문가 서브에이전트들이 협업하여 수행하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── perf-reviewer.md         — 성능 리뷰어 (교차검증, 회귀방지, 최종보고서)
 ├── skills/
 │   ├── performance-optimizer/
-│   │   └── skill.md              — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md              — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── query-optimization-patterns/
-│   │   └── skill.md              — 쿼리 최적화 패턴 가이드
+│   │   └── SKILL.md              — 쿼리 최적화 패턴 가이드
 │   └── caching-strategy-selector/
-│       └── skill.md              — 캐싱 전략 선택 가이드
+│       └── SKILL.md              — 캐싱 전략 선택 가이드
 └── CLAUDE.md                    — 이 파일
 ```
 

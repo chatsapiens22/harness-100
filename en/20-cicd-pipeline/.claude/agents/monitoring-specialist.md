@@ -82,8 +82,7 @@ Save as `_workspace/03_monitoring.md`:
     | Deployment success rate | 99% | Weekly | Root cause analysis |
     | Build p95 time | < 10 min | Weekly | Start optimization |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Pipeline Designer**: Receive deployment strategy, rollback conditions, and events
 - **From Infra Engineer**: Receive log/metric collection points and alert webhooks
 - **From Security Scanner**: Share alert rules for security scan failures

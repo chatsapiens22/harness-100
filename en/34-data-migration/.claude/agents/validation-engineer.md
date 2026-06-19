@@ -71,8 +71,7 @@ Save as `_workspace/04_validation_suite.md`:
     | Validation ID | Table | Result | Source Value | Target Value | Difference | Verdict |
     |--------------|-------|--------|-------------|-------------|-----------|---------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From source-analyst**: Receive data quality issues, integrity rules, and expected values
 - **From schema-mapper**: Receive mapping rules, expected transformation results, and loss risk items
 - **From script-developer**: Receive script execution logs and error handling approach

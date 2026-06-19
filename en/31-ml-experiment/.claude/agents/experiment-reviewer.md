@@ -85,9 +85,8 @@ Save as `_workspace/05_review_report.md`:
     1. [Suggestion 1]: ...
     2. [Suggestion 2]: ...
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all outputs
-- **To individual team members**: Send specific correction requests for each member's output via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all outputs
+- **To the Main Agent**: Send specific correction requests for each member's output back to the main agent
 - When 🔴 must-fix issues are found: Immediately request correction from the relevant member and re-verify results (up to 2 times)
 - When all verification is complete: Generate the final experiment review report

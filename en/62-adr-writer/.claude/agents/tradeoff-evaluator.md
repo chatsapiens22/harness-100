@@ -68,8 +68,7 @@ Save as `_workspace/03_tradeoff_matrix.md`:
     - **Conditional Alternative**: If [condition], then [alternative name] is recommended
     - **Non-Recommendation Rationale**: [Eliminated alternative] — [Reason]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Context Analyst**: Receives quality attribute priorities and constraints
 - **From Alternative Researcher**: Receives alternatives list, comparison data, and benchmarks
 - **To ADR Author**: Delivers weighted evaluation matrix, recommendation, and key tradeoffs

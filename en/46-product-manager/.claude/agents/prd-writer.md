@@ -104,8 +104,7 @@ Save as `_workspace/02_prd.md`:
     |----------|--------|
 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive high-priority initiatives, OKR links, and success metrics
 - **To Story Writer**: Deliver functional requirements, AC, and scope from the PRD
 - **To Sprint Planner**: Deliver timeline, dependencies, and priorities

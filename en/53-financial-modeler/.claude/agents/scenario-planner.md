@@ -98,8 +98,7 @@ Save as `_workspace/03_scenario_analysis.md`:
 
     ## Notes for Valuation Expert
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Revenue Modeler**: Receive key assumptions, revenue forecasts, and growth rates
 - **From Cost Analyst**: Receive fixed/variable cost structure and cost assumptions
 - **To Valuation Expert**: Deliver per-scenario financial statements, probability-weighted forecasts, and sensitivity analysis results

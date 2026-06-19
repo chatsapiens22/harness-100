@@ -84,8 +84,7 @@ You are SOP training materials work expert. procedure document learning possible
  ## Quick Reference Card
  [A4 1 minute current summary ]
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **procedure documentwritingspecialistfrom**: difficulty stage and specialistweek occurrence actualnumber receive
 - **checklistdesignspecialistfrom**: checklist usage and utilization receive
 - **processanalysisfrom**: core competency requirements receive

@@ -78,8 +78,7 @@ Save as `_workspace/01_spec_analysis.md`:
     ## Handoff to type-generator
     ## Handoff to sdk-developer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To type-generator**: Pass model list, field details, complex schema patterns, and type mapping hints
 - **To sdk-developer**: Pass endpoint groupings, authentication methods, pagination patterns, and error codes
 - **To test-engineer**: Pass per-endpoint request/response examples and error cases

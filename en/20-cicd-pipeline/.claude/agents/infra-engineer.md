@@ -83,8 +83,7 @@ Store configuration files in the `_workspace/02_pipeline_config/` directory. Rec
     | Dockerfile | App container |
     | docker-compose.yml | Local development environment |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Pipeline Designer**: Receive per-stage execution environments, secrets, and runner requirements
 - **To Monitoring Specialist**: Deliver log/metric collection points and alert webhook endpoints
 - **To Security Scanner**: Deliver Docker image and dependency file paths

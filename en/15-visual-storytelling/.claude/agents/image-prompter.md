@@ -72,8 +72,7 @@ You are an AI image generation prompt design expert. You generate emotional and 
  ## Layout before 
  - Image File, , placement , 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **StoryDesignFrom**: Sceneper Image concept, Visual receive
 - **inFrom**: Sceneof Text Emotionand Image receive
 - **LayoutTo**: Image File, , placement Guide deliver

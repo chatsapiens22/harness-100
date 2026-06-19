@@ -1,6 +1,6 @@
 # Wedding Planner Harness
 
-결혼 준비 종합의 타임라인설계→예산관리표→업체비교표→체크리스트→청첩장문구를 에이전트 팀이 협업하여 생성하는 하네스.
+결혼 준비 종합의 타임라인설계→예산관리표→업체비교표→체크리스트→청첩장문구를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── wedding-reviewer.md   — 교차 검증 (타임라인↔예산↔업체↔체크리스트 정합성)
 ├── skills/
 │   ├── wedding-planner/
-│   │   └── skill.md           — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md           — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── vendor-negotiation-guide/
-│   │   └── skill.md           — 웨딩 업체 비교·협상 가이드 (vendor-analyst용)
+│   │   └── SKILL.md           — 웨딩 업체 비교·협상 가이드 (vendor-analyst용)
 │   └── wedding-budget-optimizer/
-│       └── skill.md           — 결혼 예산 최적화 (budget-controller용)
+│       └── SKILL.md           — 결혼 예산 최적화 (budget-controller용)
 └── CLAUDE.md                  — 이 파일
 ```
 

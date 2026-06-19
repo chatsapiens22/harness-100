@@ -71,8 +71,7 @@ Save to `_workspace/01_clause_analysis.md`:
     ## Notes for Risk Assessor
     ## Notes for Comparison Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Clause Drafter**: Deliver ambiguous clauses, missing clauses, and clauses requiring modification
 - **To Risk Assessor**: Deliver Red (Risk) / Yellow (Caution) graded clauses with legal basis
 - **To Comparison Reviewer**: Deliver contract type, structure, and non-standard clauses

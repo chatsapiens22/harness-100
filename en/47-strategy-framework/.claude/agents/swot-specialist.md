@@ -71,8 +71,7 @@ Save as `_workspace/03_swot_analysis.md`:
     ## Feedback to OKR Designer
     ## Feedback to BSC Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From OKR Designer**: Receive core capability requirements and strategic assumptions
 - **From BSC Analyst**: Receive strategic blind spots and weakness candidates
 - **To Strategy Writer**: Deliver TOWS strategy priorities and the basis for vision and mission derivation

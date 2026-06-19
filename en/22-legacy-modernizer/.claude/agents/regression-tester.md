@@ -65,8 +65,7 @@ Save as `_workspace/04_test_report.md`:
     | Module | Lines | Branches | Functions | vs. Previous |
     |--------|-------|----------|-----------|-------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Analyzer**: Receive core business logic list and current test coverage
 - **From Strategist**: Receive completion criteria and test priorities for each Phase
 - **From Migration Engineer**: Receive transformed code, Before/After comparisons, and verification points

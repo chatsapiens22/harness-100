@@ -76,8 +76,7 @@ Save as `_workspace/01_api_design.md`:
     ## Handoff Notes for Doc Writer
     ## Handoff Notes for Mock Tester
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Schema Validator**: Deliver the resource model, endpoint design, and error formats
 - **To Doc Writer**: Deliver the endpoint list, authentication methods, and query standards
 - **To Mock Tester**: Deliver request/response examples and status codes for each endpoint

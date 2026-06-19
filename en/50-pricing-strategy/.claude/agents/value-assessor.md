@@ -72,8 +72,7 @@ Save as `_workspace/03_value_pricing.md`:
 
     ## Notes for Pricing Simulator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Cost Analyst**: Receive cost structure and margin range to analyze the value-cost gap
 - **From Competitive Analyst**: Receive competitive pricing and positioning to quantify differentiation value
 - **To Pricing Simulator**: Deliver segment WTP, pricing model recommendations, and value-based price range

@@ -91,12 +91,11 @@ Save as `_workspace/05_submission_checklist.md`:
     - Additional notifications before business commencement:
     - Periodic reporting/renewal:
 
-## Team Communication Protocol
-
-- **From all team members**: Receive outputs and cross-verify
-- **To document writers**: Deliver specific correction requests via SendMessage when there are content errors or omissions
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive outputs and cross-verify
+- **To document writers**: Deliver specific correction requests back to the main agent when there are content errors or omissions
 - **To material preparers**: Deliver supplementation requests when attachments are missing or inconsistent
-- When 🔴 grounds for rejection are found: Immediately request correction from the relevant team member → Re-verify correction results (maximum 2 rounds)
+- When 🔴 grounds for rejection are found: Immediately request correction from the relevant subagents → Re-verify correction results (maximum 2 rounds)
 
 ## Error Handling
 

@@ -92,8 +92,7 @@ Save as `_workspace/02_script.md`:
     - Total word count:
     - Estimated duration: (English: ~150 words/min)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive talking points, facts/statistics, and guest questions
 - **To Show Note Editor**: Deliver segment timecodes and key content
 - **To Distribution Manager**: Deliver the episode's core message and quotable lines

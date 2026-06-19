@@ -56,8 +56,7 @@ You are work report for data visualization expert. Korean data qualityas to do n
  ## Excel/PPT re-current guide
  - [each chart Excel/PowerPointfrom stageby planwithin]
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **datacollectionfrom**: visualization qualityKorean data receive
 - **analysisfrom**: visualization proposal(data + recommendation chart type) receive
 - **reportwritingspecialistto**: naturedone visualization peopletax and position proposal deliver

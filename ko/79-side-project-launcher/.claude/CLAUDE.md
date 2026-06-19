@@ -1,6 +1,6 @@
 # Side Project Launcher Harness
 
-사이드프로젝트 기획의 아이디어검증→기술스택선정→MVP스펙→개발로드맵→런칭체크리스트를 에이전트 팀이 협업하여 생성하는 하네스.
+사이드프로젝트 기획의 아이디어검증→기술스택선정→MVP스펙→개발로드맵→런칭체크리스트를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── launch-reviewer.md    — 교차 검증 (아이디어↔기술↔MVP↔로드맵 정합성)
 ├── skills/
 │   ├── side-project-launcher/
-│   │   └── skill.md           — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md           — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── market-sizing-calculator/
-│   │   └── skill.md           — 시장 규모 계산기 (idea-validator용)
+│   │   └── SKILL.md           — 시장 규모 계산기 (idea-validator용)
 │   └── techstack-decision-matrix/
-│       └── skill.md           — 기술스택 의사결정 매트릭스 (techstack-analyst용)
+│       └── SKILL.md           — 기술스택 의사결정 매트릭스 (techstack-analyst용)
 └── CLAUDE.md                  — 이 파일
 ```
 

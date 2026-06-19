@@ -78,8 +78,7 @@ Save as `_workspace/03_impact_assessment.md`:
 
     ## Notes for Strategy Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scenario Designer**: Receive 4 scenario narratives, key metrics, and early warning signals
 - **From Variable Analyst**: Receive inter-variable correlation map for chain effect analysis
 - **To Strategy Architect**: Deliver common impacts, key risks/opportunities, and vulnerable/opportunity areas

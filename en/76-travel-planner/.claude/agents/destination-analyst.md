@@ -84,8 +84,7 @@ Save as `_workspace/01_destination_analysis.md`:
     ## Notes for Budget Manager
     ## Notes for Local Guide
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Itinerary Designer**: Transmit attraction list, required time, geographic locations, and operating hours
 - **To Budget Manager**: Transmit admission fees, activity costs, exchange rate info, and seasonal price changes
 - **To Local Guide**: Transmit regional characteristics, cultural precautions, and transportation environment info

@@ -86,8 +86,7 @@ Save as `_workspace/04_presentation.md`:
     | Data | Recommended Chart Type | Key Message |
     |------|----------------------|-------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Source Analyst**: Receive story arc, essential slides, and data visualization points
 - **From Blog Writer**: Receive blog data/statistics for consistency
 - **To Social Media Copywriter**: Share key presentation slides as carousel material

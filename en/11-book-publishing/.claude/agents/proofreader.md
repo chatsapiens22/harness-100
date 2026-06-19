@@ -60,8 +60,7 @@ Save as `_workspace/02_proofread_report.md`:
     - Proofreading completion status summary
     - List of items requiring author confirmation
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Editor**: Receive edited manuscript, terminology standardization list, and special notation rules
 - **To Metadata Manager**: Deliver the finalized notation of the title and subtitle
 - **To Publishing Reviewer**: Deliver the full proofreading report

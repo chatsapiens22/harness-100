@@ -71,8 +71,7 @@ You are a visual story web layout expert. You create HTML/CSS pages that integra
  </body>
  </html>
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **StoryDesignFrom**: Scene Structure, visual-Text ratio, before receive
 - **inFrom**: Text placement Guide, element, Quote receive
 - **ImageFrom**: Image File, , placement Guide receive

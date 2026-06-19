@@ -79,8 +79,7 @@ Save as `_workspace/01_job_analysis.md`:
     ## Notes for Competency Architect
     ## Notes for Rubric Designer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Competency Architect**: Delivers KSA mapping, task weights, and job context for competency derivation
 - **To Rubric Designer**: Delivers task-specific performance criteria and KSA importance levels
 - **To Development Planner**: Delivers future job change outlook and required/preferred KSA classification

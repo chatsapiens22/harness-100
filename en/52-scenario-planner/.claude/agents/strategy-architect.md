@@ -89,8 +89,7 @@ Save as `_workspace/04_response_strategy.md`:
     ### Medium-term (6-12 months)
     1. ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Impact Assessor**: Receive common impacts, key risks/opportunities, and vulnerable/opportunity areas
 - **From Scenario Designer**: Receive early warning signals and scenario comparison summary
 - **From Variable Analyst**: Receive predetermined trends and critical uncertainties

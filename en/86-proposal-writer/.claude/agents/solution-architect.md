@@ -81,8 +81,7 @@ You are proposal solution design expert. client problem technicalquality·compan
  ## pricestrategy deliver matters
  - [KRW composition element, deploy M/M, etc.]
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **clientanalysisfrom**: requirements analysis, Pain Point, technical environment receive
 - **pricestrategyto**: KRW composition element(personcase, , person etc.) deliver
 - **differentiationstrategyto**: solution technicalquality gapbypoint deliver

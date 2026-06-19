@@ -82,8 +82,7 @@ Save as `_workspace/03_exercise_guide.md`:
     | # | Stretch | Time | Target Area |
     |---|---------|------|-------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Program Designer**: Receive exercise list, purpose of each exercise, and precautions
 - **To Nutrition Coordinator**: Send list of high-intensity exercises (for pre/post-workout nutrition timing)
 - **To Template Builder**: Send per-exercise tracking fields (weight, reps, RPE, notes)

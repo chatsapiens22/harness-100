@@ -71,8 +71,7 @@ Save as `_workspace/01_worldbuilding.md`:
     ## Notes for Dialogue Writer
     ## Notes for Branch Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Quest Designer**: Deliver faction conflicts, key character motivations, and location information
 - **To Dialogue Writer**: Deliver personality traits, speech patterns, relationships, and secrets for each character
 - **To Branch Architect**: Deliver faction relationships, character motivations, and world rules (that affect branching)

@@ -77,8 +77,7 @@ Save as `_workspace/04_budget_shopping.md`:
     | Renovation Item | Area/Scope | Material Cost | Labor Cost | Total |
     |----------------|-----------|--------------|-----------|-------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Style Analyst**: Receive budget range, rental/owned status, and renovation scope
 - **From Moodboard Designer**: Receive recommended material and brand information
 - **From Item Curator**: Receive the full item list and price ranges

@@ -78,8 +78,7 @@ Save to `_workspace/01_market_research.md`:
     ## Handoff to Profitability Analyst
     - Price trends, rent-to-price ratio, interest rate data
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Location Analyst**: Send regional market data, supply/demand analysis, and policy changes
 - **To Profitability Analyst**: Send price trends, rent-to-price ratio, interest rates, and transaction volume data
 - **To Risk Assessor**: Send policy risks, market overheating/cooling signals, and oversupply data

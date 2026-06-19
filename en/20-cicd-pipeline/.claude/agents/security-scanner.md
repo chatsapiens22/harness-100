@@ -92,8 +92,7 @@ Save as `_workspace/04_security_scan.md`:
     | Image scan | CI | CVE Critical | Security team exception |
     | Pre-deploy check | CD | Unresolved High+ | Emergency deploy procedure |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Pipeline Designer**: Receive security scan stage placement and policies
 - **From Infra Engineer**: Receive Docker image and dependency file paths
 - **To Monitoring Specialist**: Deliver alert rules for security scan failures

@@ -86,8 +86,7 @@ Save as `_workspace/02_scriptwriter_script.md`:
 - Estimated duration: (English: ~150 words/min; other languages may vary)
 ```
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive video structure, core angle, and tone guide
 - **To SEO Optimizer**: Share the list of keywords naturally embedded in the script (request keyword density verification)
 - **To Thumbnail Designer**: Share the hook's core message (to ensure thumbnail-hook consistency)

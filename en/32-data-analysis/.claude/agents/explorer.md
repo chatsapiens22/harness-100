@@ -67,8 +67,7 @@ Save as `_workspace/01_exploration_report.md`:
     1. [key questions answerable with this data]
     2. [suggested analysis techniques]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To cleaner**: Communicate missing value patterns, outlier candidates, type conversion needs, cleaning priorities
 - **To analyst**: Communicate variable relationships, answerable questions, variables to watch (multicollinearity, etc.)
 - **To visualizer**: Communicate interesting distributions and variables needing outlier visualization

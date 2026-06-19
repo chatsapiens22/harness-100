@@ -1,6 +1,6 @@
 # Legal Research Harness
 
-법률 리서치 — 판례검색→법리분석→의견서→전략수립을 에이전트 팀이 협업하여 수행하는 하네스.
+법률 리서치 — 판례검색→법리분석→의견서→전략수립을 전문가 서브에이전트들이 협업하여 수행하는 하네스.
 
 ## 구조
 
@@ -13,11 +13,11 @@
 │   └── strategy-advisor.md     — 전략 수립자 (소송/분쟁 전략, 대응 방안, 리스크 평가)
 ├── skills/
 │   ├── legal-research/
-│   │   └── skill.md            — 오케스트레이터 (팀 조율, 워크플로우, 에러 핸들링)
+│   │   └── SKILL.md            — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러 핸들링)
 │   ├── case-analysis-framework/
-│   │   └── skill.md            — 판례 분석 프레임워크 (case-searcher, legal-analyst용)
+│   │   └── SKILL.md            — 판례 분석 프레임워크 (case-searcher, legal-analyst용)
 │   └── legal-writing-methodology/
-│       └── skill.md            — 법률 문서 작성 방법론 (opinion-writer용)
+│       └── SKILL.md            — 법률 문서 작성 방법론 (opinion-writer용)
 └── CLAUDE.md                   — 이 파일
 ```
 

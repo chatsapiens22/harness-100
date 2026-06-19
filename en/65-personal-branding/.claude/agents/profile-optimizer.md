@@ -56,8 +56,7 @@ Save as `_workspace/04_linkedin_profile.md`:
     | Target Keyword | Current Usage | Recommended Placement | Priority |
     |---------------|--------------|----------------------|----------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Positioning Strategist**: Receives brand narrative, target keywords, and LinkedIn messaging strategy
 - **From Resume Writer**: Receives keywords and achievement data for consistency
 - **From Portfolio Designer**: Receives portfolio URL and featured project summaries

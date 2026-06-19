@@ -108,8 +108,7 @@ Save as `_workspace/02_business_plan.md`:
     ## Notes for Budget Designer
     ## Notes for Compliance Checker
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Announcement Analyst**: Receive evaluation criteria, key keywords, policy alignment points, and writing strategies
 - **To Budget Designer**: Deliver implementation plan (WBS) and required resources
 - **To Compliance Checker**: Deliver completed business plan for announcement requirement matching verification

@@ -89,8 +89,7 @@ Save as `_workspace/04_store_listing.md`:
     ## Privacy Policy (Draft)
     [Written based on data collected by the app]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From UX Designer**: Receive app screenshot scenarios and core feature descriptions
 - **From App Developer**: Receive tech stack, permission list, and SDK information
 - **From API Integrator**: Receive data collection scope and third-party SDK information

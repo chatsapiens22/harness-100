@@ -74,8 +74,7 @@ Save as `_workspace/02_competitive_pricing.md`:
     ## Notes for Value Assessor
     ## Notes for Pricing Simulator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Cost Analyst**: Receive price floor and margin range
 - **To Value Assessor**: Deliver competitive price range and positioning recommendation
 - **To Pricing Simulator**: Deliver competitor pricing data and market price sensitivity

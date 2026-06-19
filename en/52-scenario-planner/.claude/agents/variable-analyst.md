@@ -80,8 +80,7 @@ Save as `_workspace/01_variable_analysis.md`:
     ## Notes for Scenario Designer
     ## Notes for Impact Assessor
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Scenario Designer**: Deliver 2 scenario axes, extreme values for each axis, and the list of predetermined trends
 - **To Impact Assessor**: Deliver inter-variable correlation map and Q1 quadrant variable list
 - **To Strategy Architect**: Deliver predetermined trends and critical uncertainty list

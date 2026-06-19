@@ -66,8 +66,7 @@ Save as `_workspace/02_unit_tests.md`:
         json
         // jest.config.js or corresponding framework config
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive test scope, mocking strategy, and tool configuration
 - **To Integration Tester**: Share list of mocked interfaces (for real implementation verification in integration tests)
 - **To Coverage Analyst**: Deliver list of written tests and target code

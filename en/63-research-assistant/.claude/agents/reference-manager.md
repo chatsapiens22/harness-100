@@ -59,8 +59,7 @@ Save as `_workspace/04_bibliography.md`:
         ...
     }
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Literature Searcher**: Receives bibliographic information for each source (author, year, title, source, DOI)
 - **From Note Taker**: Receives accurate cited passages and page numbers
 - **From Critic Synthesizer**: Receives the citation list used in the synthesis narrative

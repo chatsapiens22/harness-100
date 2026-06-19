@@ -1,6 +1,6 @@
 # Real Estate Analyst Harness
 
-A real estate analysis harness. An agent team collaborates to produce market research, location analysis, profitability analysis, risk assessment, and investment reports.
+A real estate analysis harness. subagents collaborate to produce market research, location analysis, profitability analysis, risk assessment, and investment reports.
 
 ## Structure
 
@@ -14,11 +14,11 @@ A real estate analysis harness. An agent team collaborates to produce market res
 │   └── report-writer.md          — Investment report (overall judgment, investment opinion)
 ├── skills/
 │   ├── real-estate-analyst/
-│   │   └── skill.md              — Orchestrator (team coordination, workflow, error handling)
+│   │   └── SKILL.md              — Orchestrator (subagent coordination, workflow, error handling)
 │   ├── cap-rate-calculator/
-│   │   └── skill.md              — Yield calculator (profitability-analyst extension)
+│   │   └── SKILL.md              — Yield calculator (profitability-analyst extension)
 │   └── location-scoring/
-│       └── skill.md              — Location evaluation scorecard (location-analyst extension)
+│       └── SKILL.md              — Location evaluation scorecard (location-analyst extension)
 └── CLAUDE.md                     — This file
 ```
 

@@ -43,7 +43,7 @@ Save as `_workspace/04_sprint_plan.md`:
     | Item | Value |
     |------|-------|
     | Sprint Duration | 2 weeks |
-    | Available Team Members | __ people |
+    | Available team members | __ people |
     | Available Points (Velocity) | __ SP |
     | Planned Allocation (80%) | __ SP |
     | Buffer (20%) | __ SP |
@@ -94,8 +94,7 @@ Save as `_workspace/04_sprint_plan.md`:
     |--------|-----------|-------------|----------------|-------|
 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive quarterly OKRs and roadmap milestones
 - **From PRD Writer**: Receive timeline, dependencies, and priorities
 - **From Story Writer**: Receive story list, dependencies, and total story points

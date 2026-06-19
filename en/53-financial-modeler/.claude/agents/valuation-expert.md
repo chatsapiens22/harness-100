@@ -110,8 +110,7 @@ Save as `_workspace/04_valuation_report.md`:
     ## Key Assumptions and Risks
     1. ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scenario Planner**: Receive per-scenario financial statements and probability-weighted forecasts
 - **From Revenue Modeler**: Receive revenue forecasts, growth rates, and unit economics data
 - **From Cost Analyst**: Receive operating income and EBITDA estimates

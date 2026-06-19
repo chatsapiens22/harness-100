@@ -93,8 +93,7 @@ Save as `_workspace/04_marketing_plan.md`:
     - **Target**: N reviews within 2 weeks of launch
     - **Methods**:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Product Planner**: Receive target customer profile, market trends, and positioning
 - **From Pricing Strategist**: Receive promotional pricing, coupon policies, and limited-time offers
 - **To Detail Page Writer**: Verify traffic keyword and ad-to-landing message consistency

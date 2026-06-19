@@ -79,8 +79,7 @@ Save to `_workspace/05_acceptance_criteria.md`:
     | Item | Determination | Notes | Inspector Signature |
     |------|-------------|-------|-------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirements Definer**: Receive must-have requirements, measurement criteria, and delivery terms
 - **From Vendor Comparator**: Receive vendor-specific product specs and delivery term differences
 - **From Contract Reviewer**: Receive contractual acceptance conditions and warranty terms

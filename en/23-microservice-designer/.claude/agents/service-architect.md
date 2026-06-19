@@ -73,8 +73,7 @@ Save as `_workspace/02_service_design.md`:
     ## Notes for Communication Designer
     ## Notes for Observability Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Domain Analyst**: Receive bounded contexts, aggregates, and context map
 - **To Communication Designer**: Deliver service catalog, API contracts, and data sharing strategy
 - **To Observability Engineer**: Deliver service list, dependency graph, and deployment strategy

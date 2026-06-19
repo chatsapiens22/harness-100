@@ -69,8 +69,7 @@ Save to `_workspace/03_con_arguments.md`:
     1. [Point to emphasize]
     2. [Point to emphasize]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-analyst**: Receive issue structure, con-favorable materials, and core contentions
 - **To/from pro-debater**: Exchange questions and answers during cross-examination
 - **To judge**: Deliver opening statement, rebuttals, and closing statement

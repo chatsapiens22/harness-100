@@ -78,8 +78,7 @@ Save as `_workspace/03_assessment_rubric.md`:
 
     ## Notes for Development Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Job Analyst**: Receives task-specific performance criteria and KSA importance levels
 - **From Competency Architect**: Receives competency definitions, level-specific behavioral indicators, and proficiency framework
 - **To Development Planner**: Delivers assessment result interpretation guide and competency gap analysis framework

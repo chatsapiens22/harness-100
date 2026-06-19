@@ -87,8 +87,7 @@ Save as `_workspace/04_mock_tests.md`:
     | Special characters | name: "<script>" | 400 or escaped |
     | Concurrent modification | Same resource PUT x2 | 409 or last-write-wins |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From API Architect**: Receive request/response examples and status codes per endpoint
 - **From Schema Validator**: Receive schema-based request/response examples
 - **To Doc Writer**: Provide feedback on whether documentation examples match mock server responses

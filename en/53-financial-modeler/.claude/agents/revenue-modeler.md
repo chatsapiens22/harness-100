@@ -81,8 +81,7 @@ Save as `_workspace/01_revenue_model.md`:
     ## Notes for Cost Analyst
     ## Notes for Scenario Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Cost Analyst**: Deliver revenue stream structure, revenue scale, and growth rates to provide basis for cost structure design
 - **To Scenario Planner**: Deliver key assumptions list and high-sensitivity variables
 - **To Valuation Expert**: Deliver revenue forecasts, growth rates, and unit economics data

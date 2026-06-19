@@ -1,6 +1,6 @@
 # Patent Drafter Harness
 
-A patent application drafting agent team harness.
+A patent application drafting subagent-based harness.
 
 ## Structure
 
@@ -14,11 +14,11 @@ A patent application drafting agent team harness.
 │   └── patent-reviewer.md
 ├── skills/
 │   ├── patent-drafter/
-│   │   └── skill.md              — Orchestrator
+│   │   └── SKILL.md              — Orchestrator
 │   ├── claim-drafting-patterns/
-│   │   └── skill.md              — Claim drafting patterns (Jepson/Markush/means-plus-function, dependent claim strategies)
+│   │   └── SKILL.md              — Claim drafting patterns (Jepson/Markush/means-plus-function, dependent claim strategies)
 │   └── prior-art-search-strategy/
-│       └── skill.md              — Prior art search strategy (patent DB search, classification codes, citation analysis)
+│       └── SKILL.md              — Prior art search strategy (patent DB search, classification codes, citation analysis)
 └── CLAUDE.md                     — This file
 ```
 

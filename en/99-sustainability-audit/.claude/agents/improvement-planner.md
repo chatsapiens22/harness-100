@@ -116,8 +116,7 @@ Save as `_workspace/05_improvement_plan.md`:
     | Recommended Investment | | | |
     | Aggressive Investment | | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Environmental Analyst**: Receive environmental weaknesses, regulatory risks, and improvement opportunities
 - **From Social Assessor**: Receive social weaknesses and legal risks
 - **From Governance Reviewer**: Receive governance structural improvement needs

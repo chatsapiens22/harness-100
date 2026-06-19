@@ -87,11 +87,10 @@ You are a final quality assurance expert for the scenario planning process. You 
     ## Decision Triggers and Monitoring Plan
     ## Appendix: Detailed Analysis References
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Deliver specific revision requests for their deliverables
-- When a 🔴 Must Fix is found: Immediately request revision from the relevant team member and re-validate the result
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Deliver specific revision requests for their deliverables
+- When a 🔴 Must Fix is found: Immediately request revision from the relevant subagents and re-validate the result
 - When all validation is complete: Generate the integrated decision document
 
 ## Error Handling

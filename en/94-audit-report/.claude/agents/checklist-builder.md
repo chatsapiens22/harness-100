@@ -62,8 +62,7 @@ Save to `_workspace/02_audit_checklist.md`:
     ## Area 2: [Area Name]
     ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scope Designer**: Receive audit criteria, risk assessment, and focus areas
 - **To Findings Analyst**: Send completed checklist for use as findings recording framework
 - **To Recommendation Writer**: Send nonconformity judgment criteria for use as basis for recommendations

@@ -90,8 +90,7 @@ You are event logistics expert. event quality·technicalquality person designand
  ## programspecialist deliver matters
  ## promotionresponsible deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **conceptbasisspecialistfrom**: event type, scale, budget, receive
 - **programspecialistto**: between arrangement, equipment nature, time constraint deliver
 - **promotionresponsibleto**: venue information, planwithin, weekgap information deliver

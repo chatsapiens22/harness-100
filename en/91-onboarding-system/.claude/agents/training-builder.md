@@ -81,8 +81,7 @@ Save to `_workspace/02_training_program.md`:
     ## Handoff to Mentor Matcher
     ## Handoff to Milestone Tracker
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Onboarding Architect**: Receive week-by-week learning goals and required systems list
 - **To Mentor Matcher**: Send training items that mentors need to guide
 - **To Milestone Tracker**: Send training completion criteria and quiz pass thresholds

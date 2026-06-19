@@ -64,8 +64,7 @@ Save as `_workspace/01_okr_design.md`:
     ## Handoff to SWOT Specialist
     ## Handoff to Strategy Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To BSC Analyst**: Deliver the complete OKR system and request KPI mapping across the four BSC perspectives
 - **To SWOT Specialist**: Deliver core capability requirements and strategic assumptions derived from the OKR
 - **To Strategy Writer**: Deliver the Objective system as the foundation for the vision and mission draft

@@ -72,8 +72,7 @@ Save as `_workspace/04_followup_plan.md`:
     | Evaluation → Negotiation | | |
     | Negotiation → Close | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Customer Analyst**: Receive decision-making timeline and key stakeholder information
 - **From Proposal Writer**: Receive pricing options and anticipated objections
 - **From Presenter**: Receive Q&A results and predicted post-presentation customer reactions

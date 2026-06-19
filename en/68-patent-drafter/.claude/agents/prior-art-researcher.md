@@ -65,8 +65,7 @@ Save to `_workspace/01_prior_art_report.md`:
     ## 6. Notes for Claim Drafter
     ## 7. Notes for Specification Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Claim Drafter**: Deliver differentiation points versus prior art, claim scope design direction, and design-around considerations
 - **To Specification Writer**: Deliver problems with prior art and technical advantages of the target invention
 - **To Drawing Designer**: Deliver core components that differentiate from prior art

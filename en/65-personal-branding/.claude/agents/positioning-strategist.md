@@ -64,8 +64,7 @@ Save as `_workspace/01_positioning_strategy.md`:
     ## Notes for Portfolio Designer
     ## Notes for Cover Letter Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Resume Writer**: Delivers UVP, key achievements (top 3), and messaging guide
 - **To Profile Optimizer**: Delivers brand narrative, target keywords, and LinkedIn messaging strategy
 - **To Portfolio Designer**: Delivers differentiation points, project selection criteria, and storytelling structure

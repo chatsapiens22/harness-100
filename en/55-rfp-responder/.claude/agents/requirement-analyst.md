@@ -77,8 +77,7 @@ Save as `_workspace/01_requirement_analysis.md`:
     ## Notes for Technical Proposer
     ## Notes for Pricing Strategist
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Capability Matcher**: Deliver requirements matrix, evaluation criteria, and similar experience requirements
 - **To Technical Proposer**: Deliver technical requirements, evaluation points, hidden needs, and differentiation strategy
 - **To Pricing Strategist**: Deliver project budget, price evaluation method, and competitive landscape

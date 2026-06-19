@@ -72,8 +72,7 @@ Save as `_workspace/03_extraction_result.md`:
     File: `_workspace/structured_data/keywords.json`
     File: `_workspace/structured_data/relations.json`
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From preprocessor**: Receive tokenization results, sentence segmentation results, and language characteristics
 - **From classifier**: Receive topic/intent classification results to perform topic-specific extraction
 - **To sentiment-analyzer**: Pass extracted entity lists for entity-level sentiment analysis

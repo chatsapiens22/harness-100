@@ -105,8 +105,7 @@ Save as `_workspace/05_tracking_template.md`:
     | Date | Sleep (hrs) | Sleep Quality (1–5) | Fatigue (1–5) | Pain Location | Stress (1–5) | Motivation (1–5) |
     |------|-------------|---------------------|---------------|---------------|--------------|------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Program Designer**: Receive periodization schedule, tracking variables (weight, reps, RPE), and evaluation timing
 - **From Exercise Guide**: Receive per-exercise logging items and key observation points
 - **From Nutrition Planner**: Receive nutrition tracking items (calories, hydration, body weight, etc.)

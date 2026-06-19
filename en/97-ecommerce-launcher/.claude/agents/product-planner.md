@@ -61,8 +61,7 @@ Save as `_workspace/01_product_brief.md`:
     ### To Marketing Manager
     ### To CS Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Detail Page Writer**: Deliver USP, target customer persona, and competitive differentiators
 - **To Pricing Strategist**: Deliver competitive price analysis, target price range, and cost structure
 - **To Marketing Manager**: Deliver target customer profile, market trends, and positioning strategy

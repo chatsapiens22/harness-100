@@ -68,8 +68,7 @@ Save as `_workspace/02_taxonomy.md`:
     ## Notes for Wiki Builder
     ## Notes for Search Optimizer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Knowledge Collector**: Receives the knowledge inventory, type-based classification, and gap analysis results
 - **To Wiki Builder**: Delivers the category hierarchy, naming conventions, and metadata schema
 - **To Search Optimizer**: Delivers the tag scheme and navigation structure

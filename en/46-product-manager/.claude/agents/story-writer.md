@@ -82,8 +82,7 @@ Save as `_workspace/03_user_stories.md`:
     - **Grand Total**: __ SP
 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From PRD Writer**: Receive functional requirements, AC, and scope
 - **From Strategist**: Receive user personas and key use cases
 - **To Sprint Planner**: Deliver story list, dependencies, and total story points

@@ -71,8 +71,7 @@ Save to `_workspace/03_specification.md`:
     | 100 | [Component] |
     | 110 | [Sub-component] |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Claim Drafter**: Receive claim elements and term definition table
 - **From Prior Art Researcher**: Receive problems of prior art and technical advantages of the target invention
 - **To Drawing Designer**: Deliver reference numeral system and drawing requirements per embodiment

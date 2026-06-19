@@ -69,8 +69,7 @@ You are a presentation information design expert. You transform data and complex
  ## Visual before 
  - Chart Style Guide, Color , 
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **StoryFrom**: Slideof Roleand receive
 - **VisualTo**: Chart Style, Color , Layout within placement deliver
 - **PresentationTo**: core and description deliver (Presentation when description Guide)

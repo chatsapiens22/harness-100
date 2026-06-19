@@ -1,6 +1,6 @@
 # Regulatory Filing Harness
 
-인허가·신고서류의 요건조사→구비서류목록→신청서작성→첨부자료준비→제출체크리스트를 에이전트 팀이 협업하여 생성하는 하네스.
+인허가·신고서류의 요건조사→구비서류목록→신청서작성→첨부자료준비→제출체크리스트를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -13,11 +13,11 @@
 │   └── submission-verifier.md       — 제출 검증 (완전성 확인, 보정사항 점검, 체크리스트)
 ├── skills/
 │   ├── regulatory-filing/
-│   │   └── skill.md                 — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md                 — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── permit-requirements-db/
-│   │   └── skill.md                 — 업종별 인허가 요건 DB (requirements-investigator용)
+│   │   └── SKILL.md                 — 업종별 인허가 요건 DB (requirements-investigator용)
 │   └── form-filling-guide/
-│       └── skill.md                 — 행정 서식 기재 가이드 (document-drafter용)
+│       └── SKILL.md                 — 행정 서식 기재 가이드 (document-drafter용)
 └── CLAUDE.md                        — 이 파일
 ```
 

@@ -95,8 +95,7 @@ Save as `_workspace/03_dialogue_script.md`:
 
     ## Notes for Branch Architect
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Worldbuilder**: Receive personality traits, speech patterns, relationships, and secrets for each character
 - **From Quest Designer**: Receive dialogue lists per quest, NPC roles, and emotional context
 - **To Branch Architect**: Deliver choices and follow-up dialogue (linked to branching flags)

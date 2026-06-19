@@ -84,8 +84,7 @@ Save as `_workspace/01_research_design.md`:
     ### To Paper Writer
     ### To Submission Preparer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Experiment Manager**: Deliver research design, variable definitions, and sampling plan
 - **To Statistical Analyst**: Deliver hypotheses, variable types, and expected analysis methods
 - **To Paper Writer**: Deliver research background, literature review, and theoretical framework

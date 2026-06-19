@@ -83,8 +83,7 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Retrospective template prepared
 
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests via SendMessage
-- When a RED Must Fix is found: Send immediate revision request to the relevant team member, rework, then re-verify (up to 2 iterations)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests back to the main agent
+- When a RED Must Fix is found: Send immediate revision request to the relevant subagents, rework, then re-verify (up to 2 iterations)

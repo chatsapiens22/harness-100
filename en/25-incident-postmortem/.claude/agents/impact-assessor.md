@@ -70,8 +70,7 @@ Save as `_workspace/03_impact_assessment.md`:
     ## Notes for Remediation Planner
     - [Highest impact areas and items requiring immediate remediation]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Timeline Reconstructor**: Receive incident duration, affected services, and key metrics
 - **From Root Cause Investigator**: Receive incident propagation path
 - **To Remediation Planner**: Deliver impact magnitude, SLA violation status, and cost analysis

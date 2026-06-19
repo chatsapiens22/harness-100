@@ -90,8 +90,7 @@ Save to `_workspace/03_profitability_analysis.md`:
     | Equities (index) | | High | High |
     | Government bonds | | Low | Medium |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Market Researcher**: Receive price trends, rent-to-price ratio, and interest rate data
 - **From Location Analyst**: Receive location score, competing property prices, and development catalyst impact
 - **To Risk Assessor**: Send leverage risk, interest rate scenarios, and cash flow data

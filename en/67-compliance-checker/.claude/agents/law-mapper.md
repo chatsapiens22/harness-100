@@ -62,8 +62,7 @@ Save to `_workspace/01_law_mapping.md`:
     ## 6. Notes for Status Auditor
     ## 7. Notes for Gap Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Status Auditor**: Deliver obligation checklist and evidence items requiring verification
 - **To Gap Analyst**: Deliver full obligation mapping, penalty levels, and priority information
 - **To Remediation Planner**: Deliver obligations with legal deadlines and sanction risk levels

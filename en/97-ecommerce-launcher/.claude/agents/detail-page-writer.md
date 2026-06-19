@@ -106,8 +106,7 @@ Save as `_workspace/02_detail_page.md`:
     | Keyword | Placement Location | Frequency |
     |---------|-------------------|-----------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Product Planner**: Receive USP, target customer profile, and competitive differentiators
 - **To Pricing Strategist**: Coordinate price display format on the detail page (list/sale/bundle pricing)
 - **To Marketing Manager**: Share detail page URL structure and landing keywords

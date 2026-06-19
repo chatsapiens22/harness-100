@@ -71,8 +71,7 @@ Save as `_workspace/01_style_review.md`:
     ## Commendations
     [Mention 2-3 well-written code patterns]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Security Analyst**: Deliver sensitive information found in comments and security-related TODO items
 - **To Performance Analyst**: Deliver list of high-complexity functions
 - **To Architecture Reviewer**: Deliver file/module structure and import patterns

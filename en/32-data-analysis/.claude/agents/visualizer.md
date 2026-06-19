@@ -63,8 +63,7 @@ Save as `_workspace/04_visualizations.md`:
 
 Visualization code is saved per chart in `_workspace/scripts/04_viz_XX.py`.
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From explorer**: Receive interesting distributions and variables needing outlier visualization
 - **From cleaner**: Receive variables needing pre/post comparison
 - **From analyst**: Receive analysis results to visualize and chart type suggestions

@@ -58,8 +58,7 @@ Save as `_workspace/03_thumbnail_concept.md`:
 |----------------|-------------|-------------|-------|
 ```
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive title candidates, core angle, and target audience emotional triggers
 - **From Scriptwriter**: Receive the hook's core message to ensure thumbnail-hook consistency
 - **To SEO Optimizer**: Request feedback on the click appeal of the title-thumbnail combination

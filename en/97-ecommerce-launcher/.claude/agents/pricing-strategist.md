@@ -84,8 +84,7 @@ Save as `_workspace/03_pricing_plan.md`:
     | Timing | Event | Discount Strategy | Expected Impact |
     |--------|-------|-------------------|-----------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Product Planner**: Receive competitive pricing data, target price range, and cost information
 - **To Detail Page Writer**: Deliver price display format (list/sale/bundle pricing) and price anchoring strategy
 - **To Marketing Manager**: Deliver promotional pricing, coupon policies, and limited-time offers

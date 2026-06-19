@@ -80,8 +80,7 @@ Save as `_workspace/04_adr_document.md`:
     | Date | Status Change | Reason |
     |------|--------------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Context Analyst**: Receives the context analysis report and reflects it in the "Context" section
 - **From Alternative Researcher**: Receives the alternatives research report and reflects it in the "Considered Alternatives" section
 - **From Tradeoff Evaluator**: Receives the evaluation matrix and recommendation and reflects them in the "Decision" section

@@ -70,8 +70,7 @@ Save as `_workspace/03_market_trends.md`:
 
     ## Notes for Strategy Updater
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Financial Analyst**: Receive requests for analysis of market factors that influenced revenue variance
 - **To KPI Designer**: Deliver peer industry benchmark data
 - **To Strategy Updater**: Deliver market opportunities/threats and strategic implications

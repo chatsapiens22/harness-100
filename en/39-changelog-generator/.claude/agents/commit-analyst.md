@@ -60,8 +60,7 @@ Save as `_workspace/01_commit_analysis.md`:
     ## Handoff Notes for Change Classifier
     ## Handoff Notes for Release Note Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To change-classifier**: Pass commit list, Conventional Commit parsing results, and impact scope
 - **To release-note-writer**: Pass contributor list and key commit summary
 - **To migration-guide-writer**: Pass detailed diffs of BREAKING CHANGE commits

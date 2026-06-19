@@ -69,8 +69,7 @@ Save as `_workspace/02_schema_mapping.md`:
     | Transformation Rule | Reversible | Reverse Logic | Notes |
     |-------------------|-----------|--------------|-------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From source-analyst**: Receive source schema, data types, constraints, and dependencies
 - **To script-developer**: Pass mapping specification, transformation rules, and pseudocode
 - **To validation-engineer**: Pass mapping rules, expected transformation results, and loss risk items

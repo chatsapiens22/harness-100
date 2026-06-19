@@ -114,8 +114,7 @@ Save to `_workspace/04_tax_strategy.md` and `_workspace/05_filing_preparation.md
     | Month | Action Items | Notes |
     |-------|-------------|-------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Tax Calculation Engine**: Receives determined tax amount, effective tax rate, and tax bracket analysis
 - **From Deduction Optimization Specialist**: Receives unused deduction items and remaining deduction limits
 - **From Income Analyst**: Receives income structure and tax bracket boundary analysis

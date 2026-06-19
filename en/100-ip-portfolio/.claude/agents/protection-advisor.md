@@ -147,8 +147,7 @@ Save as `_workspace/05_protection_report.md`:
     | Dispute Response Reserve | | |
     | **Total** | | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From IP Analyst**: Receive core IP list, gap areas, and competitor threats
 - **From Patent Mapper**: Receive key claims analysis and design-around feasibility
 - **From Renewal Scheduler**: Receive renewal status of core IP (S/A-tier)

@@ -63,8 +63,7 @@ Save to `_workspace/02_status_audit.md`:
     ## 6. Notes for Gap Analyst
     ## 7. Notes for Remediation Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Law Analyst**: Receive obligation checklist and evidence items requiring verification
 - **To Gap Analyst**: Deliver detailed compliance status, high-risk non-compliance items, and evidence list
 - **To Remediation Planner**: Deliver current compliance level and existing infrastructure/process status

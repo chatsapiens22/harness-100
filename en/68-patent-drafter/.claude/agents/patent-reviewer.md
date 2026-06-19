@@ -61,11 +61,10 @@ Save to `_workspace/05_review_report.md`:
     - [ ] Novelty (Article 29, Paragraph 1)
     - [ ] Inventive step (Article 29, Paragraph 2)
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific modification requests for their deliverables via SendMessage
-- If Red must-fix items found: Request immediate revision from the relevant team member and re-verify the result (up to 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific modification requests for their deliverables back to the main agent
+- If Red must-fix items found: Request immediate revision from the relevant subagents and re-verify the result (up to 2 times)
 - When all verification complete: Generate the final review report
 
 ## Error Handling

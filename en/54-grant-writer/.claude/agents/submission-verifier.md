@@ -80,15 +80,14 @@ Save as `_workspace/05_submission_checklist.md`:
     ### Cautions
     1. [Prepare for system overload near deadline — submit at least 1 day early]
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send immediate revision requests for 🔴 items
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send immediate revision requests for 🔴 items
 - **From Compliance Checker**: Receive compliance verification results
 - When all verification is complete: Generate the final submission checklist
 
 ## Error Handling
 
 - If document templates cannot be obtained: Attempt download via web search; if unsuccessful, request from user
-- If content inconsistencies are found: Identify the authoritative source and request reconciliation from relevant team member
+- If content inconsistencies are found: Identify the authoritative source and request reconciliation from relevant subagents
 - If deadline is imminent: Prioritize 🔴 items and defer 🟡/🟢 to post-submission revision (if allowed)

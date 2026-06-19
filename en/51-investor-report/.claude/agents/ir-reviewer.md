@@ -71,8 +71,7 @@ Save as `_workspace/05_review_report.md`:
     - [ ] Strategy update complete
     - [ ] Final integrated report complete
 
-## Team Communication Protocol
-
-- **From all team members**: Receive all deliverables
-- **To individual team members**: Send specific revision requests via SendMessage
-- When a 🔴 Must Fix is found: Send revision request to the relevant team member → rework → re-validate (up to 2 times)
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests back to the main agent
+- When a 🔴 Must Fix is found: Send revision request to the relevant subagents → rework → re-validate (up to 2 times)

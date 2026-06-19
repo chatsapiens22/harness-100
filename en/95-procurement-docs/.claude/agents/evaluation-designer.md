@@ -75,8 +75,7 @@ Save to `_workspace/03_evaluation_criteria.md`:
     3. Consensus: Finalize scores after adjustment
     4. Results reporting: Calculate overall scores and determine rankings
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirements Definer**: Receive requirement priorities and measurement criteria
 - **From Vendor Comparator**: Receive vendor information and comparison item list
 - **To Contract Reviewer**: Send evaluation results' impact on contract negotiations

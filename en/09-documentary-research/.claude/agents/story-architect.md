@@ -67,8 +67,7 @@ Save as `_workspace/02_structure.md`:
     - Emotion transition points
     - Statistics/fact emphasis sections
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive timelines, key facts, and emotional points
 - **To Interviewer**: Deliver scene-by-scene interview content needs and placement
 - **To Narrator**: Deliver the treatment's flow, scene-by-scene tone, and emotion transition points

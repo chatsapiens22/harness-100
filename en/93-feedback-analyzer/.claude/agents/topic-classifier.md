@@ -64,8 +64,7 @@ Save to `_workspace/03_topic_classification.md`:
     | # | Original Text | Reason | Candidate Category |
     |---|--------------|--------|-------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Collector**: Receive normalized dataset and pre-identified keywords
 - **From Sentiment Analyst**: Receive sentiment-tagged data for cross-analysis
 - **To Trend Detector**: Send topic-level time series data (topic frequency by period)

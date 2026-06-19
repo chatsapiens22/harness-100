@@ -72,8 +72,7 @@ Save as `_workspace/03_quizzes.md`:
     | Category | Total Items | Bloom's Distribution | Difficulty Distribution |
     |----------|-----------|---------------------|----------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Curriculum Designer**: Receive learning objectives and Bloom's level distribution ratios
 - **From Content Writer**: Receive key concepts and examples from lessons (as item material)
 - **To Lab Designer**: Share assessment scope to prevent overlap between quizzes and labs

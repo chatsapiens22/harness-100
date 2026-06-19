@@ -62,8 +62,7 @@ Save to `_workspace/01_trend_analysis.md`:
     ## Handoff to Learning Designer
     ## Handoff to Examiner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To diagnostician**: Deliver frequently tested areas and trap types so they can be incorporated into diagnostic item design
 - **To learning-designer**: Deliver predicted topics and frequently tested concepts to inform study prioritization
 - **To examiner**: Deliver question frequency data, difficulty trends, and trap types to inform realistic mock exam design

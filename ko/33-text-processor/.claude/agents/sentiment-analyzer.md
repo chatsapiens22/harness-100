@@ -58,8 +58,7 @@ description: "감성 분석 전문가. 텍스트의 극성(긍정/부정/중립)
     ## 구조화 데이터
     파일: `_workspace/structured_data/sentiment.json`
 
-## 팀 통신 프로토콜
-
+## 협업 프로토콜 (Subagents)
 - **전처리자(preprocessor)로부터**: 정제 텍스트, 문장 단위 분리 결과를 수신한다
 - **분류엔진(classifier)로부터**: 주제/의도 분류를 수신하여 주제별 감성 분석에 활용한다
 - **추출전문가(extractor)로부터**: 개체 목록을 수신하여 개체별 감성 분석(ABSA)에 활용한다

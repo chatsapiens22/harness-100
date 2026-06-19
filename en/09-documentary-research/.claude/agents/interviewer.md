@@ -73,8 +73,7 @@ Save as `_workspace/03_interview_guide.md`:
 
     ## Interview 2: ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Researcher**: Receive interview candidate list, areas of expertise, and question directions
 - **From Story Architect**: Receive scene-by-scene interview content needs and placement
 - **To Narrator**: Deliver key topics covered in interviews (to prevent overlap with narration)

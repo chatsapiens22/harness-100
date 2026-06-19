@@ -78,8 +78,7 @@ Save as `_workspace/03_performance.md`:
     | Disk utilization | > 85% | Immediate |
     | Cache hit rate | < 90% | 1-hour average |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Data Modeler**: Receive access patterns, expected data volumes, and index candidates
 - **From Migration Manager**: Receive index creation DDL and large-scale change plans
 - **To Migration Manager**: Deliver index DDL, CONCURRENTLY options, and partitioning DDL

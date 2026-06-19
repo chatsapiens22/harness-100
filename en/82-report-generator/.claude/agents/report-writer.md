@@ -94,8 +94,7 @@ You are work report expert. data and insight persuasioncapability document excha
 
  ## 5. appendix
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **analysisfrom**: core insight and beforeitems proposal receive
 - **visualizationexpertfrom**: visualization peopletax and position proposal receive
 - **datacollectionfrom**: person possibleKorean case/source receive

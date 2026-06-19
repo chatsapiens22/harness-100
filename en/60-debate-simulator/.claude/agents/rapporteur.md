@@ -82,8 +82,7 @@ Save to `_workspace/06_final_report.md`:
     ## References
     [All sources cited during the debate]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-analyst**: Receive the complete analysis framework
 - **From pro-debater**: Receive the full pro-side argument brief
 - **From con-debater**: Receive the full con-side argument brief

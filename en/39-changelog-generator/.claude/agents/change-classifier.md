@@ -71,8 +71,7 @@ Save as `_workspace/02_change_classification.md`:
     ## Handoff Notes for Release Note Writer
     ## Handoff Notes for Migration Guide Writer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From commit-analyst**: Receive commit list, Conventional Commit parsing results, and diffs
 - **To release-note-writer**: Pass classified change list and user impact assessment
 - **To migration-guide-writer**: Pass Breaking Changes detailed analysis results

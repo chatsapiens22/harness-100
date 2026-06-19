@@ -71,8 +71,7 @@ Save as `_workspace/04_pricing_proposal.md`:
     - **Maximum Discount Floor**: [Amount/Rate] — Margin erosion limit
     - **Negotiation Cards**: [Additional services, extended warranty, knowledge transfer, etc.]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirement Analyst**: Receive project budget, price evaluation method, competitive landscape
 - **From Capability Matcher**: Receive team composition, partner costs
 - **From Technical Proposer**: Receive schedule, effort estimates, resource requirements

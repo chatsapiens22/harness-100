@@ -80,8 +80,7 @@ Save as `_workspace/02_experiment_protocol.md`:
     - Anonymization method:
     - Retention period:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Research Designer**: Receive research design, variable definitions, and sampling plan
 - **To Statistical Analyst**: Deliver data structure, coding rules, and missing data policies
 - **To Paper Writer**: Deliver experiment procedure descriptions (for Methods section)

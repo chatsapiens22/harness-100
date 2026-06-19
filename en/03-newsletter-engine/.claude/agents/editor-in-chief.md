@@ -57,8 +57,7 @@ Save as `_workspace/04_editorial_final.md`:
     - **Variant A Final**: [Variant A subject/CTA]
     - **Variant B Final**: [Variant B subject/CTA]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Copywriter**: Receive the newsletter draft
 - **From Analyst**: Receive A/B test recommendations and send optimization guidance
 - **From Curator**: Receive theme direction and content priorities

@@ -71,8 +71,7 @@ Save as `_workspace/02_crawler_design.md`; save code to `_workspace/src/`:
     ## Handoff to parser-engineer
     ## Handoff to monitor-operator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From target-analyst**: Receive URL patterns, anti-bot analysis, and rate limit information
 - **To parser-engineer**: Share the format (HTML/JSON) and delivery method of crawled raw data
 - **To data-manager**: Pass crawling speed and batch size information

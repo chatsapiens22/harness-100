@@ -76,8 +76,7 @@ Save as `_workspace/05_rollback_plan.md`:
     - **Monitoring Items**: [Performance, error logs, business KPIs]
     - **Source DB Decommission Schedule**: [N days after validation complete]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From source-analyst**: Receive system configuration, data sizes, and risk matrix
 - **From schema-mapper**: Receive reverse mapping feasibility and list of irreversible transformations
 - **From script-developer**: Receive transaction boundaries, commit points, and recoverable checkpoints

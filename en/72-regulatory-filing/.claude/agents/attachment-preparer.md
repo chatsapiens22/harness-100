@@ -71,8 +71,7 @@ Save as `_workspace/04_attachments_guide.md`:
 
     ## Notes for Submission Verifier
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From requirements researcher**: Receive document checklist, issuing authority details, and validity period information
 - **From document writer**: Receive application form entries (figures, names, dates) to verify consistency
 - **To submission verifier**: Deliver document preparation status and consistency check results

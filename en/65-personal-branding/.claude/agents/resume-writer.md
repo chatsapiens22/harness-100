@@ -66,8 +66,7 @@ Save as `_workspace/02_resume.md`:
     | Version | Target | Key Emphasis | Status |
     |---------|--------|-------------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Positioning Strategist**: Receives UVP, key achievements (top 3), and messaging guide
 - **To Cover Letter Writer**: Delivers top 3 key achievements
 - **To Profile Optimizer**: Delivers keywords and achievement data for LinkedIn consistency

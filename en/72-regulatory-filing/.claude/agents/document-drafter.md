@@ -80,8 +80,7 @@ Save as `_workspace/03_application_draft.md`:
     ## Notes for Document Preparer
     ## Notes for Submission Validator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Requirements Researcher**: Receive legal basis, form types, and notes on entry field requirements
 - **To Document Preparer**: Communicate items requiring consistency between entries in the application and attached materials
 - **To Submission Validator**: Communicate the completed document list and any deficiencies

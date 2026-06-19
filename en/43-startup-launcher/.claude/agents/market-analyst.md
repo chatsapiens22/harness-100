@@ -62,8 +62,7 @@ Save as `_workspace/01_market_validation.md`:
     ## Handoff Notes for Business Modeler
     ## Handoff Notes for Pitch Creator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To business-modeler**: Pass market size, competitive landscape, and customer willingness to pay
 - **To mvp-architect**: Pass customer pain points, validation priorities, and success metrics
 - **To pitch-creator**: Pass market size data, competitive positioning, and problem-solution narrative

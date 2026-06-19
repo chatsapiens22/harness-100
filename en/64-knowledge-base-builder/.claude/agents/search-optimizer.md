@@ -52,8 +52,7 @@ Save as `_workspace/04_search_optimization.md`:
 
     ## Notes for Maintenance Planner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Knowledge Collector**: Receives key keywords and target audiences per knowledge item
 - **From Taxonomy Designer**: Receives the tag scheme and navigation structure
 - **From Wiki Builder**: Receives completed articles for search index optimization

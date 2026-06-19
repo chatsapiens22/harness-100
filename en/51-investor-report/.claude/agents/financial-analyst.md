@@ -71,8 +71,7 @@ Save as `_workspace/01_financial_analysis.md`:
     ## Notes for KPI Designer
     ## Notes for Strategy Updater
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To KPI Designer**: Deliver financial-based KPI data (revenue growth rate, margins, etc.) and performance data
 - **To Market Analyst**: Request analysis of market factors that influenced revenue variance
 - **To Strategy Updater**: Deliver financial highlights and budget-vs-actual variances

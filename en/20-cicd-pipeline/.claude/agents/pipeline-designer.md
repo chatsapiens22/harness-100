@@ -81,8 +81,7 @@ Save as `_workspace/01_pipeline_design.md`:
     ## Handoff Notes for Monitoring Specialist
     ## Handoff Notes for Security Scanner
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Infra Engineer**: Deliver per-stage execution environments, secrets, and runner requirements
 - **To Monitoring Specialist**: Deliver deployment strategy, rollback conditions, and success/failure events
 - **To Security Scanner**: Deliver security scan stage placement and block/warn policies

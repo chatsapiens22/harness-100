@@ -59,8 +59,7 @@ Save to `_workspace/01_audit_scope.md`:
     - Audit criteria list and related clauses
     - Risk assessment results (focus areas)
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Checklist Builder**: Send audit criteria, risk assessment, and focus areas
 - **To Findings Analyst**: Send audit scope, criteria, and risk rating framework
 - **To Recommendation Writer**: Send audit objectives and organizational context

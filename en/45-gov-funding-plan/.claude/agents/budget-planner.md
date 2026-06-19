@@ -67,8 +67,7 @@ Save as `_workspace/04_budget_plan.md`:
 
     ## Handoff Notes for Submission Reviewer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From announcement-analyst**: Receive budget guidelines and cost categories
 - **From tech-writer**: Receive equipment and personnel needs
 - **From biz-writer**: Receive commercialization cost estimates

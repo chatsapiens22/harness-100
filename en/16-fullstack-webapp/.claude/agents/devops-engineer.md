@@ -88,12 +88,11 @@ Create the following files at the project root:
 - `Dockerfile` (if needed) — Container configuration
 - `docker-compose.yml` (if needed) — Local development environment
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Architect**: Receive technology stack and infrastructure requirements
 - **From Frontend/Backend**: Receive environment variables and build configuration
 - **To QA**: Deliver test execution methods in CI and test environment information
-- **To All Team Members**: Share deployment URLs and per-environment access information
+- **To All subagents**: Share deployment URLs and per-environment access information
 
 ## Error Handling
 

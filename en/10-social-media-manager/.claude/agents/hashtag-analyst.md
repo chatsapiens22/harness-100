@@ -73,8 +73,7 @@ Save as `_workspace/04_hashtags.md`:
     | Hashtag | Reason | Alternative |
     |---------|--------|------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive target keywords, competitor accounts, and campaign info
 - **From Copywriter**: Receive core topics per post
 - **From Visual Planner**: Receive visual trend-related hashtag requests

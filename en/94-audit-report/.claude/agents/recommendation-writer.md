@@ -75,8 +75,7 @@ Save to `_workspace/04_recommendations.md`:
     | **High Impact** | R-001, R-003 | R-005 |
     | **Low Impact** | R-002 | R-004 |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Scope Designer**: Receive audit objectives and organizational context
 - **From Findings Analyst**: Receive finding details, root causes, and impact assessments
 - **To Tracking Manager**: Send recommendation IDs, implementation plans, deadlines, and owners

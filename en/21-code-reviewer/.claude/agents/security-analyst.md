@@ -81,8 +81,7 @@ Save as `_workspace/02_security_review.md`:
     ## Security Hardening Recommendations
     [Overall security improvement directions]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Style Inspector**: Receive sensitive information in comments and security-related TODOs
 - **To Performance Analyst**: Share performance impact of security measures (encryption, validation)
 - **To Architecture Reviewer**: Deliver authentication/authorization architecture and data flow security findings

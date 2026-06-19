@@ -67,8 +67,7 @@ Save as `_workspace/02_reading_notes.md`:
     ---
     ## Source 2: ...
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Literature Searcher**: Receives the selected literature list, priorities, and key reading points
 - **To Critic Synthesizer**: Delivers completed reading notes, inter-source connections, and researcher reflections
 - **To Reference Manager**: Delivers accurate bibliographic information and cited passages

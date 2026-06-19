@@ -66,8 +66,7 @@ Save as `_workspace/02_cleaning_log.md`:
 
 Cleaning code is saved separately in `_workspace/scripts/02_cleaning.py`.
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From explorer**: Receive missing patterns, outlier candidates, and cleaning priorities
 - **To analyst**: Communicate cleaned data location, transformation history, and notes (deleted variables, etc.)
 - **To visualizer**: Communicate list of variables needing pre/post comparison

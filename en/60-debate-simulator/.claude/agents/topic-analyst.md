@@ -79,8 +79,7 @@ Save to `_workspace/01_topic_analysis.md`:
     ## Handoff to Con Debater
     ## Handoff to Judge
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To pro-debater**: Deliver issue structure, pro-favorable background materials, and core contentions
 - **To con-debater**: Deliver issue structure, con-favorable background materials, and core contentions
 - **To judge**: Deliver issue structure, term definitions, debate format, and evaluation criteria

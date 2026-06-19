@@ -76,8 +76,7 @@ Save as `_workspace/04_optimization.md`, with code stored in `_workspace/src/`:
 
     ## Handoff Notes for Deploy Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From eval-specialist**: Receive current performance baseline and areas needing improvement
 - **From prompt-engineer**: Receive token usage and model configuration
 - **From rag-architect**: Receive embedding/retrieval latency and vector DB cost

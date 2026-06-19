@@ -72,8 +72,7 @@ Save as `_workspace/04_drift_policy.md`:
     | Audit Item | Last Audit | Result | Drift Count | Remediation Status |
     |-----------|-----------|--------|-------------|-------------------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Infra Architect**: Receive module structure, state management approach, and core resource list
 - **From Security Engineer**: Receive security policy list and compliance check items
 - **From Cost Optimizer**: Receive cost anomaly detection criteria

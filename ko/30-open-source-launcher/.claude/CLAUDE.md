@@ -1,6 +1,6 @@
 # Open Source Launcher Harness
 
-오픈소스 프로젝트 런칭의 코드정리→문서→라이선스→커뮤니티 구축을 에이전트 팀이 협업하여 수행하는 하네스.
+오픈소스 프로젝트 런칭의 코드정리→문서→라이선스→커뮤니티 구축을 전문가 서브에이전트들이 협업하여 수행하는 하네스.
 
 ## 구조
 
@@ -14,11 +14,11 @@
 │   └── launch-reviewer.md       — 런칭 리뷰어 (교차검증, 런칭준비도, 최종체크리스트)
 ├── skills/
 │   ├── open-source-launcher/
-│   │   └── skill.md              — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md              — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── license-compatibility-matrix/
-│   │   └── skill.md              — 오픈소스 라이선스 호환성 가이드
+│   │   └── SKILL.md              — 오픈소스 라이선스 호환성 가이드
 │   └── community-health-metrics/
-│       └── skill.md              — 오픈소스 커뮤니티 건강도 가이드
+│       └── SKILL.md              — 오픈소스 커뮤니티 건강도 가이드
 └── CLAUDE.md                    — 이 파일
 ```
 

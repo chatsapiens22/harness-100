@@ -1,6 +1,6 @@
 # Travel Planner Harness
 
-여행 계획의 목적지분석→일정→숙소→예산→현지정보를 에이전트 팀이 협업하여 생성하는 하네스.
+여행 계획의 목적지분석→일정→숙소→예산→현지정보를 전문가 서브에이전트들이 협업하여 생성하는 하네스.
 
 ## 구조
 
@@ -13,11 +13,11 @@
 │   └── local-guide.md          — 현지 정보 (교통, 맛집, 문화, 긴급연락처)
 ├── skills/
 │   ├── travel-planner/
-│   │   └── skill.md            — 오케스트레이터 (팀 조율, 워크플로우, 에러핸들링)
+│   │   └── SKILL.md            — 오케스트레이터 (서브에이전트 조율, 워크플로우, 에러핸들링)
 │   ├── route-optimizer/
-│   │   └── skill.md            — 동선 최적화 (itinerary-designer용)
+│   │   └── SKILL.md            — 동선 최적화 (itinerary-designer용)
 │   └── budget-calculator/
-│       └── skill.md            — 여행 예산 계산기 (budget-manager용)
+│       └── SKILL.md            — 여행 예산 계산기 (budget-manager용)
 └── CLAUDE.md                   — 이 파일
 ```
 

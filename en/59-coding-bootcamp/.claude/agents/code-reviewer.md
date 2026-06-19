@@ -68,8 +68,7 @@ Save to `_workspace/03_code_review.md`:
     ## Refactoring Exercise
     [Practice exercise to apply the review feedback and improve the code]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From curriculum-designer**: Receive expected code quality standards per learning phase
 - **From exercise-creator**: Receive model solution code quality verification requests
 - **To mentor**: Deliver learner coding habit patterns, strengths/weaknesses

@@ -89,8 +89,7 @@ Save as `_workspace/04_a11y_report.md`:
     ## Fix Guide
     [Common issue fix patterns with code]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From token-designer**: Receive pre-validated color contrast ratios and motion tokens
 - **From component-developer**: Receive component list and ARIA implementation status
 - **To component-developer**: Send fix requests with code suggestions for P0/P1 issues

@@ -74,8 +74,7 @@ Save as `_workspace/01_brand_strategy.md`:
     ## Notes for Copywriter
     ## Notes for Visual Director
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Naming Specialist**: Deliver brand essence, archetype, positioning, and competitive naming analysis
 - **To Copywriter**: Deliver brand mission/vision, target persona, and archetype
 - **To Visual Director**: Deliver archetype, positioning, and competitive visual analysis

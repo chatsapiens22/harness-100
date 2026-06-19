@@ -70,8 +70,7 @@ README structure:
     ## License
     [License]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From spec-parser**: Receive API overview, endpoint summary, and authentication guide
 - **From type-generator**: Receive type list and key model descriptions
 - **From sdk-developer**: Receive usage examples, configuration options, and error codes

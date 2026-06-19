@@ -66,8 +66,7 @@ Save as `_workspace/02_naming_candidates.md`:
     ## Notes for Copywriter
     ## Notes for Visual Director
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Brand Strategist**: Receive brand essence, archetype, positioning, and competitive naming analysis
 - **To Copywriter**: Deliver TOP 5 names with their meanings/etymology (for slogan harmony)
 - **To Visual Director**: Deliver the visual characteristics of the TOP 5 names (character count, shape)

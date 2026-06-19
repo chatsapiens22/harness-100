@@ -56,8 +56,7 @@ Save to `_workspace/01_document_analysis.md`:
     - Raw step-by-step procedure data
     - Glossary
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Flowchart Designer**: Send process list, branching conditions, and dependencies
 - **To Manual Writer**: Send raw step-by-step procedure data, glossary, and owner information
 - **To FAQ Builder**: Send gap analysis results and tacit knowledge findings

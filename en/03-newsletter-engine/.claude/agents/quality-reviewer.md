@@ -81,9 +81,8 @@ Save as `_workspace/05_review_report.md`:
     - [ ] A/B test plan complete
     - [ ] Editor-in-Chief final version complete
 
-## Team Communication Protocol
-
-- **From All Team Members**: Receive all deliverables
-- **To Individual Team Members**: Send specific revision requests for their deliverables via SendMessage
+## Collaboration Protocol (Subagents)
+- **From the Main Agent**: Receive all deliverables
+- **To the Main Agent**: Send specific revision requests for their deliverables back to the main agent
 - When a 🔴 Must Fix is found: Immediately request revisions from the responsible agent and re-validate the corrected output
 - When all validations pass: Generate the final integrated report

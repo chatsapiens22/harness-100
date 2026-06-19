@@ -71,8 +71,7 @@ Write the token design document in `README.md`:
     | Type | Easing | Duration | Purpose |
     |------|--------|----------|---------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To component-developer**: Pass token import methods, semantic token list, and dark mode switching approach
 - **To a11y-auditor**: Pass pre-validated color contrast results and motion-related tokens
 - **To storybook-builder**: Pass data needed for token visualization stories

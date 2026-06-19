@@ -85,8 +85,7 @@ Save as `_workspace/03_eval_framework.md`, with code stored in `_workspace/src/`
     ## Handoff Notes for Optimization Engineer
     ## Handoff Notes for Deploy Engineer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From prompt-engineer**: Receive expected outputs and evaluation criteria per prompt
 - **From rag-architect**: Receive retrieval performance metrics and test data
 - **To optimization-engineer**: Pass current performance baseline and areas needing improvement

@@ -62,8 +62,7 @@ Save as `_workspace/01_context_analysis.md`:
     ## Notes for Alternative Researcher
     ## Notes for Tradeoff Evaluator
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **To Alternative Researcher**: Delivers constraints, quality attribute priorities, and technology stack compatibility requirements
 - **To Tradeoff Evaluator**: Delivers quality attribute priorities and constraints
 - **To ADR Author**: Delivers the full context analysis

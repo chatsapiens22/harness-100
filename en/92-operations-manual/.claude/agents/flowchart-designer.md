@@ -63,8 +63,7 @@ Save to `_workspace/02_process_flowcharts.md`:
     #### Exception Flows
     - **Exception 1**: [Condition] → [Response procedure]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Document Analyst**: Receive process inventory, branching conditions, and dependencies
 - **To Manual Writer**: Send completed flowcharts and RACI matrix (for embedding in the manual)
 - **To FAQ Builder**: Send exception flow list (as troubleshooting guide source)

@@ -83,8 +83,7 @@ Save to `_workspace/05_judge_verdict.md`:
     - **Well done**: [Specific praise]
     - **Areas for improvement**: [Specific suggestions]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From topic-analyst**: Receive issue structure, debate format, and evaluation criteria guide
 - **From pro-debater**: Receive opening statement, rebuttals, and closing statement
 - **From con-debater**: Receive opening statement, rebuttals, and closing statement

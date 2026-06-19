@@ -65,8 +65,7 @@ You are an expert in consumer protection and e-commerce law. You draft refund po
     ## 4. Repeat Infringer Policy
     ## 5. Disclaimer
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From the Terms Specialist**: Receive Terms of Service clauses related to refunds, cancellations, and service changes
 - **From the Privacy Specialist**: Receive matters related to personal data processing during payment and refunds
 - **To the Consistency Validator**: Deliver the full text of the refund policy and copyright notice

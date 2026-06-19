@@ -75,8 +75,7 @@ Story pattern:
         },
     };
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From token-designer**: Receive data needed for token visualization
 - **From component-developer**: Receive component props types and variant lists
 - **To a11y-auditor**: Pass Storybook a11y addon results

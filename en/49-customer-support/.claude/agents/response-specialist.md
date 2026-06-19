@@ -79,8 +79,7 @@ Save as `_workspace/02_response_manual.md`:
     ## Notes for Escalation Manager
     ## Notes for CS Analyst
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From FAQ Builder**: Receive a list of complex scenarios outside FAQ scope
 - **To Escalation Manager**: Deliver escalation trigger conditions and agent authority boundaries
 - **To CS Analyst**: Deliver response quality measurement criteria (CSAT, FCR)

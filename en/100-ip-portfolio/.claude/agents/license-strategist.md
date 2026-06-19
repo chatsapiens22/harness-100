@@ -113,8 +113,7 @@ Save as `_workspace/04_license_strategy.md`:
     - Termination:
     - Governing Law:
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From IP Analyst**: Receive monetizable IP and competitive IP landscape
 - **From Patent Mapper**: Receive rights scope and technology-product matrix
 - **From Renewal Scheduler**: Verify which abandonment candidates are still licensable

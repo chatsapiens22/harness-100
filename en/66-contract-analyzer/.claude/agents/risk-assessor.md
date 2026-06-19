@@ -69,8 +69,7 @@ Save to `_workspace/03_risk_assessment.md`:
     | Subcontracting Act | Yes/No | OK/Warning/Fail | |
     | Personal Information Protection Act | Yes/No | OK/Warning/Fail | |
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Clause Analyst**: Receive Red (Risk) / Yellow (Caution) graded clauses with legal basis
 - **To Clause Drafter**: Deliver list of disadvantageous clauses and protective clause requirements
 - **To Comparison Reviewer**: Deliver risk-based comparison points

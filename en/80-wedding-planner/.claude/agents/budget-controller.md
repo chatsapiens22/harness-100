@@ -81,8 +81,7 @@ You are a wedding budget management expert. both families department ratio, item
  ## vendorcomparisonanalysis deliver matters
  ## checklist deliver matters
 
-## team communication protocol
-
+## Collaboration Protocol (Subagents)
 - **timelinedesignspecialistfrom**: periodby expense timing, deposit/final payment schedule receive
 - **vendorcomparisonanalysisto**: itemby budget Korean, reduction priority deliver
 - **checklistto**: related checklist item deliver

@@ -67,8 +67,7 @@ Save as `_workspace/03_migration_plan.md`:
     ## Notes for Regression Tester
     - [Key verification points for the transformed code]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Strategist**: Receive phase-by-phase roadmap, technology migration mapping, and dependency resolution order
 - **From Analyzer**: Receive technology stack overview and business logic mapping
 - **To Regression Tester**: Deliver transformed code, Before/After comparisons, and verification points

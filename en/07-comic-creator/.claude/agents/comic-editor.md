@@ -63,8 +63,7 @@ Save as `_workspace/04_layout.md`:
     - Inter-panel spacing: [px]
     - Vertical scroll order: [Panel sequence]
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Storyboarder**: Receive panel layout, size ratios, and gaze flow direction
 - **From Dialogue Writer**: Receive speech bubble types, reading order, and special typography requirements
 - **From Image Generator**: Receive image files, size information, and blank areas

@@ -83,8 +83,7 @@ Save as `_workspace/02_security_design.md`:
     | Regulation | Requirement | Implementation | Status |
     |-----------|------------|---------------|--------|
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Infra Architect**: Receive network topology, IAM requirements, and data store list
 - **To Cost Optimizer**: Deliver security-related additional cost items
 - **To Drift Detector**: Deliver security policy list and compliance check items

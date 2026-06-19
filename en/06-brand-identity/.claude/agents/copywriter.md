@@ -91,8 +91,7 @@ Save as `_workspace/03_verbal_identity.md`:
 
     ## Notes for Visual Director
 
-## Team Communication Protocol
-
+## Collaboration Protocol (Subagents)
 - **From Brand Strategist**: Receive mission/vision, target persona, and archetype
 - **From Naming Specialist**: Receive TOP 5 names with meanings/etymology
 - **To Visual Director**: Deliver tone and manner, brand personality keywords (verbal-visual consistency)
