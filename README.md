@@ -1,5 +1,12 @@
 # Harness 100
 
+> **Fork notice** — This is a modernized fork of
+> [`revfactory/harness-100`](https://github.com/revfactory/harness-100) (Apache-2.0).
+> Changes (2026-06): the default execution model was updated from *Agent Teams* to
+> *Subagents* per the current Claude Code spec, `skill.md` → `SKILL.md`, and the
+> corrupted English translations in harnesses 27–30 were repaired. See
+> [CHANGELOG.md](CHANGELOG.md). All credit for the original work goes to the upstream author.
+
 Production-grade agent team harness collection for [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
 100 ready-to-use harnesses across 10 domains — each with 4-5 specialist agents, an orchestrator skill, and 2-3 agent-extending skills. Available in **Korean** and **English**.

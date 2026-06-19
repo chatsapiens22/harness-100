@@ -1,5 +1,12 @@
 # Harness 100 — 실전 에이전트 팀 하네스 컬렉션
 
+> **포크 고지** — 이 저장소는
+> [`revfactory/harness-100`](https://github.com/revfactory/harness-100)(Apache-2.0)을
+> 최신화한 포크입니다. 2026-06 변경: 기본 실행 모델을 *Agent Teams* → *Subagents*로
+> (현재 Claude Code 스펙 기준) 업데이트, `skill.md` → `SKILL.md`, 27~30번 하네스의
+> 손상된 영어 번역 복구. 자세한 내역은 [CHANGELOG.md](CHANGELOG.md) 참조.
+> 원본 저작권·공로는 모두 원작자에게 있습니다.
+
 일상생활과 업무에 바로 적용할 수 있는 **100가지 에이전트 팀 하네스**를 구축한 프로젝트입니다.
 
 각 하네스는 Claude Code의 에이전트 팀 기능을 활용하여 도메인 전문가 4~5명이 협업하는 프로덕션급 워크플로우를 구성합니다.

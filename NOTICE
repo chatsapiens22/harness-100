@@ -1,0 +1,21 @@
+Harness 100 (modernized fork)
+
+This product is a fork of "Harness 100" by the upstream author (revfactory),
+available at https://github.com/revfactory/harness-100 and licensed under the
+Apache License, Version 2.0.
+
+The original work is unchanged in its licensing; this NOTICE and the modifications
+below are provided in the spirit of Apache License 2.0 Section 4(b)–(d).
+
+Modifications in this fork (2026-06):
+  - Default execution model updated from Agent Teams to Subagents,
+    per the current Claude Code documentation (Agent Teams is experimental
+    and disabled by default).
+  - Skill files renamed skill.md -> SKILL.md (Agent Skills standard).
+  - Repaired corrupted English machine-translation in harnesses
+    27-data-pipeline, 28-security-audit, 29-performance-optimizer,
+    30-open-source-launcher (retranslated from the Korean originals).
+
+See CHANGELOG.md for the full list of changes.
+
+All credit for the original design and content belongs to the upstream author.
